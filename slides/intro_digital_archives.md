@@ -22,7 +22,7 @@ paginate: true
 
 # Announcements
 
-_Feel free to email me with any announcements you would like me to boost (upcoming conferences, webinars, trainings, or other events/topics of interest). Alternatively you can post them in the <a href="https://brightspace.nyu.edu/d2l/le/553114/discussions/List" target="_blank">Discussions</a> section of Brightspace._
+_Feel free to email me with any announcements you would like me to boost (upcoming conferences, webinars, trainings, or other events/topics of interest). Alternatively you can post them in the Discussions section of Brightspace._
 
 ---
 
@@ -34,11 +34,11 @@ This class is intended to be a welcoming and productive space. All questions, in
 
 # About Me
 
-My name is Mary Kidd (`she/her`). You can call me Mary in class, over email, or anywhere else.
+My name is Bonnie Gordon (`she/her`). You can call me Bonnie in class, over email, or anywhere else.
 
-I work at Yale University in the Library Information Technology (LIT) Department. My role: Technical Lead for Archival Systems.
+I work at Columbia University Libraries in the Digital Library & Scholarly Technology (DLST) Department. My role: Technical Lead for Archival Systems.
 
-My email: [mary.kidd@nyu.edu](mailto:mary.kidd@nyu.edu)
+My email: [bonnie.gordon@nyu.edu](mailto:bonnie.gordon@nyu.edu)
 
 ---
 
@@ -732,4 +732,4 @@ Start: <a href="https://digital-archives.github.io/HISTGA1011/activities/data_ob
 
 _Final questions or reflections?_
 
-mary.kidd@nyu.edu
+bonnie.gordon@nyu.edu
