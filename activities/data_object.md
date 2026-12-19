@@ -10,7 +10,7 @@ has_children: false
 
 ## Activity Overview
 
-For this assignment, you will select a **data object** (review definition of data object in this <a href="https://digital-archives.github.io/HISTGA1011/slides/week_01_slide_deck.html" target="_blank">week's slides</a>) and conduct a detailed analysis of its background, development, and usage. Your goal is to explore and articulate the "layers of complexity" required to make the object accessible and understandable, both for humans and machines.
+For this assignment, you will select a **data object** (review definition of data object in this <a href="https://digital-archives.github.io/HISTGA1011/slides/intro_digital_archives.html" target="_blank">week's slides</a>) and conduct a detailed analysis of its background, development, and usage. Your goal is to explore and articulate the "layers of complexity" required to make the object accessible and understandable, both for humans and machines.
 
 You will present your findings to the class next week during a **3-5 minute lightning talk**, addressing this question: _"In 40 years, when this data object has become obsolete, what will a future archivist need to extract and preserve the information it contains?"_
 
