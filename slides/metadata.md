@@ -940,7 +940,7 @@ Events document an object’s digital provenance, tracking the history of each o
     <premis:eventType>format identification</premis:eventType>
     <premis:eventDateTime>2014-04-16T22:22:22</premis:eventDateTime>
     <premis:agent>
-      <premis:agentName>Mary Kidd</premis:agentName>
+      <premis:agentName>Bonnie Gordon</premis:agentName>
       <premis:agentNote>Used fido to ID the file</premis:agentNote>
     </premis:agent>
   </premis:event>
@@ -951,7 +951,7 @@ Events document an object’s digital provenance, tracking the history of each o
 
 In this example, we have used the <event> element to describe a distinct event that has happened to a digital object.
 
-In this case, a person–Mary Kidd–performed a file format identification step using the fido tool (https://openpreservation.org/tools/fido/). Here, we have given the event a unique ID, and know when it happened.
+In this case, a person–Bonnie Gordon–performed a file format identification step using the fido tool (https://openpreservation.org/tools/fido/). Here, we have given the event a unique ID, and know when it happened.
 
 -->
 
@@ -1014,4 +1014,4 @@ Start: <a href="https://digital-archives.github.io/HISTGA1011/activities/metadat
 
 _Final questions or reflections?_
 
-mary.kidd@nyu.edu
+bonnie.gordon@nyu.edu

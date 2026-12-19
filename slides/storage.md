@@ -716,4 +716,4 @@ Start: <a href="https://digital-archives.github.io/HISTGA1011/activities/archive
 
 _Final questions or reflections?_
 
-mary.kidd@nyu.edu
+bonnie.gordon@nyu.edu

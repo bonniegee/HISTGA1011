@@ -13,7 +13,7 @@ Course title:  Digital Archives<br>
 Course number: HIST-GA 1011<br>
 Meeting time: Wednesdays, 4:55-7:35pm<br>
 Room: KJCC 717<br>
-Instructor: Mary Kidd (she/her)<br>
+Instructor: Bonnie Gordon (she/her)<br>
 </p>
 
 <p>Digital Archives explores the major stages of the digital curation life-cycle, and delves into the complexities surrounding the creation, appraisal, acquisition, storage, and accessibility of mainstream digital archives. Readings, lectures, discussions and in-class activities will shed light on the myriad challenges, best practices, risks/threats posed, and standards involved in successful digital preservation.</p>

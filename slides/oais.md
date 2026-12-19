@@ -892,4 +892,4 @@ The OAIS describes information packages in a conceptual manner, but does not go 
 
 _Final questions or reflections?_
 
-mary.kidd@nyu.edu
+bonnie.gordon@nyu.edu

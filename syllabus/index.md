@@ -7,7 +7,7 @@ has_children: false
 
 # Digital Archives [HIST-GA 1011]
 
-## Spring 2026
+## Spring 2027
 
 ### New York University, Department of History
 
@@ -15,7 +15,7 @@ has_children: false
 
 Meeting time: Wednesdays, 4:55-7:35pm<br>
 Room: KJCC 717<br>
-Instructor: Mary Kidd (she/her)<br>
+Instructor: Bonnie Gordon (she/her)<br>
 
 <p>Digital Archives explores the major stages of the digital curation life-cycle, and delves into the complexities surrounding the creation, appraisal, acquisition, processing/description, storage, digitization/reformatting, and making accessible, archives of all formats. Readings, lectures, discussions and in-class activities will shed light on the myriad challenges, best practices, risks/threats posed, and standards involved in successful digital preservation.</p>
 

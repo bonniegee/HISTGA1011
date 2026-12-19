@@ -1,6 +1,6 @@
-# Syllabus - HIST-GA-1011 - Digital Archives - Spring 2026
+# Syllabus - HIST-GA-1011 - Digital Archives - Spring 2027
 
-# Instructor: Mary Kidd
+# Instructor: Bonnie Gordon
 
 # Week 1: Introduction to Digital Archives<br>
 

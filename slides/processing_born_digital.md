@@ -801,4 +801,4 @@ _**Mini Activity**: Browse finding aids containing born-digital materials._
 
 _Final questions or reflections?_
 
-mary.kidd@nyu.edu
+bonnie.gordon@nyu.edu
