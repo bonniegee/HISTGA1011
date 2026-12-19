@@ -5,6 +5,7 @@ parent: Course Schedule & Readings
 nav_order: 15
 has_children: false
 ---
+
 # Week 15: Last Day of Class
 
 {: .label .label-yellow }

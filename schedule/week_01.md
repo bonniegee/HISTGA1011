@@ -5,6 +5,7 @@ parent: Course Schedule & Readings
 nav_order: 1
 has_children: false
 ---
+
 # Week 1: Introduction to Digital Archives<br>
 
 <a href="{{ site.baseurl }}/slides/intro_digital_archives.html" target="_blank">Slides</a>
@@ -17,4 +18,4 @@ In class we will start the weekly activity, <a href="https://digital-archives.gi
 {: .label .label-green }
 Read
 
-* Nothing to read this week!
+- Nothing to read this week!

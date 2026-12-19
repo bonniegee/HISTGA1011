@@ -5,6 +5,7 @@ parent: Course Schedule & Readings
 nav_order: 2
 has_children: false
 ---
+
 # Week 2: Open Archival Information System (OAIS) Conceptual Model
 
 <a href="{{ site.baseurl }}/slides/oais.html" target="_blank">Slides</a>
@@ -19,4 +20,4 @@ In class we will start the weekly activity, <a href="https://digital-archives.gi
 {: .label .label-green }
 Read
 
-* Owens, Trevor. The Theory and Craft of Digital Preservation. 2018.
+- Owens, Trevor. The Theory and Craft of Digital Preservation. 2018.
