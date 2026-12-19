@@ -4,7 +4,6 @@ size: 16:9
 theme: rose-pine-dawn
 html: true
 paginate: true
-
 ---
 
 # Digital Archives Systems
@@ -12,6 +11,7 @@ paginate: true
 ---
 
 # Today
+
 - **Settle in/Reminders/Announcements** (15 min)
 - **Discuss Last Week's Activity** (20 min)
 - **Lecture: Digital Archives Systems** (45 min)
@@ -33,8 +33,7 @@ paginate: true
 - We will cover a real-life example
 - Systems must communicate with each other. This can be done using **APIs (Application Programming Interfaces)**.
 
-
-<!--presenter notes 
+<!--presenter notes
 
 Last week, we started discussing born-digital processing and the hands-on work of managing and preserving digital materials through imaging and transfers. We’ll continue exploring different aspects of that work in the coming weeks.
 
@@ -57,11 +56,12 @@ One of the primary ways that systems "talk" to one another is through Applicatio
 ---
 
 ## Definition
+
 # Archival Repository (Physical)
 
 An archival **repository** describes a physical location where an archive stores the physical holdings of their collection. Ideally, this is a secure and stable environment to combat against risk of damage from threats like water, heat and pests over the long-term both in service of preservation and access/retrieval.
 
-<!--presenter notes 
+<!--presenter notes
 
 To approach the topic of systems used in a digital repository (and defining what a digital repository is), let’s start by exploring the systems that support a physical archival repository.
 
@@ -72,12 +72,13 @@ An archival repository is a physical place where archives are kept. The physical
 ---
 
 # System Types - Physical Based
+
 - **Collection Management**: to manage individual objects
 - **Descriptive**: to manage intellectual arrangement/description
 - **Catalog**: to manage bibliographic descriptions
 - **Request & Patron**: Manage reading room requests, reproduction and other orders.
 
-<!--presenter notes 
+<!--presenter notes
 
 Let’s imagine we are working in a purely physical repository: just record boxes on shelves, no digital items. That would be pretty rare today, but for the sake of this example, let's focus only on the systems that help manage physical collections. Let's pretend it's the year 1995.
 
@@ -88,8 +89,8 @@ Oftentimes, these systems work separate from one another. For example, you would
 
 ---
 
-
 # System Types
+
 - **Collection Management**: to manage individual objects
 - **Descriptive**: to manage intellectual arrangement/description
 - **Catalog**: to manage bibliographic descriptions
@@ -104,7 +105,7 @@ A digital repository is like the electronic equivalent of the library stacks… 
 <div class="author">Rachael Zipperer</div>
 <div class="work">Masters Candidate at the University of Texas School of Information, 2019</div>
 
-<!--presenter notes 
+<!--presenter notes
 
 Link to Rachael’s blog post: https://www.tdl.org/2019/04/what-is-a-digital-repository/
 
@@ -123,6 +124,7 @@ A digital repository is just one layer in a larger system that tracks both the p
 Just like physical stacks are supported by multiple systems, a digital repository is supported by multiple systems too.”
 
 -->
+
 ---
 
 # Systems Integration
@@ -131,7 +133,7 @@ Over time these systems started to become **integrated** with one another.
 
 <!-- Presenter notes
 
-While no perfect system of integrated systems exists, we are seeing more of an effort to make each of these system types work with one another. There are many reasons behind this push, and likely has had a lot to do with collections becoming increasingly online/networked. By nature, a network exchanges information, and in order to do that, systems need to be able to "talk" to each other in a way that makes them mutually understandable to one another. 
+While no perfect system of integrated systems exists, we are seeing more of an effort to make each of these system types work with one another. There are many reasons behind this push, and likely has had a lot to do with collections becoming increasingly online/networked. By nature, a network exchanges information, and in order to do that, systems need to be able to "talk" to each other in a way that makes them mutually understandable to one another.
 
 We also saw an extra push during COVID lockdown: this event increased patron expectations be able to look at materials in an online-only setting.
 
@@ -140,6 +142,7 @@ We also saw an extra push during COVID lockdown: this event increased patron exp
 ---
 
 ## Definition
+
 # Technology "Stack"
 
 A **technology stack** (or just "stack" for short) refers to a layered set of technologies or systems that work together in a structured way.
@@ -158,7 +161,7 @@ Examining examples of technology stacks helps us see how different systems commu
 
 ---
 
-### **List of Digital Repository System Functions**  
+### **List of Digital Repository System Functions**
 
 <style>
 .system-list {
@@ -196,7 +199,6 @@ Examining examples of technology stacks helps us see how different systems commu
   <li><span class="icon">📝</span>Workflow Management</li>
 </ul>
 
-
 <!--presenter notes
 
 As you can see, the systems that support digital repository operations are varied. I’ll go through each of these next, but it’s worth keeping in mind that they rarely work in isolation. In practice, digital repository systems are often bundled together and handle multiple functions at the same time.
@@ -219,7 +221,8 @@ While I’m going to define each system function one-by-one, remember: real inst
 
 ---
 
-# 📖 Descriptive and Bibliographic  
+# 📖 Descriptive and Bibliographic
+
 **Role:** System of record for description/authoritative metadata
 
 - Organizes materials using metadata standards
@@ -235,7 +238,8 @@ Please note that my use of "front-facing" or "front-end" refers to the parts of 
 
 ---
 
-# 🖼️ Digitization Workflow  
+# 🖼️ Digitization Workflow
+
 **Role:** Manage scanning and reformatting workflows
 
 - Manages file creation
@@ -245,7 +249,8 @@ Please note that my use of "front-facing" or "front-end" refers to the parts of 
 
 ---
 
-# 📁 Digital/Media Asset Management 
+# 📁 Digital/Media Asset Management
+
 **Role:** Manage digital files for access, reuse and distribution
 
 - Store and organize access-ready files
@@ -254,8 +259,10 @@ Please note that my use of "front-facing" or "front-end" refers to the parts of 
 
 ---
 
-# 🏛️ Digital Preservation  
-**Role:** Ensure long-term accessibility, integrity, authenticity  
+# 🏛️ Digital Preservation
+
+**Role:** Ensure long-term accessibility, integrity, authenticity
+
 - Coordinate in/outflow of information packages
 - Generate and apply provenance/preservation metadata
 - Convert/migrate data objects to accessible formats
@@ -263,16 +270,18 @@ Please note that my use of "front-facing" or "front-end" refers to the parts of 
 
 ---
 
-# 🌍 Public Access and Discovery  
-**Role:** Provide user-facing tools to search, browse, and access digital materials.  
+# 🌍 Public Access and Discovery
 
-- Aggregate metadata from multiple sources  
+**Role:** Provide user-facing tools to search, browse, and access digital materials.
+
+- Aggregate metadata from multiple sources
 - Provide dynamic search and discovery across various systems of record
 
 ---
 
-# 📂 Metadata Management  
-**Role:** Standardize, transform, and distribute metadata.  
+# 📂 Metadata Management
+
+**Role:** Standardize, transform, and distribute metadata.
 
 - Normalizes metadata for consistency and accessibility
 - Maps fields between different schemas
@@ -281,26 +290,29 @@ Please note that my use of "front-facing" or "front-end" refers to the parts of 
 ---
 
 # 📊 Storage Infrastructure
+
 **Role:** Manage storage environments
 
 - Manage and report on space capacity/constraints
 - Maintain administrative metadata
-- Detect and prevent data corruption/errors  
+- Detect and prevent data corruption/errors
 
 ---
 
-# 🔐 Rights and Access  
+# 🔐 Rights and Access
+
 **Role:** Manage permissions, restrictions, copyright compliance
 
 - Control who can view, edit, or download files
 - Control where access is granted (on/offsite)
-- Track copyright & licensing information  
-- Support authentication and authorization  
+- Track copyright & licensing information
+- Support authentication and authorization
 
 ---
 
-# 📝 Workflow and Project Management  
-**Role:** Track digitization, preservation, and archival operations.  
+# 📝 Workflow and Project Management
+
+**Role:** Track digitization, preservation, and archival operations.
 
 - Organize tasks, project timelines
 - Orchestrate handoffs between various systems
@@ -333,6 +345,7 @@ These lists show how many tools can fill the same function.
 ---
 
 # Integrating Systems
+
 ## How to Knit Software Systems Together
 
 <img src="img/week_04_knit.gif">
@@ -348,11 +361,13 @@ In the early days of digital archiving and preservation, a variety of platforms 
 ---
 
 ## Question
+
 # Why might one system need to communicate with another?
 
 ---
 
 # Challenges of Disconnected Systems
+
 ❌ Redundant: The same information must be entered multiple times across systems.
 ❌ Human error: Manual updates encourage mistakes.
 ❌ Inconsistent: If metadata changes in one system, other systems may not get updated readily.
@@ -360,6 +375,7 @@ In the early days of digital archiving and preservation, a variety of platforms 
 ---
 
 ## Definition
+
 # Systems Integration
 
 <div class="quote">A functional coupling between software applications to act as a coordinated whole.</div>
@@ -378,6 +394,7 @@ In addition, integration allows you to maintain your current system “ecosystem
 -->
 
 ---
+
 <div class="pancake">🥞</div>
 
 # <center>Short Stack: Bentley Systems Integration</center>
@@ -397,11 +414,12 @@ This is a screenshot of the system Archivematica. You will be using the Archivem
 ---
 
 # 🏛️ Digital Preservation System
+
 ## Archivematica
 
-* Open source; web browser-based (aka "SaaS")
-* Modeled after OAIS
-* Knits together various <a href="https://wiki.archivematica.org/Getting_started#Projects" target="_blank">**microservices**</a> to get lots of small and large jobs done, usually in a specific order, and following specific rules/policies.
+- Open source; web browser-based (aka "SaaS")
+- Modeled after OAIS
+- Knits together various <a href="https://wiki.archivematica.org/Getting_started#Projects" target="_blank">**microservices**</a> to get lots of small and large jobs done, usually in a specific order, and following specific rules/policies.
 
 <!--presenter notes
 
@@ -412,6 +430,7 @@ Don't worry, "SaaS", "open source" and "microservice" are defined in the next fe
 ---
 
 ## Definition
+
 # Software as a Service (SaaS) - 1/2
 
 **Software as a Service (SaaS)** refers to any system that provides its services via the cloud.
@@ -427,6 +446,7 @@ A popular archives-specific example of a SaaS platforms are Archivematica, Archi
 ---
 
 ## Definition
+
 # Software as a Service (SaaS) - 2/2
 
 SaaS benefits
@@ -438,6 +458,7 @@ SaaS benefits
 ---
 
 ## Definition
+
 # Open source
 
 **Open source** refers to software whose source code is made available to the public, allowing anyone to view, modify, distribute, and use it.
@@ -453,17 +474,18 @@ The key idea behind open-source software is that it promotes collaboration and t
 ---
 
 ## Definition
+
 # Microservice
 
 A **microservice** is an application responsible for performing a single or discrete set of functions/tasks.
 
 <!--presenter notes
 
-A microservice is an application designed to perform a single function within the digital curation and preservation process.  
+A microservice is an application designed to perform a single function within the digital curation and preservation process.
 
-The concept of a microservice was developed by the California Digital Library (CDL), which in 2009 introduced a new approach to the curation and preservation of digital objects. This reconceptualization challenged the assumption that “the curation and preservation of digital objects required the installation and operation of a single, long-lived application combining the necessary functions behind one user interface.”  
+The concept of a microservice was developed by the California Digital Library (CDL), which in 2009 introduced a new approach to the curation and preservation of digital objects. This reconceptualization challenged the assumption that “the curation and preservation of digital objects required the installation and operation of a single, long-lived application combining the necessary functions behind one user interface.”
 
-Instead, CDL proposed that “small, relatively simple utilities would pose fewer challenges in their development, deployment, maintenance, and enhancement than a large, integrated system, especially in the context of constant technological change.” Additionally, they noted that users could “easily adapt a set of distributed services to local conditions in different divisions and departments of the university, and easily replace each of them upon their obsolescence.” 
+Instead, CDL proposed that “small, relatively simple utilities would pose fewer challenges in their development, deployment, maintenance, and enhancement than a large, integrated system, especially in the context of constant technological change.” Additionally, they noted that users could “easily adapt a set of distributed services to local conditions in different divisions and departments of the university, and easily replace each of them upon their obsolescence.”
 
 -->
 
@@ -479,6 +501,7 @@ Instead, CDL proposed that “small, relatively simple utilities would pose fewe
 ---
 
 ## Definition
+
 # Normalize
 
 **Normalize** refers to the activity of transforming files into standardized formats suitable for long-term preservation and/or access.
@@ -499,11 +522,12 @@ Collections, or bodies of work, are called “resources”. Within each resource
 ---
 
 ## 📖 Descriptive & Bibliographic System
+
 # ArchivesSpace (Aspace)
 
-* Open-source; web-browser based
-* Intellectual arrangement; description
-* Supports hierarchical description following archival standards (e.g., DACS, EAD)  
+- Open-source; web-browser based
+- Intellectual arrangement; description
+- Supports hierarchical description following archival standards (e.g., DACS, EAD)
 
 ---
 
@@ -511,7 +535,8 @@ Collections, or bodies of work, are called “resources”. Within each resource
 
 ---
 
-## 📁 Digital/Media Asset Management System  
+## 📁 Digital/Media Asset Management System
+
 # DSpace
 
 - Web browser-based; Open source
@@ -519,7 +544,6 @@ Collections, or bodies of work, are called “resources”. Within each resource
 - Supports structured metadata (e.g., Dublin Core, MODS)
 - Supports persistent identifiers (e.g., Handles; sometimes DOIs)
 - Provides public-facing access
-
 
 <!--presenter notes
 
@@ -549,7 +573,7 @@ Before we look at the Bentley Library example, we should understand what the DCC
 
 <!--presenter notes
 
-The DCC Curation Lifecycle Model provides a high-level graphical overview of the stages required for successful curation and preservation of data, starting from initial conceptualization or receipt. This model can be used to plan activities within an organization or consortium to ensure all necessary stages are undertaken in the correct sequence. 
+The DCC Curation Lifecycle Model provides a high-level graphical overview of the stages required for successful curation and preservation of data, starting from initial conceptualization or receipt. This model can be used to plan activities within an organization or consortium to ensure all necessary stages are undertaken in the correct sequence.
 
 It enables granular functionality to be mapped against the lifecycle, helping to define roles and responsibilities and to build a framework of standards and technologies for implementation. Additionally, it supports the identification of extra steps that may be required, actions that are unnecessary for specific situations or disciplines, and ensures that processes and policies are thoroughly documented.
 
@@ -560,6 +584,7 @@ For more information, refer to the [DCC Curation Lifecycle Model PDF](https://ww
 ---
 
 ## Definition
+
 # Digital Curation
 
 **Digital curation** encompasses the selection, preservation, maintenance, collection, and archiving of digital assets, including data, documents, multimedia, and other digital objects. It involves managing the entire lifecycle of digital content to ensure its usability, integrity, authenticity, and accessibility over time.
@@ -574,15 +599,16 @@ Here’s my cleaned-up more accessible version of the Bentley Diagram.
 
 The Bentley Historical Library's integrated system achieved the following:
 
-- Provided archivists with access to the ArchivesSpace interface directly from the context of the Archivematica system. This allowed them to use information generated during the Archivematica ingest process to inform appraisal tasks.  
-- Enabled archivists to view ArchivesSpace resource records, add or edit archival descriptions, and create digital object instances in the finding aid—all without switching over to ArchivesSpace, using a tab within Archivematica.  
-- Archivematica creates preservation packages (AIPs) and can deposit content into DSpace, which Bentley uses as the repository and access layer.  
+- Provided archivists with access to the ArchivesSpace interface directly from the context of the Archivematica system. This allowed them to use information generated during the Archivematica ingest process to inform appraisal tasks.
+- Enabled archivists to view ArchivesSpace resource records, add or edit archival descriptions, and create digital object instances in the finding aid—all without switching over to ArchivesSpace, using a tab within Archivematica.
+- Archivematica creates preservation packages (AIPs) and can deposit content into DSpace, which Bentley uses as the repository and access layer.
 
 -->
 
 ---
 
 ## Definition
+
 # Application Programming Interface (API)
 
 **Application Programming Interfaces**, or APIs, provide a way for disparate systems to request and exchange data from each other without needing to understand the internal workings of the other.
@@ -591,7 +617,7 @@ The Bentley Historical Library's integrated system achieved the following:
 
 The interoperability of these systems at Bentley was achieved using APIs.
 
-Application Programming Interfaces, or APIs, provide a way for different software applications to communicate and request services or data from each other without needing to understand the internal workings of the other system. They enable applications to interact and collaborate, simplifying the development of interoperability.  
+Application Programming Interfaces, or APIs, provide a way for different software applications to communicate and request services or data from each other without needing to understand the internal workings of the other system. They enable applications to interact and collaborate, simplifying the development of interoperability.
 
 While not always required, APIs often use web protocols—sets of instructions specific to computers or servers within a network—to execute requests, update data, and perform other tasks.
 
@@ -602,12 +628,13 @@ APIs are very commonly used throughout digital repositories.
 ---
 
 # You have likely used an API unknowingly!
+
 - The weather app you use likely pulls in data from centralized weather forecast databases using APIs.
 - An airline booking website pulls in data from airline fare databases and filters the results to show you lowest fares.
 
 <!--presenter notes
 
-Let’s unpack what we just said about APIs and the web. Why do they often go hand in hand?  
+Let’s unpack what we just said about APIs and the web. Why do they often go hand in hand?
 
 A common way we send instructions to other computers around the world is by opening a web browser and typing in a URL to access a website. Here we are unknowingly prompting our web browser to send instructions to a server somewhere in the world.
 
@@ -618,6 +645,7 @@ We are all very used to using HTTP for our own, human-centric purposes, especial
 ---
 
 ## Definition
+
 # Hypertext Transfer Protocol (HTTP)
 
 **Hypertext Transfer Protocol (HTTP)** is the foundation of communication on the web. It is the protocol that allows computers to exchange data over the World Wide Web.
@@ -632,6 +660,7 @@ We are all very used to using HTTP for our own, human-centric purposes, especial
 ---
 
 ## Definition
+
 # JavaScript Object Notation (JSON)
 
 **JavaScript Object Notation (JSON)** (pronounced "jay-sohn") is a lightweight, structured data format used for exchanging information between systems.
@@ -651,6 +680,7 @@ When we requested data from the Library of Congress API, the response came back 
 ---
 
 ## Definition
+
 # Endpoint
 
 An API **endpoint** is a _specific URL_ where an API receives requests and sends back responses.
@@ -675,8 +705,8 @@ The documentation tells me that the specific endpoint is called `/repositories`.
 
 ---
 
-
 ## Definition
+
 # REpresentational State Transfer (REST)
 
 Representational State Transfer **(REST)** is a set of instructions that are transmitted between computers using HTTP.
@@ -706,7 +736,6 @@ Computer A: "Hello, can I `PUT` some data into an existing record?"
 
 Computer B: "Sure, the existing record has been updated."
 Computer B (alt): "Nope, you don't have permission to do that."
-
 
 ---
 
@@ -750,6 +779,7 @@ If you do not have the pretty-print option in your browser, you can copy and pas
 </div>
 
 Using just your browser, you:
+
 - Sent an API request to the Library of Congress API.
 - Used the `/search/` **endpoint** to pass keyword search terms and get matching results back.
 - Filtered results matching "maps" (`q=maps`) and return it in JSON (`fo=json`).</i>
@@ -771,6 +801,7 @@ FO = "Format"
 </div>
 
 Inspect Steps:
+
 - Open Inspect
 - Click the "Network" tab and type in "search/" into the filter field.
 - Click the result that comes up and look at its "Request Method": it will be listed as `GET`.
@@ -819,12 +850,15 @@ In the Bentley integration system, we learned that Archivematica, a web-based sy
 
 ---
 
-# APIs enable...  
+# APIs enable...
+
 **From within Archivematica (Appraisal tab):**
+
 - `GET` ASpace resource records/hierarchies
 - `PUT` updates/links back to ArchivesSpace
 
 **From within ASpace:**
+
 - `POST` Digital Object records linked to Archivematica outputs
 - `PUT` descriptive/rights metadata updates to existing records
 
@@ -841,6 +875,7 @@ Here we are seeing Archivematica calling up the archival object tree for a singl
 ---
 
 ## Weekly Activity
+
 # Short Stack 🥞
 
 Start: <a href="https://digital-archives.github.io/HISTGA1011/activities/tech_stack.html" target="_blank">https://digital-archives.github.io/HISTGA1011/activities/tech_stack.html</a>

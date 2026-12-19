@@ -18,7 +18,6 @@ style: |
 
 Now the theme is embedded and should absolutely work 🎉
 
-
 # This should be rose
 
 Text should be huge and salmon-colored.

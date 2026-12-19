@@ -12,11 +12,11 @@ has_children: false
 
 For this week’s activity, we will be stepping through parts of Claire Fox and Ethan Gates’ Emulation Tutorial: <https://eaasi.gitlab.io/program_docs/intro-emulation-workshop/index.html>
 
-****
+---
 
 This tutorial will give you some hands-on experience installing and using emulators, both on your computer and virtually through the EaaSI browser-based Sandbox: <https://sandbox.eaasi.cloud/eaasi/#/portal/welcome>
 
-****
+---
 
 Here are the steps to take:
 
@@ -40,7 +40,7 @@ Here are the steps to take:
 
   - Follow all the steps in this section until the end.
 
-****
+---
 
 **Submit a reflection and your software scavenger hunt spreadsheet in Brightspace**
 

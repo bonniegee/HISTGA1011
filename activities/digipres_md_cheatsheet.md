@@ -28,9 +28,9 @@ has_children: false
 
 - `<mets:metsHdr>` which normally indicates the version of **METS** is missing in this file. I'm not sure why!
 - The attributes of `<mets:mets>` show us that the:
-    - **METS version** used is ambiguous. I derived this example from the [PREMIS XML Usage Examples](https://www.loc.gov/standards/premis/examples.html) page. The specific XML file that you used for this assignment is listed as using version 2.1 (I didn't expect you to figure this out, but in case you were curious!)
-    - **PREMIS version** used is **2.0** (`xmlns:premis="info:lc/xmlns/premis-v2"`)
-    - **MODS version** is **3.3** (`xmlns:mods="http://www.loc.gov/mods/v3"`).
+  - **METS version** used is ambiguous. I derived this example from the [PREMIS XML Usage Examples](https://www.loc.gov/standards/premis/examples.html) page. The specific XML file that you used for this assignment is listed as using version 2.1 (I didn't expect you to figure this out, but in case you were curious!)
+  - **PREMIS version** used is **2.0** (`xmlns:premis="info:lc/xmlns/premis-v2"`)
+  - **MODS version** is **3.3** (`xmlns:mods="http://www.loc.gov/mods/v3"`).
 
 ##### **3. Descriptive Metadata (`<mets:dmdSec>`)**
 
@@ -47,6 +47,7 @@ has_children: false
 - **Rights Metadata (`<mets:rightsMD>`)** – **Not explicitly included**. Instead, we see `<mets:mdWrap MDTYPE="PREMIS:AGENT">`, which signals that elements inside `<xmlData>` should be interpreted using PREMIS rather than METS.
 
 ##### **5. File Section (`<mets:fileSec>`)**
+
 - Here we see a list of four files. Two are high-resolution TIFF files and another two are lower-resolution JPG files. Each uses `<mets:FLocat>` (File Location) to point to a URL.
 
 ##### **6. Structural Map (`<mets:structMap>`)**
@@ -73,10 +74,10 @@ _Note_: Most PREMIS within this file does not declare a namespace (e.g. `<premis
 #### **Environment**
 
 - There is an <environment> section, listing:
-    - Software required: **Adobe Acrobat (5.0), Windows XP**.
-    - Hardware details:
-        - **Processor**: Intel x86 (60 MHz minimum).
-        - **Memory**: 64 MB RAM (32 MB minimum).
+  - Software required: **Adobe Acrobat (5.0), Windows XP**.
+  - Hardware details:
+    - **Processor**: Intel x86 (60 MHz minimum).
+    - **Memory**: 64 MB RAM (32 MB minimum).
 
 #### **Agents**
 

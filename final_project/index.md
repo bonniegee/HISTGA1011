@@ -11,7 +11,7 @@ has_children: true
 
 For your final project, you will develop a **Digitization and Access Plan** (hereafter known as the "Plan") for a group of materials that are not currently available online—even though these materials may be accessible in person (e.g., in a reading room). This project will consist of a written <a href="https://digital-archives.github.io/HISTGA1011/final_project/paper_structure" target="_blank">paper</a> and an accompanying <a href="https://digital-archives.github.io/HISTGA1011/final_project/presentation" target="_blank">presentation</a>, which you will deliver on the last day of class.
 
-To guide your progress, you will submit an <a href="https://digital-archives.github.io/HISTGA1011/final_project/abstract" target="_blank">abstract</a> mid-way through the semester as a check-in to ensure you have identified a suitable group of materials to work with, and are on track with your project. 
+To guide your progress, you will submit an <a href="https://digital-archives.github.io/HISTGA1011/final_project/abstract" target="_blank">abstract</a> mid-way through the semester as a check-in to ensure you have identified a suitable group of materials to work with, and are on track with your project.
 
 See the <a href="https://digital-archives.github.io/HISTGA1011/schedule/" target="_blank">class schedule</a> for due date details.
 
@@ -43,6 +43,7 @@ To ensure a well-rounded project, your candidate collection records must meet th
 ## Project Goals
 
 Your final paper and presentation should:
+
 - **Demonstrate the significance** of the materials you selected and why they should be prioritized for access.
 - **Articulate the technical, labor, and logistical considerations** involved in not only getting the materials online, but also promoting their discovery and access.
 - **Explain how the project aligns with institutional priorities** and contributes to broader digital preservation and archiving efforts.

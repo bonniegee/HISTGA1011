@@ -4,15 +4,16 @@ size: 16:9
 theme: rose-pine-dawn
 html: true
 paginate: true
-
 ---
 
 # Application Programming Interfaces (API)
+
 Mary Kidd
 
 ---
 
 # Today
+
 - What is an API?
 - What are they used for in libraries, archives and special collections?
 - What are some API tools?
@@ -24,6 +25,7 @@ Mary Kidd
 ---
 
 ## Example
+
 # Preservica-ArchivesSpace Integration
 
 **ArchivesSpace** and **Preservica** exchange information with one another and update each other. This sort of relationship between systems is called an **integration**.
@@ -31,6 +33,7 @@ Mary Kidd
 ---
 
 ## System
+
 # ArchivesSpace
 
 **ArchivesSpace** (aka "ASpace") is the system of record for descriptive metadata of archival content.
@@ -44,6 +47,7 @@ At Yale, it is known by its branded name <a href="https://archives.yale.edu/" ta
 ---
 
 ## System
+
 # Preservica
 
 **Preservica** is the system of record for the digital files and information about actions performed on them within the digital preservation system (such as ingest, file characterization and migration).
@@ -74,7 +78,6 @@ Example of an ingested file
 # In ArchivesSpace, Preservica creates a new and unpublished **digital object (DO)** record in ASpace linked to a parent archival object (AO) record and includes **a link back to files in Preservica**.
 
 ---
-
 
 # This allows staff using ASpace to see at a glance whether a particular item has been ingested to Preservica.
 
@@ -137,6 +140,7 @@ Example of an ingested file
 ---
 
 ## Definition
+
 # CRUD
 
 **CRUD** is an acronym that stands for **Create, Read, Update and Delete**, and describes 99% of what you can do within a database system.
@@ -146,6 +150,7 @@ Example of an ingested file
 ---
 
 ## Definition - 1/3
+
 # Application Programming Interface (API)
 
 **Application Programming Interfaces**, or APIs, provide a way for disparate systems to request and exchange data from each other without needing to understand the internal workings of the other.
@@ -159,6 +164,7 @@ Application Programming Interfaces, or APIs, provide a way for different softwar
 ---
 
 ## Definition - 2/3
+
 # Application Programming Interface (API)
 
 **APIs** use web protocols to execute CRUD operations between computers connected through networks.
@@ -166,6 +172,7 @@ Application Programming Interfaces, or APIs, provide a way for different softwar
 ---
 
 ## Definition - 3/3
+
 # Application Programming Interface (API)
 
 There are two main actors in an API request: the **client** (the person making the API request) and the **host** (the server taking the API request).
@@ -177,11 +184,13 @@ There are two main actors in an API request: the **client** (the person making t
 ---
 
 ## Mini Lesson
+
 # Web Foundations
 
 ---
 
 ## Definition
+
 # Hypertext Document
 
 A **hypertext document** is a type of electronic document that contains hyperlinks to other documents or resources. A type of hypertext document we are all familiar with is a website.
@@ -206,6 +215,7 @@ A hypertext document is a type of electronic document that contains links to oth
 ---
 
 ## Definition
+
 # Hypertext Markup Language (HTML)
 
 **Hypertext Markup Language (HTML)** is used for creating websites and other types of documents that can be displayed in a web browser.
@@ -221,6 +231,7 @@ In the example of the screen, I have demonstrated how a link is coded using HTML
 ---
 
 ## Definition
+
 # Hyperlink
 
 A **hyperlink** or shortened to **link** is an _interactive component_ (i.e. text, graphic) of a website that, when clicked, brings the user to another part of the web.
@@ -231,7 +242,7 @@ What user sees:
 Here is <a href=”aplace.go”>a link</a>.
 
 What HTML looks like:
-Here is ```<a href="aplace.go">``` a link```</a>```.
+Here is `<a href="aplace.go">` a link`</a>`.
 
 ---
 
@@ -350,6 +361,7 @@ I want to step us in a bit more depth what happens behind the scenes when HTTP r
 ---
 
 ## Definition
+
 # Internet Protocol (IP) Address
 
 An **internet protocol (IP) address** is a numerical label assigned to each device that participates in the web.
@@ -381,8 +393,8 @@ The reason why your browser looks up IPs is because computers like to communicat
 
 ---
 
-
 ## Definition
+
 # Transmission Control Protocol (TCP)/Internet Protocol (IP) TCP/IP
 
 TCP/IP stands for **Transmission Control Protocol (TCP)/Internet Protocol (IP)**, and is a family of communication protocols used to connect computer systems in a network.
@@ -433,6 +445,7 @@ IP (Internet Protocol) is a connectionless, best-effort protocol that provides t
 4. Open Inspect.
 
 <!-- The instructions following this will be specific to the Chrome browser using a Mac. -->
+
 ---
 
 <div class="shapes">
@@ -458,6 +471,7 @@ IP (Internet Protocol) is a connectionless, best-effort protocol that provides t
 ---
 
 ## Question
+
 # In the activity you just did, can you identify who the **client** and **host** were?
 
 ## Hint: One of them was your web browser.
@@ -465,6 +479,7 @@ IP (Internet Protocol) is a connectionless, best-effort protocol that provides t
 ---
 
 ## Definition
+
 # HyperText Transfer Protocol (HTTP)
 
 **Hypertext Transfer Protocol (HTTP)** is a communication protocol through which networked computers exchange data.
@@ -472,6 +487,7 @@ IP (Internet Protocol) is a connectionless, best-effort protocol that provides t
 ---
 
 ## Definition
+
 # REpresentational State Transfer (REST) Architecture
 
 Representational State Transfer **(REST)** is a set of _request types_ that can be transmitted using HTTP.
@@ -536,11 +552,13 @@ Computer B: "Sure thing! Your requested record has been deleted."
 ---
 
 # **Q:** How do you obtain a **key**?
+
 # **A:** Depends! Sometimes you can just sign up for one (for free, or for a fee; usually read-only); other times you have to ask a system administrator to set your access up for you.
 
 ---
 
 ## Definition
+
 # Session Token
 
 An API **Session Token** is a unique ID transmitted back to the client that is valid for a specific period of time.
@@ -564,11 +582,13 @@ An API **Session Token** is a unique ID transmitted back to the client that is v
 ---
 
 # **General API Request Structure**
+
 `Request Type` /`endpoint`
 
 ---
 
 ## Definition
+
 # Endpoint
 
 An API **endpoint** is a _specific URL_ where an API receives requests and sends back responses, like `/api/resource/12345`.
@@ -603,6 +623,7 @@ The documentation tells me that the specific endpoint is called `/repositories`.
 ---
 
 ## **Example API Documentation**
+
 # https://archivesspace.github.io/archivesspace/api/
 
 ---
@@ -612,6 +633,7 @@ The documentation tells me that the specific endpoint is called `/repositories`.
 ---
 
 ## Definition
+
 # JavaScript Object Notation (JSON)
 
 **JavaScript Object Notation (JSON)** (pronounced "jay-sohn") is a structured data format used for exchanging information between systems.
@@ -661,6 +683,7 @@ If you do not have the pretty-print option in your browser, you can copy and pas
 </div>
 
 Using just your browser, you just:
+
 - Sent an API request to the Library of Congress API.
 - Used the `/search/` **endpoint** to pass keyword search terms and get matching results back.
 - Filtered results matching "maps" (`q=maps`) and return it in JSON (`fo=json`).</i>
@@ -771,7 +794,6 @@ curl -s -G \
 ---
 
 <img src="img/miap/postman.png" alt="Screenshot of the Postman software application.">
-
 
 ---
 

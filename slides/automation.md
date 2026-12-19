@@ -4,7 +4,6 @@ size: 16:9
 theme: rose-pine-dawn
 html: true
 paginate: true
-
 ---
 
 # Automation and Scripting
@@ -12,6 +11,7 @@ paginate: true
 ---
 
 # Today
+
 - **Settle in/Reminders/Announcements** (15 min)
 - **Discuss Last Week's Activity** (20 min)
 - **Lecture: Automation and Scripting** (45 min)
@@ -72,6 +72,7 @@ Allow systems to “talk” to each other
 ---
 
 ## Definition
+
 # Terminal (1/2)
 
 **Terminal** is an application that provides a way for users to interact with their computer by typing in commands. In response to commands, terminal returns outputs and messages.
@@ -87,6 +88,7 @@ Most operating systems, like Windows or Mac machines, come with some sort of ter
 ---
 
 ## Definition
+
 # Terminal (2/2)
 
 You can think of terminal like a piece of software, like Adobe Photoshop. Just as Photoshop’s purpose is to provide a workspace for creating and editing images, the terminal’s purpose is to provide a space for interacting with your computer’s **command line** (definition in the next slide).
@@ -94,6 +96,7 @@ You can think of terminal like a piece of software, like Adobe Photoshop. Just a
 ---
 
 ## Definition
+
 # Command Line (1/2)
 
 The **command line** provides the user a text-based interface where users type instructions for the computer to execute. Each command you type tells the system what to do, like "Go to this folder".
@@ -113,6 +116,7 @@ All Mac and Windows machines come with a terminal program. Meaning, there isn’
 ---
 
 ## Definition
+
 # Command Line (2/2)
 
 You can think of the command line as the terminal’s palette. For example, in Photoshop, you have tools to apply a color, texture, or filter. Similarly, the command line provides a set of tools and actions you can use to interact with your computer in specific ways. And better yet, the majority of these tools are **open-source** and **free to use**.
@@ -129,6 +133,7 @@ It is also easy to learn, in part because it has been around for so long, and ha
 ---
 
 ## Definition
+
 # Shell (1/2)
 
 The **shell** is the program that interprets the commands you type in the command line. It processes your instructions and communicates with the operating system to perform the requested tasks, such as creating files or running scripts.
@@ -142,6 +147,7 @@ A shell is a specific command-line interpreter that takes input from the user, i
 ---
 
 ## Definition
+
 # Shell (2/2)
 
 There are many different types of shells such as PowerShell (windows), bash (Mac), zsh (Mac). You can think of the shell as a specific type of engine that interprets the commands input into it, into specific actions your computer will do for you.
@@ -150,11 +156,11 @@ There are many different types of shells such as PowerShell (windows), bash (Mac
 
 # Understanding Shell, Terminal, and Command Line
 
-| **Component** | **Emoji** | **Analogy**                        |
-|---------------|-----------|-------------------------------------|
-| **Shell**     | 🛠️        | The engine that processes commands. |
-| **Terminal**  | 💻        | The application where commands are typed. |
-| **Command Line** | 🖋️       | The canvas where you write the commands. |
+| **Component**    | **Emoji** | **Analogy**                               |
+| ---------------- | --------- | ----------------------------------------- |
+| **Shell**        | 🛠️        | The engine that processes commands.       |
+| **Terminal**     | 💻        | The application where commands are typed. |
+| **Command Line** | 🖋️        | The canvas where you write the commands.  |
 
 ---
 
@@ -304,7 +310,7 @@ _Think of variables as shelves with labels that hold a piece of information. So 
 
 ---
 
-## Question 
+## Question
 
 # Imagine you need to quickly find out what version of your operating system you’re using.
 
@@ -313,7 +319,9 @@ What steps would you take to find the same information using your mouse and keyb
 ---
 
 ## Definition
+
 # Command line tool
+
 —
 
 A type of computer program that is designed to be executed through the command line.
@@ -327,11 +335,13 @@ So far, we have used the command line to run fairly simple commands using comman
 ---
 
 ## Definition
+
 # Package manager
 
 A type of command line tool that is used to automate the process of installing, updating, configuring, and removing software packages on a computer system.
 
 ---
+
 ## Package manager examples
 
 <br>
@@ -366,7 +376,6 @@ A type of command line tool that is used to automate the process of installing, 
   </div>
 </div>
 
-
 <!--presenter notes
 
 So how do you install programs in the command line? This is somewhat similar to how you would download and install a program through your Windows GUI: you go somewhere, download a file, unzip it, run the installer, check off some options, and now the program is ready to use on your computer.
@@ -382,6 +391,7 @@ Installing a program using a package manager makes installation a cinch, and is 
 ---
 
 ## Tool
+
 # rsync
 
 `rsync` is a command-line utility used for file synchronization and transfer. It copies and synchronizes files and directories between two locations locally or over a network.
@@ -403,6 +413,7 @@ We will always call the tool first. This tells the shell: "Hey, I want to use `r
 ```bash
 > rsync [Optional Modifiers] [SRC] [DEST]
 ```
+
 **Syntax** refers to the order in which to execute a line of code. It also includes the terminologies used in the command.
 
 **[Optional Modifiers]**: Additional options to customize how `rsync` runs (e.g., `-a`, `-v`, `--delete`).
@@ -430,11 +441,12 @@ rsync -avz /local/files/ mkidd@remote:/backup/files/
 ---
 
 ## Case Study
-# Digital Systems at Human Rights Watch 
 
- **Problem:** Archivist Nicole Martin noticed that using Mac’s Finder to transfer large amounts of files (>500 gigabytes) were failing mid-way through._ 
+# Digital Systems at Human Rights Watch
 
- **Solution:** Use the command line tool `rsync` to reliably transfer files.
+**Problem:** Archivist Nicole Martin noticed that using Mac’s Finder to transfer large amounts of files (>500 gigabytes) were failing mid-way through._
+
+**Solution:** Use the command line tool `rsync` to reliably transfer files.
 
 <!--presenter notes
 
@@ -492,6 +504,7 @@ Let’s look at a real rsync command used by the Johns Hopkins University Archiv
 ```bash
 $ rsync -av --progress 12345-bag.tar /mnt/sam/archiveimages/electronic-records/
 ```
+
 Using a text editor or pen/paper, spend 5 minutes writing out what you think this command is doing.
 
 For the not-so-obvious parts of the code (i.e. `-av` or `--progress`), consult rsync documentation online (search for "rsync documentation" in your web browser).
@@ -555,6 +568,7 @@ Take a minute or two to look at the chunk of code on screen, and write out what 
 ---
 
 ## Tool
+
 # ffmpeg
 
 Short for "Fast Forward MPEG" (but works with more than just MPEGs), **ffmpeg** is a multi-functional command line tool that allows you to quickly and efficiently work with media files.
@@ -624,6 +638,7 @@ Notice I've included ???. I don't want you to guess this time. Instead, I'd like
 ---
 
 # ffmprovisr
+
 ## <a href="https://amiaopensource.github.io/ffmprovisr/" target="_blank">https://amiaopensource.github.io/ffmprovisr/</a>
 
 _This app helps users through the command generation process so that more people can reap the benefits of FFmpeg._
@@ -635,6 +650,7 @@ _This app helps users through the command generation process so that more people
 ---
 
 ## Case Study
+
 # Python at the National Library of New Zealand
 
 ---
@@ -690,6 +706,7 @@ Extracting file signature information from unknown files
 ---
 
 ## Definition
+
 # Python
 
 **Python** is a high-level, interpreted programming language that was first released in 1991 by Guido van Rossum. It is designed to be easy to read and write, with a simple syntax and minimalistic approach to coding, making it a popular language for beginners and experts alike.
@@ -707,6 +724,7 @@ Python's popularity has grown rapidly over the years, and it is now one of the m
 ---
 
 ## Definition
+
 # Programming Library
 
 A **programming library** (aka "library") is a collection of pre-built functions that can be imported and used in your own Python code, rather than having to write everything from scratch.
@@ -720,6 +738,7 @@ Most programming languages, once installed on your workstation, come with a stan
 ---
 
 ## Tool
+
 # ArchivesSnake
 
 A Python Library enabling the user to query and update the underlying database of an ArchivesSpace instance.
@@ -727,6 +746,7 @@ A Python Library enabling the user to query and update the underlying database o
 ---
 
 ## Case Study
+
 # Alexander Turnbull Library Uses ArchivesSnake
 
 _Archivist Flora Feltham writes about their experience learning and working with Python in the context of an archive_
@@ -761,7 +781,7 @@ On slide is a screencap of a Python library called ArchivesSnake, which is somet
 
 This particular library does not come with Python. It has to be downloaded separately by the user.
 
-Python has a package manager known as pip3 that can make downloading these sorts of libraries easy. Similar to what we just saw with homebrew and chocolatey, if I wanted to install ArchivesSnake, I would use the pip3 package manager and type into my command line, pip3 install archivessnake, and voila, ArchivesSnake would be installed onto my computer in a matter of minutes. 
+Python has a package manager known as pip3 that can make downloading these sorts of libraries easy. Similar to what we just saw with homebrew and chocolatey, if I wanted to install ArchivesSnake, I would use the pip3 package manager and type into my command line, pip3 install archivessnake, and voila, ArchivesSnake would be installed onto my computer in a matter of minutes.
 
 -->
 
@@ -788,10 +808,10 @@ for root, dir_list, file_list in os.walk(top):
 <!-- Wrap in a container -->
 <div class="wrap-table">
 
-| **Code** | **Pseudocode** |
-| :-: | :-: |
-| `import os` | Import the **operating system module** to work with files and folders. |
-| `top = "D:\\example_folder_01\\collection"` | Let the value "top" equal the folder path. |
+|                     **Code**                     |                                                           **Pseudocode**                                                           |
+| :----------------------------------------------: | :--------------------------------------------------------------------------------------------------------------------------------: |
+|                   `import os`                    |                               Import the **operating system module** to work with files and folders.                               |
+|   `top = "D:\\example_folder_01\\collection"`    |                                             Let the value "top" equal the folder path.                                             |
 | `for root, dir_list, file_list in os.walk(top):` | For each **folder (`root`)**, its **subdirectories (`dir_list`)**, and its **files (`file_list`)** starting from the top folder... |
 
 </div>
@@ -800,17 +820,19 @@ for root, dir_list, file_list in os.walk(top):
 
 <div class="wrap-table">
 
-| **Code** | **Pseudocode** |
-| :-: | :-: |
-| `for item in file_list:` | ...and each file in the current folder... |
-| `file_path = os.path.join(root, item)` | Combine the folder path and file name into a **complete file path**. |
-| `if len(file_path) > 255:` | Check if the total path length (folder + filename) is **greater than 255 characters**... |
-| `print(file_path)` | ...and if it is, print the long file path to the **command line** so I can locate and fix it. |
+|                **Code**                |                                        **Pseudocode**                                         |
+| :------------------------------------: | :-------------------------------------------------------------------------------------------: |
+|        `for item in file_list:`        |                           ...and each file in the current folder...                           |
+| `file_path = os.path.join(root, item)` |             Combine the folder path and file name into a **complete file path**.              |
+|       `if len(file_path) > 255:`       |   Check if the total path length (folder + filename) is **greater than 255 characters**...    |
+|           `print(file_path)`           | ...and if it is, print the long file path to the **command line** so I can locate and fix it. |
+
 </div>
 
 ---
 
 ## Case Study
+
 # NYPL Digital Preservation
 
 NYPL's Digital Preservation department uses pandas to understand reports from Siegfried, to understand file format acquisition patterns.
@@ -869,6 +891,7 @@ https://www.crummy.com/software/BeautifulSoup/
 ---
 
 ## Weekly Activity
+
 # Scripting Reflection
 
 Start: <a href="https://digital-archives.github.io/HISTGA1011/activities/scripting_reflection.html" target="_blank">https://digital-archives.github.io/HISTGA1011/activities/scripting_reflection.html</a>

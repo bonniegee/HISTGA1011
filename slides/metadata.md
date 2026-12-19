@@ -4,7 +4,6 @@ size: 16:9
 theme: rose-pine-dawn
 html: true
 paginate: true
-
 ---
 
 # Digital Preservation Metadata
@@ -12,6 +11,7 @@ paginate: true
 ---
 
 # Today
+
 - **Settle in/Reminders/Announcements** (15 min)
 - **Discuss Last Week's Activity** (20 min)
 - **Lecture: Digital Preservation Metadata** (45 min)
@@ -32,11 +32,11 @@ Next class will be held virtually (I will remind you all again next week)
 
 # Why is preservation metadata important?
 
-* Discovery and access
-* Provenance and authenticity of digital objects
-* Asset management
-* Interoperability with other catalogs
-* Provides structure to complex objects
+- Discovery and access
+- Provenance and authenticity of digital objects
+- Asset management
+- Interoperability with other catalogs
+- Provides structure to complex objects
 
 <!--presenter notes
 
@@ -87,6 +87,7 @@ Image credit: https://www.themarginalian.org/2013/10/01/card-catalog-chronicle/
 ---
 
 ## Definition
+
 # Digital Preservation Metadata
 
 **Digital preservation metadata** refers to structured information that describes the long-term management and preservation of digital objects.
@@ -95,12 +96,12 @@ It encompasses various attributes and characteristics necessary for maintaining 
 
 ---
 
-# Preservation Metadata Types 
+# Preservation Metadata Types
 
-* Administrative
-* Structural
-* Technical
-* Descriptive
+- Administrative
+- Structural
+- Technical
+- Descriptive
 
 <!--presenter notes
 
@@ -111,30 +112,39 @@ These categories are derived from the Library of Congress’ Digital Preservatio
 ---
 
 ## Metadata Type
+
 # Administrative Metadata
+
 Provenance information, such as who has cared for the digital object, and what preservation actions have been performed on it, as well as rights and permission details.
 
 ---
 
 ## Metadata Type
+
 # Structural Metadata
+
 Captures relationships between different parts of an information package as well as logical structural relationships, such as which page follows which in a digitized book.
 
 ---
 
 ## Metadata Type
+
 # Technical Metadata
+
 Includes technical information that applies to any file type, such as information about the software and hardware on which the digital object can be rendered or executed, or checksums and digital signatures to ensure fixity and authenticity. It also includes content type-specific technical information, such as image width for an image or elapsed time for an audio file.
 
 ---
 
 ## Metadata Type
+
 # Descriptive Metadata
+
 Describes the intellectual entity through properties such as author and title, and supports discovery and delivery of digital content. It may also provide an historic context (i.e. this file was derived from a cassette tape)
 
 ---
 
 ## Definition
+
 # Metadata standard
 
 A **metadata standard** is a set of guidelines, rules, or best practices for describing data that has been established by a recognized organization or community.
@@ -148,6 +158,7 @@ A metadata standard is a set of guidelines, rules, or best practices for describ
 ---
 
 ## Definition
+
 # Metadata schema
 
 A **metadata schema** is a structured framework for organizing and describing information about a specific type of resource, like a document, image, or video.
@@ -161,12 +172,13 @@ A metadata schema is a specific implementation of a metadata standard and provid
 ---
 
 # Some Metadata Standards
+
 ## Specific to libraries and archives
 
-| Name | Acronym | Describes |
-| :-: | :-: | :-: |
-| Dublin Core | DC | Digital resources |
-| MAchine-Readable Cataloging | MARC | Bibliographic items |
+|            Name             | Acronym |      Describes      |
+| :-------------------------: | :-----: | :-----------------: |
+|         Dublin Core         |   DC    |  Digital resources  |
+| MAchine-Readable Cataloging |  MARC   | Bibliographic items |
 
 <!--presenter notes
 
@@ -179,6 +191,7 @@ These standards have enabled us to structure data about broad categories of thin
 ---
 
 ## Definition
+
 # Dublin Core
 
 Dublin Core is a metadata standard made specific for digital resources that live on the web/networked environments.
@@ -218,11 +231,11 @@ Dublin Core is a metadata standard made specific for digital resources that live
 
 # Schemas based on Dublin Core
 
-| Full Name | Acronym | Describes | Based on |
-| :-: | :-: | :-: | :-: |
-| Encoded Archival Description | EAD | Online finding aids | Dublin Core |
-| Visual Resources Association Core | VRACore | Visual materials/images | Dublin Core |
-| Public Broadcasting Metadata Dictionary | PBCore | Audiovisual materials | Dublin Core |
+|                Full Name                | Acronym |        Describes        |  Based on   |
+| :-------------------------------------: | :-----: | :---------------------: | :---------: |
+|      Encoded Archival Description       |   EAD   |   Online finding aids   | Dublin Core |
+|    Visual Resources Association Core    | VRACore | Visual materials/images | Dublin Core |
+| Public Broadcasting Metadata Dictionary | PBCore  |  Audiovisual materials  | Dublin Core |
 
 <!--presenter notes
 
@@ -233,13 +246,15 @@ For those very specific things, we have developed metadata schemas. For example,
 ---
 
 ## Definition
+
 # Metadata element - 1/2
 
-A __metadata element__ is a discrete piece of information that describes a digital or physical object. It provides descriptive, administrative, technical, or structural information about the object to facilitate its management, discovery, access, and preservation. 
+A **metadata element** is a discrete piece of information that describes a digital or physical object. It provides descriptive, administrative, technical, or structural information about the object to facilitate its management, discovery, access, and preservation.
 
 ---
 
 ## Definition
+
 # Metadata element - 2/2
 
 Metadata elements are typically organized into a standardized schema or framework to ensure consistency and interoperability across different systems, domains, and communities.
@@ -253,6 +268,7 @@ A metadata element is a discrete piece of information that describes a digital o
 ---
 
 ## Definition
+
 # Machine-Readable Cataloging (MARC)
 
 **Machine-Readable Cataloging (MARC)** is a standard for the representation and communication of bibliographic and related information in machine-readable form.
@@ -268,13 +284,15 @@ Each MARC record contains bibliographic data in a structured format that compute
 ---
 
 ## Definition
+
 # Metadata Object Description Schema (MODS) - 1/2
 
-__Metadata Object Description Schema (MODS)__ was developed as a simpler, more flexible, and more semantically rich alternative to MARC specifically for describing digital resources.
+**Metadata Object Description Schema (MODS)** was developed as a simpler, more flexible, and more semantically rich alternative to MARC specifically for describing digital resources.
 
 ---
 
 ## Definition
+
 # Metadata Object Description Schema (MODS) - 2/2
 
 While MODS shares some similarities with MARC in terms of descriptive elements and data structure, it offers greater flexibility, extensibility, and compatibility with XML-based technologies.
@@ -302,6 +320,7 @@ This screen capture shows the “MODS Elements and Attributes” Guidelines page
 ---
 
 ## Definition
+
 # eXtensible Markup Language (XML) - 1/2
 
 **EXtensible Markup Language (XML)** is a platform- and language-independent schema used for encoding and exchanging structured data on the internet.
@@ -321,6 +340,7 @@ Most metadata schemas are written in XML format, primarily because XML is platfo
 ---
 
 ## Definition
+
 # eXtensible Markup Language (XML) - 2/2
 
 XML **tags** are used to define a schema's elements. Tags can then be nested within one another to express certain attributes or relationship hierarchies.
@@ -382,7 +402,7 @@ In the example on the slide, we are seeing the start of information to do with o
 
 -->
 
---- 
+---
 
 **Attributes** (i.e. type="code" or authority="marccountry") can be added to an element to provide additional information about it.
 
@@ -408,7 +428,8 @@ For example, within the <placeTerm> element, we have two attributes listed: type
 
 ---
 
-## Definition 
+## Definition
+
 # Metadata Encoding and Transmission Standard (METS)
 
 The **Metadata Encoding and Transmission Standard (METS)** is a standard used for describing the structure and content of digital objects, such as digital collections, archives, and libraries.
@@ -421,16 +442,16 @@ The Metadata Encoding and Transmission Standard (METS) is a metadata standard us
 
 ---
 
-| Element / Tag | Section name |
-| :-: | :-: |
-| \<mets:mets> | METS |
-| \<mets:metsHdr> | METS Header |
-| \<mets:dmdSec> | Descriptive Metadata Section |
-| \<mets:amdSec> | Administrative Metadata Section |
-| \<mets:fileSec> | File Section |
-| \<mets:structMap> | Structural Map Section |
-| \<mets:structLink> | Structural Link Section |
-| \<mets:behaviorSec> | Behavior Section |
+|    Element / Tag    |          Section name           |
+| :-----------------: | :-----------------------------: |
+|    \<mets:mets>     |              METS               |
+|   \<mets:metsHdr>   |           METS Header           |
+|   \<mets:dmdSec>    |  Descriptive Metadata Section   |
+|   \<mets:amdSec>    | Administrative Metadata Section |
+|   \<mets:fileSec>   |          File Section           |
+|  \<mets:structMap>  |     Structural Map Section      |
+| \<mets:structLink>  |     Structural Link Section     |
+| \<mets:behaviorSec> |        Behavior Section         |
 
 <!--presenter notes
 
@@ -443,6 +464,7 @@ A METS file is typically composed of seven main sections: <metsHdr>, <dmdSec>, <
 ---
 
 ## METS
+
 # \<mets:mets>
 
 All METS files start off with a top-most \<mets:mets> tag, sometimes referred to as the “root”, establishing the namespaces and metadata schemas referenced throughout the rest of the file.
@@ -460,9 +482,10 @@ Second mets: This is the local name of the element within the METS namespace.
 ---
 
 ## Definition
+
 # Namespace
 
-A **namespace** is a collection of names which are used in XML documents as element and attribute names.  Namespaces are denoted in XML by stating the name of the namespace (mets) followed by a colon i.e. \<mets:[element]>
+A **namespace** is a collection of names which are used in XML documents as element and attribute names. Namespaces are denoted in XML by stating the name of the namespace (mets) followed by a colon i.e. \<mets:[element]>
 
 <!--presenter notes
 
@@ -476,7 +499,7 @@ Namespaces are a way of ensuring that the names of elements and attributes used 
 
 ```
 <mets:mets
-    xmlns:mets="http://www.loc.gov/METS/" 
+    xmlns:mets="http://www.loc.gov/METS/"
     xmlns:xlink="http://www.w3.org/1999/xlink"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 </mets:mets>
@@ -491,6 +514,7 @@ In this XML example, we start off with the root element <mets:mets>. This can be
 ---
 
 ## METS Header
+
 # \<mets:metsHdr>
 
 The Header <mets:metsHdr> contains administrative metadata about the METS file itself: the who/what/when of the file's creation. It usually positioned at the very top of the document.
@@ -513,7 +537,7 @@ Next, we have the <mets:metsHdr> element containing administrative metadata abou
     </mets:agent>
     <mets:agent ROLE="ARCHIVIST" TYPE="INDIVIDUAL">
       <mets:name>Ann Butler</mets:name>
-    </mets:agent> 
+    </mets:agent>
   </mets:metsHdr>
 </mets:mets>
 ```
@@ -529,6 +553,7 @@ We also are using the <mets:agent> sub-element attribute “CREATEDATE” to ind
 ---
 
 ## Descriptive Section
+
 # \<mets:dmdSec>
 
 The Descriptive Section \<mets:dmdSec> contains or links out to descriptive metadata for the resource being described.
@@ -576,10 +601,10 @@ Notice how each bibliographic tag starts with dc:. This is how we say, “This t
 ```
 <mets:mets>
   <mets:dmdSec ID="dmd001">
-    <mets:mdRef 
-      LOCTYPE="URN" 
-      MIMETYPE="application/xml" 
-      MDTYPE="EAD" 
+    <mets:mdRef
+      LOCTYPE="URN"
+      MIMETYPE="application/xml"
+      MDTYPE="EAD"
       LABEL="Berol Collection Finding Aid">
     urn:x-nyu:fales1735
     </mets:mdRef>
@@ -690,6 +715,7 @@ We can use the METS file, specifically the File Section element <fileSec> to exp
 -->
 
 ---
+
 ```
 <mets:mets>
   <mets:fileSec>
@@ -717,7 +743,6 @@ We repeat the <mets:file> tag for every file in this group.
 
 ---
 
-
 # Structure Map \<mets:structMap>
 
 Works with the File Section to define the order of digital objects. This enables digital objects to be presented to users of the digital library.
@@ -740,16 +765,16 @@ This information is used by things like the digital library front-end, so that t
     <div ID="book" TYPE="book">
       <div ID="pg1" ORDER="1" TYPE="page">
         <fptr FILEID="page1" />
-        <smLink 
-          xlink:href="http://example.com/thumbnail_page1.jpg" 
-          xlink:type="simple" 
+        <smLink
+          xlink:href="http://example.com/thumbnail_page1.jpg"
+          xlink:type="simple"
           xlink:role="alternate" />
       </div>
       <div ID="pg2" ORDER="2" TYPE="page">
         <fptr FILEID="page2" />
-        <smLink 
-          xlink:href="http://example.com/thumbnail_page2.jpg" 
-          xlink:type="simple" 
+        <smLink
+          xlink:href="http://example.com/thumbnail_page2.jpg"
+          xlink:type="simple"
           xlink:role="alternate" />
       </div></div></mets:structMap>
 </mets:mets>
@@ -779,6 +804,7 @@ Overall, the <smLink> element provides a way to associate metadata with specific
 An optional METS element where behaviors or actions can be associated with specific objects or sections within the digital object. The <behavior> element can be used to define behaviors that are intended to be performed by software systems that process METS files.
 
 ---
+
 ```
 <mets:mets>
   <mets:behaviorSec>
@@ -812,21 +838,22 @@ In this example, the <behavior> element is used to create a behavior called "pla
 ---
 
 ## Definition
+
 # PREservation Metadata Implementation Strategies (PREMIS)
 
 **PREMIS** is an implementation-neutral data dictionary that defines a core set of metadata elements for describing preservation objects and their associated metadata activities.
 
 ---
 
-# PREMIS Structure 
+# PREMIS Structure
 
-| Element / Tag |
-| :-: |
-| \<premis:objects> |
+|     Element / Tag      |
+| :--------------------: |
+|   \<premis:objects>    |
 | \<premis:environments> |
-| \<premis:agents> |
-| \<premis:events> |
-| \<premis:rights> |
+|    \<premis:agents>    |
+|    \<premis:events>    |
+|    \<premis:rights>    |
 
 <!--presenter notes
 
@@ -934,9 +961,11 @@ In this case, a person–Mary Kidd–performed a file format identification step
 
 - METS describes the digital objects themselves
 - PREMIS describes/logs events that happen/ed to digital objects
+
 * METS _typically_ will contain PREMIS data
 
 ---
+
 ```
 <mets:mets>
   ...
@@ -974,6 +1003,7 @@ Next, we declare the event type (“format identification”), declare when the 
 ---
 
 ## Weekly Activity
+
 # Digital Preservation Metadata
 
 Start: <a href="https://digital-archives.github.io/HISTGA1011/activities/metadata.html" target="_blank">https://digital-archives.github.io/HISTGA1011/activities/metadata.html</a>

@@ -4,7 +4,6 @@ size: 16:9
 theme: rose-pine-dawn
 html: true
 paginate: true
-
 ---
 
 # Open Archival Information System (OAIS)
@@ -12,6 +11,7 @@ paginate: true
 ---
 
 # Today
+
 - **Settle in/Reminders/Announcements** (15 min)
 - **Lightning Talks: Data Object** (50 min)
 - **Break** (10 min)
@@ -22,8 +22,8 @@ paginate: true
 
 # Announcements
 
-* April 15: Site visit to Museum of Modern Art (MoMA) with archivist Ana Marie.
-* <a href="https://2026.code4lib.org/" target="_blank">code4lib conference</a> (both online and virtual) in Philadelphia
+- April 15: Site visit to Museum of Modern Art (MoMA) with archivist Ana Marie.
+- <a href="https://2026.code4lib.org/" target="_blank">code4lib conference</a> (both online and virtual) in Philadelphia
 
 ---
 
@@ -34,6 +34,7 @@ Spend 5 minutes each talking your your data object while we look at your entry i
 ---
 
 ## Lecture
+
 # Open Archival Information System (OAIS)
 
 ---
@@ -43,6 +44,7 @@ Spend 5 minutes each talking your your data object while we look at your entry i
 ---
 
 ## Text
+
 # Reference Model for an Open Archival Information System (OAIS)
 
 The **Reference Model for an Open Archival Information System** was developed for use in facilitating a broad, discipline-independent consensus on the requirements for an OAIS archive or repository to provide long-term preservation of digital information.
@@ -56,6 +58,7 @@ The Reference Model for an Open Archival Information System (OAIS) document was 
 ---
 
 # OAIS Model Background
+
 - The OAIS Reference Model became an international standard in 2003 as **ISO 14721:2003**.
 - Consultative Committee for Space Data Systems (CCSDS) initiated its development in the late 1990s.
 
@@ -63,12 +66,11 @@ The Reference Model for an Open Archival Information System (OAIS) document was 
 
 ![height:600px](img/week_02_standards_timeline.png)
 
-
 <!--presenter notes
 
 Diagram from: https://muse.jhu.edu/article/223247
 
-This diagram provides a timeline for some of the earliest developed digital preservation standards. 
+This diagram provides a timeline for some of the earliest developed digital preservation standards.
 
 Notice that there are two "tracks": One for the OAIS, and another for TRAC for “Trustworthy Repositories Audit & Certification”. Though we will not be focusing specifically on TRAC today, you can see that TRAC and OAIS influenced one another over the course of time. If you are ever curious about TRAC, I set aside a resource in the Course Reserves that details the audit process, checklist, and examples of institutions seeking TRAC certification.
 
@@ -93,6 +95,7 @@ Source: These bullets are derived from a SERI Educational Webinar, which you can
 ---
 
 # OAIS Reference Model Limitations
+
 - **Non-specific**: Written at a high level of abstraction.
 - **Narrow scope**: Does not address core archival functions such as advocacy and outreach, deaccessioning, reference and user support services, or selection, appraisal, and disposition.
 - **Non-prescriptive**: Does not detail how to collaborate, coordinate or implement the model.
@@ -114,6 +117,7 @@ The OAIS also does not address how to collaborate, coordinate or implement the m
 ---
 
 ## Definition
+
 # Open Archival Information System (OAIS)
 
 An **Open Archival Information System (OAIS)** is an Archive consisting of an organization, which may be part of a larger organization, of people and systems that has accepted the responsibility to preserve information and make it available for a **Designated Community**.
@@ -133,9 +137,10 @@ Now that we have a definition for OAIS, we will first define what the Reference 
 ---
 
 ## Definition
+
 # Functional Model
 
-A **functional model**  is a diagram that represents a system's functions, illustrating the actions the system can perform and how these actions operate/flow/behave within the system.
+A **functional model** is a diagram that represents a system's functions, illustrating the actions the system can perform and how these actions operate/flow/behave within the system.
 
 ---
 
@@ -163,13 +168,14 @@ Source: Figure 1 diagram from https://www.oclc.org/research/publications/2000/la
 
 <!--presenter notes
 
-We are going to focus first on what are known as information packages. They are highlighted in yellow in the OAIS Functional Model Diagram and are known in short as SIPs, AIPs and DIPs. 
+We are going to focus first on what are known as information packages. They are highlighted in yellow in the OAIS Functional Model Diagram and are known in short as SIPs, AIPs and DIPs.
 
 -->
 
 ---
 
 ## Definition
+
 # Information Package (1/3)
 
 The OAIS information model is built around the concept of an **information package**, which consists of 4 sub-information packages: 1.) Content Information, 2.) Preservation Description Information, 3.) Packaging Information, and 4.) Description Information.
@@ -185,7 +191,7 @@ An information package is the data submitted, managed and distributed by an OAIS
 
 ---
 
-``` 
+```
 +---------------------+---------------------+
 |          1          |          2          |
 |       Content       |     Preservation    |
@@ -201,7 +207,7 @@ An information package is the data submitted, managed and distributed by an OAIS
 
 ---
 
-``` 
+```
 +---------------------+---------------------+
 |░░░░░░░░░ 1 ░░░░░░░░░|          2          |
 |░░░░░░ Content ░░░░░░|     Preservation    |
@@ -218,6 +224,7 @@ An information package is the data submitted, managed and distributed by an OAIS
 ---
 
 ## Definition
+
 # Content Information
 
 **Content information** refers to the primary data that an OAIS is preserving over the long-term. Content information consists of two main elements: the Content Data Object, and Representation Information.
@@ -225,6 +232,7 @@ An information package is the data submitted, managed and distributed by an OAIS
 ---
 
 ## Definition
+
 # Content Data Object
 
 The **Content Data Object** refers to the bitstream: the 0s and 1s of the preservation target.
@@ -249,6 +257,7 @@ Let’s talk more about representation information.
 ---
 
 ## Definition
+
 # Representation Information
 
 The **Representation Information** is information necessary to render and understand the bit sequences constituting the Content Data Object.
@@ -267,7 +276,9 @@ Representation Information is the information that makes sense of the bitstream.
 ---
 
 # Representation Information
+
 # 1. Structure Information
+
 # 2. Semantic Information
 
 <!--presenter notes
@@ -281,6 +292,7 @@ https://wiki.dpconline.org/index.php?title=4.2.1.3.1_Representation_Information_
 ---
 
 ## Definition
+
 # Structure Information
 
 **Structure Information** is a type of representation information that a computer can use to understand the **format** of the content data object.
@@ -291,7 +303,7 @@ Example: A file extension (i.e. oral_history_file.**flac**, document1.**pdf**, 1
 
 Structure information deals with how to map the bitstream into higher-level data types and meaningful concepts. One example you have likely encountered working on a computer is file format extensions.
 
-When you open up a folder of files, the files themselves have some sort of name, followed by a period, followed by a dot and then the name of a file type like my_image.JPEG or my_song.MP3 or my_writing.DOC. The dot, followed by a typically 3- or 4-character format code is a type of structure information that tells you or the computer how to decode the file. 
+When you open up a folder of files, the files themselves have some sort of name, followed by a period, followed by a dot and then the name of a file type like my_image.JPEG or my_song.MP3 or my_writing.DOC. The dot, followed by a typically 3- or 4-character format code is a type of structure information that tells you or the computer how to decode the file.
 
 If you removed the file extension, your computer will throw some sort of error because it’s missing the structure information it expects to interpret and make sense of the file. Without it, the computer does not know how to interpret the Data Object
 
@@ -300,6 +312,7 @@ If you removed the file extension, your computer will throw some sort of error b
 ---
 
 ## Definition
+
 # File format
 
 A **file format** refers to the way that information is encoded for storage in a computer file. You can think of a file format as a map key or primer that tells your computer how to read a bitstream.
@@ -309,6 +322,7 @@ _Note: We will dive deeper into file formats in later classes!_
 ---
 
 ## Definition
+
 # Semantic Information
 
 **Semantic Information** is a type of representation information that clarifies the intellectual meaning of the Content Data Object.
@@ -317,11 +331,11 @@ _Note: We will dive deeper into file formats in later classes!_
 
 # Weather Data Set
 
-* Look at: <a href="https://www.ncei.noaa.gov/pub/data/cdo/samples/PRECIP_HLY_sample_ascii.dat" target="_blank">Sample weather data set</a>
-* Content Data Object: Always a bitstream (0s and 1s)
-* Representation Information:
-  * Structure Information: PRECIP_HLY_sample_ascii.**dat**
-  * Semantic Information: Column headers (Latitude, Longitude, Station Name, etc.)
+- Look at: <a href="https://www.ncei.noaa.gov/pub/data/cdo/samples/PRECIP_HLY_sample_ascii.dat" target="_blank">Sample weather data set</a>
+- Content Data Object: Always a bitstream (0s and 1s)
+- Representation Information:
+  - Structure Information: PRECIP_HLY_sample_ascii.**dat**
+  - Semantic Information: Column headers (Latitude, Longitude, Station Name, etc.)
 
 <!--presenter notes
 
@@ -334,6 +348,7 @@ https://wiki.dpconline.org/index.php?title=4.2.1.3.1_Representation_Information_
 ---
 
 ## Case Study
+
 # Dennis Parichy Lighting Designs
 
 ![height:400px](img/week_02_parichy_01.png)
@@ -388,6 +403,7 @@ The Parichy acquisition contained both physical files as well as born-digital ma
 <div class="activity-title">Mini Activity - LightWright</div>
 
 Consider Parichy LightWright database. What might be the:
+
 - Content Data Information?
 - Representation Information:
   - Structure Information
@@ -396,6 +412,7 @@ Consider Parichy LightWright database. What might be the:
 ---
 
 ## Definition
+
 # Consumers
 
 **Consumers** are the the users of an OAIS.
@@ -403,6 +420,7 @@ Consider Parichy LightWright database. What might be the:
 ---
 
 ## Definition
+
 # Designated Community
 
 A **Designated Community** is a special type of consumer describing the primary users using/accessing the information preserved within an OAIS.
@@ -421,15 +439,16 @@ A Designated Community is a specified class of users expected to consume and und
 
 ---
 
-# The Theatre Division of the New York Public Library (which acquired the Dennis Parishy collection) may be __theater/performing arts researchers__.
+# The Theatre Division of the New York Public Library (which acquired the Dennis Parishy collection) may be **theater/performing arts researchers**.
 
 ---
 
-# NASA’s Planetary Data Systems Archive’s designated community may be the __planetary science community__.
+# NASA’s Planetary Data Systems Archive’s designated community may be the **planetary science community**.
 
 ---
 
 ## Definition
+
 # Knowledge base
 
 A **Knowledge Base** is a set of information that allows that person or system to understand the information preserved in the OAIS. The OAIS must understand the knowledge base of its designated community to understand the minimum representation information that must be maintained.
@@ -439,6 +458,7 @@ A **Knowledge Base** is a set of information that allows that person or system t
 Designated communities have what’s known as a specific knowledge base. A knowledge base is a set of information, incorporated by a person or system, that allows them to understand the received information. An OAIS should incorporate what it knows about a designated community’s knowledge base in order to understand the minimum representation information that must be maintained for whatever it is preserving to make sense both in the immediate and long-term.
 
 -->
+
 ---
 
 <div class="shapes">
@@ -457,7 +477,6 @@ For this activity, we will look at a <a href="https://luna.manchester.ac.uk/luna
 
 </td>
 
-
 </td>
 </tr>
 </table>
@@ -466,7 +485,7 @@ For this activity, we will look at a <a href="https://luna.manchester.ac.uk/luna
 
 <div class="activity-title">Mini Activity: Forme of Cury</div>
 
-For the digitized manuscript, what might be the: 
+For the digitized manuscript, what might be the:
 <ul>
   <li>Content Data Object?</li>
   <li>Representation information (Structure, Semantic?)</li>
@@ -492,7 +511,7 @@ Suggested answers:
 
 ---
 
-``` 
+```
 +---------------------+---------------------+
 |          1          |░░░░░░░░░ 2 ░░░░░░░░░|
 |       Content       |░░░░ Preservation ░░░|
@@ -505,12 +524,15 @@ Suggested answers:
 |                     |                     |
 +---------------------+---------------------+
 ```
+
 ---
 
 ## Definition
+
 # Preservation Description Information
 
 **Preservation Description Information** is any information that can be used to appraise the package, especially in terms of:
+
 1. Fixity Information
 2. Provenance Information
 3. Reference Information
@@ -526,6 +548,7 @@ Fixity: Refers to information that can be used to check the integrity of a prese
 ---
 
 ## Definition
+
 # Fixity Information
 
 **Fixity Information** (more commonly just "fixity") describes the action of checking the integrity of Data Object Content (bitstream) at regular intervals.
@@ -539,6 +562,7 @@ Fixity is the process of verifying that a data object’s bitstream has not been
 ---
 
 ## Definition
+
 # Checksum
 
 A **checksum** is a unique alphanumeric (0-9, A-Z) group of characters generated by processing a bitstream through a specialized algorithm.
@@ -567,16 +591,18 @@ If a checksum is run at one point does not match a checksum run against the same
 - Create a text file on your desktop; type any text and save.
 - In the Checksum Tool, drag and drop the text file into the `Drop File Here` box. Make sure “Auto Update” is selected.
 - Make a change to your text file and drag and drop again; click on different checksum types to see what happens.
+
 </h2>
 
 ---
 
 ## Definition
+
 # Provenance Information
 
 **Provenance Information** documents the history of the Content Information, including its creation, any alterations to its content or format over time, its chain of custody, any actions taken to preserve the Content Information (such as normalization or format migration), and the outcome of these actions.
 
-<!--presenter notes 
+<!--presenter notes
 
 Definition taken from https://www.dpconline.org/docs/technology-watch-reports/1359-dpctw14-02/file
 
@@ -584,7 +610,7 @@ Definition taken from https://www.dpconline.org/docs/technology-watch-reports/13
 
 ---
 
-``` 
+```
 +---------------------+---------------------+
 |          1          |          2          |
 |       Content       |     Preservation    |
@@ -597,9 +623,11 @@ Definition taken from https://www.dpconline.org/docs/technology-watch-reports/13
 |░░░░░░░░░░░░░░░░░░░░░|░░░░░░░░░░░░░░░░░░░░░|
 +---------------------+---------------------+
 ```
+
 ---
 
 ## Definition
+
 # Descriptive Information
 
 **Descriptive information** is a subset of data used for discovery and access.
@@ -613,6 +641,7 @@ Descriptive Information: Metadata that allows the object to be located at a late
 ---
 
 ## Definition
+
 # Packaging Information
 
 Packaging Information binds Content Information and Preservation Description Information into a single logical package.
@@ -638,14 +667,15 @@ Descriptive information rests outside of and points to the package: descriptive 
 -->
 
 ---
+
 ```
-+-----+-----+ Information Packages can take 
++-----+-----+ Information Packages can take
 |░░░░░|░░░░░| on three manifestations
 |░ 1 ░|░ 2 ░| depending on how it interacts
 |░░░░░|░░░░░| with the OAIS:
-+-----+-----+ 
++-----+-----+
 |░░░░░|░░░░░| 1. Submission Information Package (SIP)
-|░ 3 ░|░ 4 ░| 2. Archivial Information Package (AIP) 
+|░ 3 ░|░ 4 ░| 2. Archivial Information Package (AIP)
 |░░░░░|░░░░░| 3. Dissemination Information Package (DIP)
 +-----+-----+
 
@@ -654,7 +684,9 @@ Descriptive information rests outside of and points to the package: descriptive 
 ---
 
 <!-- Slide 2 -->
-## Definition  
+
+## Definition
+
 # Submission Information Package (SIP)
 
 A **Submission Information Package (SIP)** is a package first formed outside of the OAIS, and submitted by a _producer_ to the OAIS for _ingest_.
@@ -672,6 +704,7 @@ Source for producer definition: Lee, Christopher A., and Tibbo, Helen. “Where�
 ---
 
 ## Definition
+
 # Producer
 
 A **producer** is a person or system that prepares the SIP. An example of a producer might be an archivist, a system like Archivematica, or a donor.
@@ -679,6 +712,7 @@ A **producer** is a person or system that prepares the SIP. An example of a prod
 ---
 
 ## Definition
+
 # Ingest
 
 **Ingest** is the set of processes responsible for accepting a SIP and prepping it to live in the OAIS in perpetuity. Actions include validation, transformation, metadata extraction, and transfer to long-term storage.
@@ -689,13 +723,14 @@ Source: https://www.dpconline.org/docs/technology-watch-reports/1359-dpctw14-02/
 
 Ingest is the set of processes responsible for accepting information submitted by Producers and preparing it for inclusion in the archival store. Specific functions performed by Ingest includes receipt of information transferred to the OAIS by a Producer; validation that the information received is uncorrupted and complete; transformation of the submitted information into a form suitable for storage and management within the archival system; extraction and/or creation of descriptive metadata to support the OAIS’s search and retrieval tools and finding aids; and transfer of the submitted information and its associated metadata to the archival store.
 
-In short, the Ingest function serves as the OAIS’s external interface with Producers, managing the entire process of accepting custody of submitted information and preparing it for long-term storage. 
+In short, the Ingest function serves as the OAIS’s external interface with Producers, managing the entire process of accepting custody of submitted information and preparing it for long-term storage.
 
 -->
 
 ---
 
 ## Definition
+
 # Archival Information Package (AIP)
 
 An **Archival Information Package (AIP)** describes the primary content and metadata managed by the OAIS.
@@ -715,7 +750,6 @@ SIPs and AIPs do not necessarily have a 1-to-1 relationship.
 
 A SIP may be, through the process of ingest, transformed into one or multiple AIPs. This largely depends on the rules of your OAIS setup.
 
-
 <!--presenter notes
 
 Note that a SIP and an AIP do not always have a one-to-one relationship, meaning, you can submit a SIP to an OAIS, which may result in one or multiple AIPs created. For example, let’s say someone submitted a SIP containing video files of performances that occurred through the course of a season or a year, the OAIS may then turn each one of those performances into their own AIP. This behaviour will vary depending on the rules set up by the organization who manages the OAIS.
@@ -727,6 +761,7 @@ Management is the entity that sets the policy objectives of the OAIS. This may i
 ---
 
 ## Definition
+
 # Dissemination Information Package (DIP)
 
 The **Dissemination Information Package (DIP)** is derived from one or more AIPs, and is received by the Consumer (more commonly known as an "end-user") in response to a request from an online catalog, or through other means.
@@ -770,6 +805,7 @@ This is a good segue into the final of the third information package managed by 
 ---
 
 # Document
+
 ## Audit and Certification of Trustworthy Digital Repositories: Criteria and Checklist - ISO 16363
 
 The **Audit and Certification of Trustworthy Repositories: Criteria and Checklist (TRAC)** is a document describing the characteristics and metrics of an OAIS-compliant digital repository.
@@ -791,16 +827,19 @@ __The Requirements for Bodies Providing Audit Certification of Candidate Trustwo
 ---
 
 # Break
+
 ![Take a break: Steaming teapot and tea animated GIF](img/week_02_slide_deck13.gif)
 
 ---
 
 # Weekly Activity: Breaking BagIt
+
 <a href="https://digital-archives.github.io/HISTGA1011/activities/fixity_bagger.html" target="_blank">https://digital-archives.github.io/HISTGA1011/activities/fixity_bagger.html</a>
 
 ---
 
 ## Definition
+
 # BagIt
 
 **BagIt** is a set of hierarchical file layout conventions designed to support storage and transfer of arbitrary digital content. The standard was jointly developed by the Library of Congress and California Digital Library.
@@ -814,6 +853,7 @@ A comprehensive write-up of the BagIt standard can be read here: https://datatra
 ---
 
 ## Definition
+
 # Bag
 
 A **bag** is a folder or directory structured after the BagIt standard, containing the payload files and other accompanying metadata files known as "tag" files containing metadata files intended to facilitate and document the storage and transfer of the bag.
@@ -845,7 +885,6 @@ The OAIS describes information packages in a conceptual manner, but does not go 
 
 <div class="work"><a href="https://blogs.loc.gov/thesignal/2019/04/bagit-at-the-library-of-congress/" target="_blank">BagIt at the Library of Congress</a>
 , Signal Blog, 2019</div>
-
 
 ---
 

@@ -38,42 +38,46 @@ You are welcome to write a traditional abstract or simply copy and paste the che
 ---
 
 ### **General Details**
+
 - [ ] **Chosen institution name:**
 - [ ] **Institution type and size:** (e.g., academic library, small historical society, large national archive)
 - [ ] **Archives department staffing:** Estimated size of the archives department (e.g., number of full-time, part-time, and hourly staff)
 - [ ] **Research approach:** Describe how you will gather information about your chosen institution and its collections. (e.g., reviewing online institutional policies and documentation, scheduling a staff interview, analyzing existing finding aids)
 - [ ] **URL to finding aid:**
-- [ ] **Content overview:** Summarize the intellectual content of the collection. *(You may copy/paste relevant details from the finding aid)*
+- [ ] **Content overview:** Summarize the intellectual content of the collection. _(You may copy/paste relevant details from the finding aid)_
 
 ---
 
 ### **Selection and Digitization**
+
 - [ ] **Collection/collection materials selected for access:** Specify which materials within the collection you will focus on, including format(s), extents, series/subseries, or an inventory.
-- [ ] **Availability check:** Confirm that the selected materials are **not currently available online.** *(Double-check this to avoid selecting materials already available online!)*
+- [ ] **Availability check:** Confirm that the selected materials are **not currently available online.** _(Double-check this to avoid selecting materials already available online!)_
 - [ ] **Rationale for selection:** Explain why these collection materials should be prioritized for access over others held by the institution.
-- [ ] **Born-digital processing needs:** If applicable, identify any born-digital materials and describe the media types and techniques needed for data transfer.  
-- [ ] **Digitization requirements:** Outline the types of digitization required based on the physical formats present in the collection.  
+- [ ] **Born-digital processing needs:** If applicable, identify any born-digital materials and describe the media types and techniques needed for data transfer.
+- [ ] **Digitization requirements:** Outline the types of digitization required based on the physical formats present in the collection.
 
 ---
 
 ### **Potential Constraints**
+
 - [ ] **Challenges to consider:** Identify resource, capacity, budget, technological, or physical condition challenges that might impact the project's immediate timeline, or over the long-term.
 - [ ] **Staffing & skillsets:** What staff roles or specific skills are needed to complete the work?
 
 ### 🥞 **Tech Stack**
+
 - [ ] **Current access systems:** Describe how the institution currently provides access to digital collections, including:
   - [ ] **Systems/platform(s)** used and how they interact with each other to manage front-end access, accessioning, appraisal, archival processing/description, and other functions
-  - [ ] **Limitations & challenges:** What are the potential drawbacks of the current setup? (e.g., usability, metadata quality including minimal processing, storage, accessibility, rights and restrictions, user experience)  
-  - [ ] **Other models:** Are there examples of other institutions with digital access systems or strategies that could inspire improvements to your project? *(Include links to relevant documentation or examples, if available online)*
+  - [ ] **Limitations & challenges:** What are the potential drawbacks of the current setup? (e.g., usability, metadata quality including minimal processing, storage, accessibility, rights and restrictions, user experience)
+  - [ ] **Other models:** Are there examples of other institutions with digital access systems or strategies that could inspire improvements to your project? _(Include links to relevant documentation or examples, if available online)_
 
 ---
 
 ### **Access and Discovery**
-- [ ] **Designated communities/users:** Who will benefit from this collection being made available online? (e.g., researchers, scholars, educators, the casual browser)  
-- [ ] **Rights & restrictions:** Are there any legal, ethical, or institutional barriers that could affect access to the materials?  
-- [ ] **Discovery methods:** How might users search for and locate specific materials? Consider how they might also explore relationships between search results and other components of the collection or related collections.  
-- [ ] **User experience & usability:** Describe the anticipated "path" a user might take from search to results to accessing records. What does this interaction look like, and how will the design support a seamless experience?  
 
+- [ ] **Designated communities/users:** Who will benefit from this collection being made available online? (e.g., researchers, scholars, educators, the casual browser)
+- [ ] **Rights & restrictions:** Are there any legal, ethical, or institutional barriers that could affect access to the materials?
+- [ ] **Discovery methods:** How might users search for and locate specific materials? Consider how they might also explore relationships between search results and other components of the collection or related collections.
+- [ ] **User experience & usability:** Describe the anticipated "path" a user might take from search to results to accessing records. What does this interaction look like, and how will the design support a seamless experience?
 
 ---
 

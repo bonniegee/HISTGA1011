@@ -4,7 +4,6 @@ size: 16:9
 theme: rose-pine-dawn
 html: true
 paginate: true
-
 ---
 
 # Processing Born-Digital Archives
@@ -12,6 +11,7 @@ paginate: true
 ---
 
 # Today
+
 - **Settle in/Reminders/Announcements** (15 min)
 - **Discuss Last Week's Activity: Breaking BagIt** (20 min)
 - **Lecture: Processing Born-Digital Archives** (45 min)
@@ -23,14 +23,16 @@ paginate: true
 
 # Announcements
 
-* March 4/Week 7 class will be held virtually
-* Archiving the Black Web - Web Archiving School/Fellowships <a href="https://www.archivingtheblackweb.org/apply/" target="_blank">https://www.archivingtheblackweb.org/apply/</a>
-* <a href="https://memoryrising.us21.list-manage.com/subscribe?u=33964c505212f62c031cc170e&id=866da7c133" target="_blank">Memory Rising</a> Newsletter, No Time For Fear (podcast on the New Deal) by Eira Tansey</a>
+- March 4/Week 7 class will be held virtually
+- Archiving the Black Web - Web Archiving School/Fellowships <a href="https://www.archivingtheblackweb.org/apply/" target="_blank">https://www.archivingtheblackweb.org/apply/</a>
+- <a href="https://memoryrising.us21.list-manage.com/subscribe?u=33964c505212f62c031cc170e&id=866da7c133" target="_blank">Memory Rising</a> Newsletter, No Time For Fear (podcast on the New Deal) by Eira Tansey</a>
 
 ---
 
 # Activity Discussion: Breaking BagIt
+
 Top-level folder
+
 - `bagit.txt`
 - `bag-info.txt`
 - `manifest-md5.txt`
@@ -47,6 +49,7 @@ https://datatracker.ietf.org/doc/html/rfc8493
 ---
 
 # Processing Born-Digital Archives
+
 - Acquisitions
 - Accessioning
 - Processing (arrangement and description)
@@ -54,6 +57,7 @@ https://datatracker.ietf.org/doc/html/rfc8493
 ---
 
 ## Definition
+
 # Born-digital
 
 **Born-digital** refers to items or materials whose contents were captured using binary encoding.
@@ -69,9 +73,10 @@ Definition comes from: https://primarysources.yale.edu/what-does-born-digital-me
 ---
 
 ## Definition
+
 # Digital storage device or media
 
-A **digital storage device** (sometimes just referred to as "media") is a physical device used to store, read, or write digital-encoded data. 
+A **digital storage device** (sometimes just referred to as "media") is a physical device used to store, read, or write digital-encoded data.
 
 Examples: hard drive, compact disc, floppy disk, computer, smartphone
 
@@ -100,14 +105,16 @@ Image credit:
 
 ---
 
-## Definition  
-# Acquisition  
+## Definition
 
-An **acquisition** is the legal and physical transfer of materials to an institution, either through **purchase** (resulting in an invoice) or **donation, gift, or bequest** (formalized by a legally binding agreement such as a deed of gift). Acquisitions establish the institution's ownership and stewardship of the materials.  
+# Acquisition
+
+An **acquisition** is the legal and physical transfer of materials to an institution, either through **purchase** (resulting in an invoice) or **donation, gift, or bequest** (formalized by a legally binding agreement such as a deed of gift). Acquisitions establish the institution's ownership and stewardship of the materials.
 
 ---
 
 ## Definition
+
 # Accessioning - 1/2
 
 "**Accessioning** is ... the suite of activities through which archivists appraise, transfer, stabilize, and document archival acquisitions. Accessioning provides pathways to access, informs future decisions, and promotes sustained resource commitment for the care of archival materials."
@@ -117,6 +124,7 @@ _Archival Accessioning Best Practices (2024)_
 ---
 
 ## Definition
+
 # Accessioning - 2/2
 
 "Accessioning is the process of transferring and documenting the transfer of collections material into the Libraries' care. For **born-digital materials**, that means safely copying them into the Libraries' temporary storage system and documentating the process."
@@ -132,6 +140,7 @@ This definition comes from University of Georgia Libraries Github documentation 
 ---
 
 ## Definition
+
 # Appraisal - 1/2
 
 **Appraisal** is the process of determining whether records and other materials have permanent (archival) value. It may be done at the collection, creator, series, file, or item level.
@@ -148,6 +157,7 @@ The basis of appraisal decisions may include a number of factors, including the 
 ---
 
 ## Definition
+
 # Appraisal - 2/2
 
 Born-digital materials may be appraised at **different points throughout its lifecycle**. When this happens largely depends on the type(s) of media received, and whether the repository has the necessary equipment to extract contents at the point at which appraisal is done.
@@ -165,6 +175,7 @@ Born-digital materials may be appraised at **different points throughout its lif
 ---
 
 ## Definition
+
 # Transfer
 
 A **transfer** refers to moving select data from one device to another.
@@ -176,7 +187,9 @@ A **transfer** refers to moving select data from one device to another.
 ---
 
 ## Definition
+
 # Floppy Disk 💾
+
 A **floppy disk** is a thin, flexible magnetic storage medium encased in a rectangular plastic shell.
 
 ---
@@ -193,6 +206,7 @@ https://www.youtube.com/watch?v=1-oH2T3W-q4
 ---
 
 ## Floppy disks use magnetism to encode binary data.
+
 - A flexible piece of plastic is coated in a substrate consisting of magnetic-sensitive particles.
 - The computer:
   - **Writes** data to disk by applying an electromagnetic field to particles. Direction "Up" = 1 and Direction "Down" = 0
@@ -201,6 +215,7 @@ https://www.youtube.com/watch?v=1-oH2T3W-q4
 ---
 
 ## Definition
+
 # Disk sector
 
 A **disk sector** is a fundamental unit of storage on a disk. It represents the smallest addressable unit of data on the disk.
@@ -213,7 +228,7 @@ A **disk sector** is a fundamental unit of storage on a disk. It represents the 
 
 Diagram from Wikipedia article on disk sectors: https://en.wikipedia.org/wiki/Disk_sector
 
-This diagram illustrates how data is written to the surface of a magnetic storage disk, which can be thought of as a circular map with data stored in specific, measurable locations. Each disk is divided into sectors that correspond to precise points on the disk's surface and are defined by their size in bytes, making sectors the smallest unit of storage.  
+This diagram illustrates how data is written to the surface of a magnetic storage disk, which can be thought of as a circular map with data stored in specific, measurable locations. Each disk is divided into sectors that correspond to precise points on the disk's surface and are defined by their size in bytes, making sectors the smallest unit of storage.
 
 When a file is saved to a hard drive, the file system assigns it to a series of contiguous sectors whenever possible. This grouping of sectors is known as a cluster, and would appear like tracks.
 
@@ -222,6 +237,7 @@ When a file is saved to a hard drive, the file system assigns it to a series of 
 ---
 
 ## Definition
+
 # Imaging - 1/2
 
 **Imaging** describes the process of creating a bit-identical copy of some sort of physical source media such as a floppy disk or hard drive.
@@ -235,6 +251,7 @@ Disk imaging describes the process of creating a bit-identical copy of the sourc
 ---
 
 ## Definition
+
 # Imaging - 2/2
 
 The **imaging process** copies data _sector-by-sector_ from the disk. The result is an image file or just image, containing not just files, but also things like the file system structure and deleted files.
@@ -242,6 +259,7 @@ The **imaging process** copies data _sector-by-sector_ from the disk. The result
 ---
 
 ## Definition
+
 # File System
 
 **File system** is metadata that describes where files start (in terms of sectors), what they're called, what sectors have been used versus are empty, and folder hierarchies.
@@ -255,6 +273,7 @@ As a result of imaging you end up copying not just a bunch of files, but entire 
 ---
 
 ## Definition
+
 # Emulation
 
 An **emulator** is software that imitates a specific computer's hardware so that programs written for that original machine can run unchanged on a different, modern system.
@@ -291,6 +310,7 @@ Canadian Center for Architecture (CCA)
 ---
 
 # A disk image
+
 - "Liberates" the bitstream from its physical media
 - Disk images can be evaluated on modern computing environments
 - Resulting analyses can be used for appraisal and for coming up with a processing plan
@@ -304,12 +324,14 @@ Disk imaging liberates bitstreams from digital storage media, which can otherwis
 ---
 
 ## **Question - 1/2**
+
 We now know of two ways to get born-digital contents from the source media: transfer specific contents directly off the media, or create a sector-by-sector image.
 
 ---
 
 ## **Question - 2/2**
-Is disk imaging appropriate for every piece of born-digital media transferred to and accessioned by a collecting institution? Why or why not? 
+
+Is disk imaging appropriate for every piece of born-digital media transferred to and accessioned by a collecting institution? Why or why not?
 
 ---
 
@@ -352,9 +374,9 @@ You can see the image file listed by clicking “Show all files” on the right/
 
 What does a disk imaging workstation look like?
 
-- Dedicated capture workstation: A laptop or desktop computer used for disk imaging.  
-- Write blocker: A hardware device that sits between the capture workstation and the disk reader, preventing accidental modification of the source media.  
-- Disk reader: A device that reads the physical media (e.g., a floppy disk drive for floppy disks).  
+- Dedicated capture workstation: A laptop or desktop computer used for disk imaging.
+- Write blocker: A hardware device that sits between the capture workstation and the disk reader, preventing accidental modification of the source media.
+- Disk reader: A device that reads the physical media (e.g., a floppy disk drive for floppy disks).
 - Various cables connect the workstation, write blocker, and disk reader to each other, ensuring proper data transfer, and to power.
 
 -->
@@ -383,7 +405,6 @@ Along with the KryoFlux card, you will need to install the Disk Tool Controller 
 
 ---
 
-
 <img src="img/week_03_kryoflux_02.png">
 
 <!--presenter notes
@@ -395,6 +416,7 @@ Here is a close-up photo of the KryoFlux board, which comes with a built-in writ
 ---
 
 # Tool
+
 ## Write blocker
 
 A piece of hardware or even physical component on a device that prevents a system from overwriting data held in a target born-digital item.
@@ -423,10 +445,10 @@ What happens when you don’t toggle a write blocker? A good example of this are
 
 ---
 
-## Pre-Imaging Step: Virus Scan  
+## Pre-Imaging Step: Virus Scan
 
-- **Run a virus scan**: Before creating a disk image, a virus scan should be performed to check for potential malware. A common tool used is known as ClamAV. 
-- **Air-gapped workstations**: To reduce risk, capture workstations are sometimes **non-networked**, preventing malware from spreading beyond the imaging environment.  
+- **Run a virus scan**: Before creating a disk image, a virus scan should be performed to check for potential malware. A common tool used is known as ClamAV.
+- **Air-gapped workstations**: To reduce risk, capture workstations are sometimes **non-networked**, preventing malware from spreading beyond the imaging environment.
 
 ---
 
@@ -435,6 +457,7 @@ What happens when you don’t toggle a write blocker? A good example of this are
 ---
 
 ## Tool
+
 # Disk Imaging Tools
 
 **Guymager**: Imaging utility; part of the BitCurator suite of born-digital processing tools.
@@ -460,6 +483,7 @@ Along with creating a disk image, FTK Imager also “...calculates MD5 and SHA-1
 ---
 
 ## Definition
+
 # Digital forensics
 
 **Digital forensics** describes various techniques, practices and tools that focus on recovering and analyzing information from storage devices.
@@ -473,6 +497,7 @@ Digital forensics techniques are often deployed because storage media can contai
 ---
 
 # Forensics can give insight into:
+
 - **File formats**: What file format signatures are present?
 - **Encrypted or password-protected data**
 - **Duplicate, temporary or binned files**: These often don’t hold any long-term value and can be safely discarded.
@@ -481,11 +506,13 @@ Digital forensics techniques are often deployed because storage media can contai
 ---
 
 ## **Question**
+
 Why might an archivist need to identify the file formats present in a specific accession?
 
 ---
 
 ## Definition
+
 # File Format
 
 A **file format** "...refers to the internal structure and encoding of a digital object, which allows it to be processed, or to be rendered in human-accessible form."
@@ -503,6 +530,7 @@ But what if an archivist is handling an entire harddrive, containing hundreds or
 ---
 
 ## Tool
+
 # BitCurator
 
 **BitCurator** is an open-source program providing a suite of tools used to help with born-digital processing tasks. BitCurator provides a number of tools that can be used to produce a file format analysis.
@@ -512,12 +540,15 @@ But what if an archivist is handling an entire harddrive, containing hundreds or
 ---
 
 ## Tool
+
 # fido
+
 **Format Identification for Digital Objects (fido)** is an open-source command-line tool to identify the file formats of digital objects. FIDO utilises the PRONOM format registry, which is maintained by The National Archives UK.
 
 ---
 
 ## Tool
+
 # Siegfried
 
 **<a href="https://www.itforarchivists.com/siegfried" target="_blank">Siegfried</a>** is an open-source file format identification tool used for digital preservation and file forensics that uses the National Archives UK’s PRONOM file format signatures, MIME-info file format signatures, and Library of Congress’s FDD file format signatures.
@@ -529,19 +560,23 @@ And another tool! Siegfried also does bulk identifying, but is known to be nimbl
 -->
 
 ---
+
 ## Definition
+
 # Normalization
+
 **Normalization** refers to the process of converting a digital object into a persistent file format.
 
 <!--presenter notes
 
-**Normalization** refers to the process of converting a digital object into a persistent file format. Normalization practices can vary from institution to institution. That said, institutions like the Library of Congress have put forth normalization recommendations. 
+**Normalization** refers to the process of converting a digital object into a persistent file format. Normalization practices can vary from institution to institution. That said, institutions like the Library of Congress have put forth normalization recommendations.
 
 -->
 
 ---
 
 ## Resource
+
 # Library of Congress Recommended Formats
 
 <a href="https://www.loc.gov/preservation/resources/rfs/" target="_blank">https://www.loc.gov/preservation/resources/rfs/</a>
@@ -549,14 +584,16 @@ And another tool! Siegfried also does bulk identifying, but is known to be nimbl
 ---
 
 # Appraisal Considerations Raised by File Format Analysis
-__Question 1:__ Do we have the tools to extract records?
-__Question 2:__ Can we preserve/maintain the various file formats as-is or through normalization?
-__Question 3:__ Can we provide access to the record?
-__Question 4:__ Do the contents of records support institution's collection development policy?
+
+**Question 1:** Do we have the tools to extract records?
+**Question 2:** Can we preserve/maintain the various file formats as-is or through normalization?
+**Question 3:** Can we provide access to the record?
+**Question 4:** Do the contents of records support institution's collection development policy?
 
 ---
 
 ## Tool
+
 # PRONOM
 
 **<a href="https://www.nationalarchives.gov.uk/pronom/" target="_blank">PRONOM</a>** is an on-line registry of data file formats, signatures, and their supporting software products.
@@ -597,6 +634,7 @@ _Use PRONOM to look up a registered file format._
 </div>
 
 # Pronom Summary: Things to notice
+
 - Name ("Raw JPEG Stream")
 - Identifiers (LOC, PUID, MIME)
 - Description
@@ -606,6 +644,7 @@ _Use PRONOM to look up a registered file format._
 ---
 
 ## Definition
+
 # Format signature
 
 A **format signature** is a unique pattern of bytes that identifies a specific file format.
@@ -615,6 +654,7 @@ _To see the signature of a JPEG, click the Signatures tab of a PRONOM entry._
 ---
 
 # Format signature key
+
 **BOF**: Beginning of file
 **EOF**: End of file
 **SOI**: Start of image
@@ -627,6 +667,7 @@ _To see the signature of a JPEG, click the Signatures tab of a PRONOM entry._
 ---
 
 ## Considerations
+
 - Maintaining **original order**
 - Scale of files being described and arranged
 - Researchers' needs
@@ -639,7 +680,7 @@ _There is no one strategy that can be applied to any or all collections!_
 ## Approaches: Original Order
 
 Born-digital contents can be **vast**, requiring the archivist to think strategically about **original order** without bogging down finding aids with long file groupings and lists.
-  
+
 - **Use file directories** to illustrate broad groupings and bring clarity to ambiguous filenaming conventions.
 - **Provide context** by describing files in terms of **functions, activities, and file types**.
 
@@ -648,7 +689,6 @@ Born-digital contents can be **vast**, requiring the archivist to think strategi
 I am distilling the information outlined in Yale's Libguide for Born Digital Archival Description Guidelines (https://guides.library.yale.edu/c.php?g=934566&p=6736587)
 
 -->
-
 
 ---
 
@@ -667,9 +707,11 @@ Here I am taking queues from the Canadian Centre for Architecture's "Arrangement
 ---
 
 # **How did the records arrive? 1/2**
+
 **A creator's entire hard drive is...
+
 - More likely to reflect **original order**
-- May contain dependencies between files 
+- May contain dependencies between files
 - Less manual arrangement needed
 
 _These are not rules, just broad generalizations._
@@ -679,6 +721,7 @@ _These are not rules, just broad generalizations._
 # **How did the records arrive? 2/2**
 
 **A creator's small storage media** (e.g., floppies, CDs) is...
+
 - Perhaps less likely to reflect original order
 - More likely to have a relationship with a physical item (i.e. a CD in a folder of correspondence)
 
@@ -743,11 +786,13 @@ _**Mini Activity**: Browse finding aids containing born-digital materials._
 ---
 
 # Break
+
 ![Take a break: Steaming teapot and tea animated GIF](img/week_02_slide_deck13.gif)
 
 ---
 
 # Weekly Activity: Corrupting a Bitstream
+
 <a href="https://digital-archives.github.io/HISTGA1011/activities/corrupting_a_bitstream" target="_blank">https://digital-archives.github.io/HISTGA1011/activities/corrupting_a_bitstream</a>
 
 ---

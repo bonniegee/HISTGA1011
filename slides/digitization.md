@@ -4,14 +4,14 @@ size: 16:9
 theme: rose-pine-dawn
 html: true
 paginate: true
-
 ---
-  
+
 # Digitization
 
 ---
 
 # Today
+
 - **Settle in/Reminders/Announcements** (15 min)
 - **Lecture: Digitization** (45 min)
 - **Break** (10 min)
@@ -35,6 +35,7 @@ How do institutions approach what is digitized? How do they prioritize what gets
 ---
 
 ## Question
+
 # Why can’t institutions, organizations, or individuals just **digitize it all** now?
 
 <!--presenter notes
@@ -64,7 +65,9 @@ Over the next few slides, we will be reviewing digitization considerations put f
 # Selection Criteria: 3 Questions
 
 ## 1. Should they be digitized?
+
 ## 2. May they be digitized?
+
 ## 3. Can they be digitized?
 
 <!--presenter notes
@@ -100,7 +103,7 @@ Before embarking on any sort of digitization effort, whether ad hoc or programma
 
 <!--presenter notes
 
-A huge deciding factor in selecting for digital preservation is whether or not your institution holds the appropriate rights to make digitized items available through a digital library or other public-facing catalog. 
+A huge deciding factor in selecting for digital preservation is whether or not your institution holds the appropriate rights to make digitized items available through a digital library or other public-facing catalog.
 
 You should know, first and foremost, that institutions have the legal right to digitize materials that are under copyright if the purpose is preservation only. Access, in these cases, will likely be restricted to on-premises, which obviously bars users for a variety of reasons. But, if your purpose for preservation is for preservation only, then you can go ahead and digitize.
 
@@ -129,9 +132,9 @@ https://www2.archivists.org/publications/brochures/deeds-of-gift
 
 ---
 
-# Equipment for Digitization  
+# Equipment for Digitization
 
-## Scanners & Cameras  
+## Scanners & Cameras
 
 ---
 
@@ -152,12 +155,12 @@ https://www2.archivists.org/publications/brochures/deeds-of-gift
 
 ---
 
-# Copy Stand  
+# Copy Stand
 
-- Versatile for different material sizes, including bound books and fragile documents  
+- Versatile for different material sizes, including bound books and fragile documents
 - Ideal for reflective materials, cased images (e.g. daguerrotypes), and oversized items.
-- Requires a **DSLR camera with proper lighting**  
-- Faster for batch processing than flatbed scanners  
+- Requires a **DSLR camera with proper lighting**
+- Faster for batch processing than flatbed scanners
 
 ---
 
@@ -171,7 +174,7 @@ Image credit: University Library Media Commons: Scanning https://www.library.ill
 
 ---
 
-# Overhead Scanners (Book Scanners)  
+# Overhead Scanners (Book Scanners)
 
 - Designed for bound and fragile materials
 - Uses **V-shaped cradles** to reduce strain on book bindings
@@ -189,22 +192,23 @@ Image credit: University Library Media Commons: Scanning https://www.library.ill
 
 ---
 
-# Document Sheet-Fed Scanners  
+# Document Sheet-Fed Scanners
 
-- Best for high-volume scanning of loose sheets  
-- Fastest option for bulk document digitization  
+- Best for high-volume scanning of loose sheets
+- Fastest option for bulk document digitization
 - Used for paper archives, business records, and manuscripts
 
 ---
 
-# 3D & Computational Imaging  
+# 3D & Computational Imaging
 
-- Used for **artifacts, sculptures, and scientific specimens**  
-- Requires specialized software to build **3D models**  
+- Used for **artifacts, sculptures, and scientific specimens**
+- Requires specialized software to build **3D models**
 
 ---
 
 # Specifications
+
 ## Digital Image Capture
 
 <!--presenter notes
@@ -216,6 +220,7 @@ When digitizing flat or paper-based materials, precision matters. Every detail, 
 ---
 
 ## Standard
+
 # Federal Agencies Digital Guidelines Initiative (FADGI)
 
 The **Federal Agencies Digital Guidelines Initiative (FADGI)** is a collaborative effort started in 2007 by federal agencies to articulate common sustainable practices and guidelines for digitized and born digital historical, archival and cultural content. https://www.digitizationguidelines.gov/
@@ -231,6 +236,7 @@ FADGI was established to develop common guidelines and technical specifications 
 ---
 
 ## Document
+
 # May 2023: Technical Guidelines for Digitizing Cultural Heritage Materials (Third Edition)
 
 https://www.digitizationguidelines.gov/guidelines/FADGITechnicalGuidelinesforDigitizingCulturalHeritageMaterials_ThirdEdition_05092023.pdf
@@ -243,13 +249,13 @@ The FADGI Technical Guidelines for Digitizing Cultural Heritage Materials docume
 
 ---
 
-| **Category**                    | **FADGI Recommendation**                            |
-|----------------------------------|----------------------------------------------------|
-| **Format**     | TIFF (preferred), JPEG 2000 (lossless), PDF/A |
-| **Access Format** | JPEG, PDF, PNG (for web or access copies) |
-| **Resolution** | - **Manuscripts, Text, Maps**: 300-400 PPI<br>- **Photographs/Graphics**: 400-600 PPI<br>- **Film/Negatives/Slides**: 3,000-4,000 PPI  |
-| **Bit/Color Depth** | - **Bitonal (Black & White)**: 1-bit<br>- **Grayscale**: 8-bit minimum<br>- **Color**: 24-bit |
-| **Compression** | None (TIFF), Lossless JPEG 2000 (optional), JPEG (lossy for access copies) |
+| **Category**        | **FADGI Recommendation**                                                                                                              |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| **Format**          | TIFF (preferred), JPEG 2000 (lossless), PDF/A                                                                                         |
+| **Access Format**   | JPEG, PDF, PNG (for web or access copies)                                                                                             |
+| **Resolution**      | - **Manuscripts, Text, Maps**: 300-400 PPI<br>- **Photographs/Graphics**: 400-600 PPI<br>- **Film/Negatives/Slides**: 3,000-4,000 PPI |
+| **Bit/Color Depth** | - **Bitonal (Black & White)**: 1-bit<br>- **Grayscale**: 8-bit minimum<br>- **Color**: 24-bit                                         |
+| **Compression**     | None (TIFF), Lossless JPEG 2000 (optional), JPEG (lossy for access copies)                                                            |
 
 <!--presenter notes
 
@@ -260,17 +266,23 @@ This is a very, very simplified table showing high-level FADGI recommendations.
 ---
 
 #### No Compression
+
 No data is removed (TIFF is best for preservation)
 <br>
+
 #### Lossless Compression
+
 Data is reduced without quality loss (e.g., PNG, JPEG 2000 lossless)
 <br>
+
 #### Lossy Compression
+
 Data is discarded for smaller file sizes (JPEG sacrifices quality for file size).
 
 ---
 
 ## Definition
+
 # Lossless Compression - 1/2
 
 In standard image storage, every pixel is stored individually, even if one pixel is exactly the same as another.
@@ -278,6 +290,7 @@ In standard image storage, every pixel is stored individually, even if one pixel
 ---
 
 ## Definition
+
 # Lossless Compression - 2/2
 
 Lossless compression, like **Discrete Wavelet Transformation (DWT)**, identifies these redundancies and stores them in a way that avoids repeating the same pixel information multiple times. This allows the image to be reconstructed exactly as it was, with no loss of quality, while reducing file size.
@@ -288,14 +301,14 @@ Lossless compression, like **Discrete Wavelet Transformation (DWT)**, identifies
 
 ---
 
-| Guideline | Description |
-|-----------|------------|
+| Guideline          | Description                                        |
+| ------------------ | -------------------------------------------------- |
 | **File extension** | Include **file extension** (e.g., `.jpg`, `.tiff`) |
-| **Max items** | Consider the **total number of files**. |
-| **Leading zeros** | Ensures files **sort in proper sequence**. |
-| **Keep it simple** | Avoid **complex/long filenames**. |
-| **Use lowercase** | Easier for computers to read. |
-| **Metadata** | Don't overload filenames with metadata. |
+| **Max items**      | Consider the **total number of files**.            |
+| **Leading zeros**  | Ensures files **sort in proper sequence**.         |
+| **Keep it simple** | Avoid **complex/long filenames**.                  |
+| **Use lowercase**  | Easier for computers to read.                      |
+| **Metadata**       | Don't overload filenames with metadata.            |
 
 <!--presenter notes
 
@@ -320,6 +333,7 @@ Although it is not recommended to embed too much information into the file name,
 # Example
 
 #### bcs0945_b03_f14_0001.tif
+
 [call_number]\_[box#]\_[folder#]\_[sequence#].[extension]
 
 <!--presenter notes
@@ -331,6 +345,7 @@ Here are three examples of filenaming conventions that generally abide to what w
 ---
 
 ## Weekly Activity
+
 # Imaging and Conservation Review
 
 Start: <a href="https://digital-archives.github.io/HISTGA1011/activities/imaging.html" target="_blank">https://digital-archives.github.io/HISTGA1011/activities/imaging.html</a>

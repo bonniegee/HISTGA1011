@@ -4,7 +4,6 @@ size: 16:9
 theme: rose-pine-dawn
 html: true
 paginate: true
-
 ---
 
 # Digital Preservation Storage Systems
@@ -12,6 +11,7 @@ paginate: true
 ---
 
 # Today
+
 - **Settle in/Reminders/Announcements** (15 min)
 - **Discuss Final Project** (20 min)
 - **Lecture: Storage Systems** (45 min)
@@ -23,8 +23,6 @@ paginate: true
 
 # Announcements
 
-
-
 ---
 
 # Final Project
@@ -34,11 +32,15 @@ https://digital-archives.github.io/HISTGA1011/final_project/
 ---
 
 # 1. Decide on a collection
+
 # 2. Reach out to a repository
+
 # You will thank yourself later!
+
 ---
 
 # Storage Systems
+
 - Architectures
 - Hardware
 - Solutions
@@ -59,6 +61,7 @@ We will discuss strategies to detect and mitigate failure, that can lead to loss
 ---
 
 ## Definition
+
 # Data Storage - 1/2
 
 **Data storage** (or just "storage" for short) refers to the process of saving, retaining, and accessing digital data on various media and devices. It enables computers and other electronic systems to store files, applications, and system information for immediate or future use.
@@ -74,6 +77,7 @@ It’s what allows computers to store files, applications, and system informatio
 ---
 
 ## Definition
+
 # Data Storage - 2/2
 
 1. **Primary Storage** – Fast, temporary storage used by active processes. Example: RAM (Random Access Memory).
@@ -95,6 +99,7 @@ Second, secondary storage — also called persistent storage. This is long-term 
 ---
 
 ## Definition
+
 # Storage Architecture
 
 **Storage architecture** refers to the overall design and organization of a storage system. This usually includes the types of storage devices/technologies used, the way data is stored and organized, and the methods used to access and manage the stored data.
@@ -112,7 +117,9 @@ The storage architecture of a system can have a significant impact on the overal
 # Storage Architectures: Three Types
 
 # **1. Online**
+
 # **2. Nearline**
+
 # **3. Offline**
 
 <!--presenter notes
@@ -127,7 +134,7 @@ These categories describe how accessible the data is and how the system is desig
 ---
 
 # 🔥 Online Storage
-  
+
 - Data is always immediately accessible: real-time input/output (I/O)
 - Supports real-time reading and writing
 - Is always powered on and connected
@@ -146,12 +153,13 @@ For example, when I worked at New York Public Radio, reporters and producers nee
 ---
 
 ## **Question**
+
 Based on what we just discussed about online storage (immediate access, real-time input and output, always powered on) which types of information packages (SIPs, AIPs, DIPs) do you think are most appropriate for this environment?
 
 ---
 
-
 # 🐌 Offline Storage
+
 - Passive, non-networked or detached media
 - Requires action to connect and access
 
@@ -166,13 +174,14 @@ The type of storage architecture established should take into consideration the 
 ---
 
 # ⏳ Nearline Storage
+
 Storage generally designed to provide retrieval performance between online and offline storage. Typically, nearline storage is designed in a way that file retrieval is not instantaneous but is available to the user in the same session.
 
 <!--presenter notes
 
 Nearline: The term “nearline” is a portmanteau of “near” and “online”. Like online storage, it is also accessible via a network. However, it is not instantly accessible. This storage may be more suitable for less used archival data.
 
-Definition comes from: 
+Definition comes from:
 
 Trends in Digital Preservation Capacity and Practice: Results from the 2nd Bi-annual National Digital Stewardship Alliance Storage Survey
 
@@ -195,7 +204,7 @@ Next, we will discuss different types of technologies, which may be used in any 
 -->
 
 ---
-    
+
   <!-- Image -->
   <img src="img/week_05_hdd.png">
 
@@ -208,12 +217,13 @@ Hard disk drive (HDD): Mechanical spinning disk; arm reads/writes bitstreams usi
 ---
 
 ## Definition
+
 # Hard Disk Drive (HDD)
 
 A **hard disk drive (HDD)** is a data storage device that uses spinning magnetic disks (platters) to store and retrieve digital information. It consists of a rotating platter, a read/write head, and an actuator arm that moves across the disk to read or write data.
 
 ---
-  
+
 <img src="img/week_05_ssd.png">
 
 <!--presenter notes
@@ -231,6 +241,7 @@ Each cell is filled with varying levels of electrons
 ---
 
 ## Definition
+
 # Solid State Drive (SSD)
 
 A **solid-state drive (SSD)** is a high-speed storage device that uses flash memory to store data, rather than spinning magnetic disks like a traditional hard disk drive (HDD). SSDs have no moving parts, which makes them faster, more durable, and energy-efficient compared to HDDs.
@@ -267,6 +278,7 @@ Magnetic tape, such as what you would find in a cassette tape cartridge or reel-
 ---
 
 # Definition
+
 ## Linear Tape Open (LTO)
 
 **Linear Tape-Open (LTO)** is a high-capacity, magnetic tape storage format designed for long-term data backup and archival storage. It is an open standard, meaning multiple manufacturers can produce compatible tapes and drives, ensuring widespread adoption and longevity.
@@ -277,11 +289,10 @@ Magnetic tape, such as what you would find in a cassette tape cartridge or reel-
 
 | **HDD**        | **SSD**         | **Tape**            |
 | -------------- | --------------- | ------------------- |
-| 💲 ~$40/TB     | ⚡ Fast          | 💲 $4–8/TB          |
+| 💲 ~$40/TB     | ⚡ Fast         | 💲 $4–8/TB          |
 | Mechanical     | No moving parts | Energy efficient    |
 | Slower         | Expensive       | Slow access         |
 | Higher failure | Limited writes  | Proprietary systems |
-
 
 <!--presenter notes
 
@@ -328,6 +339,7 @@ One big con of a tape library is its reliance on proprietary hardware and softwa
 ---
 
 ## Definition
+
 # Storage Solution
 
 A **storage solution** refers to specific devices or services that can be used for storage. Each solution may use one or more storage technologies we just covered.
@@ -339,11 +351,13 @@ Next, we are going to talk about storage solutions. Each of the storage solution
 -->
 
 ---
+
 <img src="img/week_05_nas.png" alt="Image of a network-attached storage or NAS device">
 
 ---
 
 ## Definition
+
 # Network-Attached Storage (NAS)
 
 **Network-attached storage (NAS)** is a type of data storage device that is connected to a network, allowing users to access and share data over that network.
@@ -379,6 +393,7 @@ Image credit: https://www.server-parts.eu/post/ibm-ts-tape-library-ts2900-ts3100
 ---
 
 ## Definition
+
 # Tape Library
 
 A **tape library** (aka robotic tape library) is a data storage system that manages multiple tape drives and cartridges for efficient long-term data backup.
@@ -414,6 +429,7 @@ Tape storage is known for its reliability and longevity, and is less likely to e
 ---
 
 ## Definition
+
 # Cloud Storage
 
 **Cloud storage** is a data storage model where digital information is stored on remote servers maintained by a cloud service provider, rather than on a local hard drive or on-premises server. These remote servers are accessed via the internet, allowing users to store, manage, and retrieve data from anywhere. Ex: Amazon S3
@@ -454,7 +470,9 @@ There are a considerable number of risks posed to digital storage, a few which I
 ---
 
 ## Case Study
+
 # How to recover from loss
+
 # **North Carolina State Libraries**
 
 <!--presenter notes
@@ -505,16 +523,17 @@ Delta differencing: a backup strategy only backs up blocks that have changed aft
 -->
 
 ---
+
 <img src="img/week_05_raid.png" 
        alt="Stock image of a RAID" 
        style="width: 100%; height: auto; max-height: 100vh; object-fit: contain;">
-       
 
 Redundant Array of Independent Disks (RAID)
 
 ---
 
 ## Definition
+
 # Redundant Array of Independent Disks (RAID)
 
 A RAID is an array of hard disk or solid state drives, that work in concert with one another to ensure that if one drive fails, another can pick up where it left off.
@@ -545,12 +564,12 @@ Along with storing bitstreams, RAIDs store what are known “parity bits” or �
 
 ---
 
-| Date | Bit A Value | Bit B Value | Bit A + Bit B | Parity bit value |
-| :-: | :-: | :-: | :-: | :-: |
-| 1/1/2024 | 1 | 1 | 1 + 1 = 2 | 1 (Even) |
-| 1/2/2024 | 1 | 1 | 1 + 1 = 2 | 1 (Even) |
-| … | … | … | … | … |
-| 12/31/2024 | 0 | 1 | 0 + 1 = 1 | 0 (Odd) |
+|    Date    | Bit A Value | Bit B Value | Bit A + Bit B | Parity bit value |
+| :--------: | :---------: | :---------: | :-----------: | :--------------: |
+|  1/1/2024  |      1      |      1      |   1 + 1 = 2   |     1 (Even)     |
+|  1/2/2024  |      1      |      1      |   1 + 1 = 2   |     1 (Even)     |
+|     …      |      …      |      …      |       …       |        …         |
+| 12/31/2024 |      0      |      1      |   0 + 1 = 1   |     0 (Odd)      |
 
 <!--presenter notes
 
@@ -612,14 +631,12 @@ Logging and auditing: Keeping a log of all changes made to the files in the digi
 
 ---
 
-
-
 # **Air-Gapped/Un-Synced Storage**
+
 - Prevents accidental syncing of corruption, ensuring an unaltered version remains safe by creating a "time capsule" of data
 - Defends against malware, cyber attacks
 
-
-<!--presenter notes 
+<!--presenter notes
 
 Offline storage: Consider using some sort of offline storage solution. Not only is it cheap compared to on- or nearline solutions, but by nature of being non-networked, provides added protection against network-specific threats. This includes obvious things like viruses and malware infecting networked devices.
 
@@ -629,9 +646,10 @@ Offline storage also provides protection against accidentally backing up a mista
 
 ---
 
-
 ## Storage Case Studies
+
 # Library of Congress
+
 # UC San Diego, Chronopolis
 
 <!--presenter notes
@@ -647,7 +665,6 @@ Offline storage also provides protection against accidentally backing up a mista
 | Oracle HSM (Solaris)     | Versity Storage Manager (RHEL) | Versity 2.0 (RHEL8)     |
 | Hierarchical disk → tape | Two copies, two data centers   | LTO-9 (higher capacity) |
 | LTO Tape Library         | LTO Tape Library               | Additional cloud copies |
-
 
 <!--presenter notes
 
@@ -674,7 +691,6 @@ Looking ahead, LOC plans to upgrade to Versity 2.0, integrating with RedHat Ente
 | Hard disk failures     | Added second cluster (5 yrs later) | AWS Snowball for data transfer |
 |                        | Fixity every 45 days               |                                |
 
-
 <!--presenter notes
 
 
@@ -689,6 +705,7 @@ In the future, it sounds like they are considering cloud storage services. In pa
 ---
 
 ## Weekly Activity
+
 # Archivematica Sandbox
 
 Start: <a href="https://digital-archives.github.io/HISTGA1011/activities/archivematica.html" target="_blank">https://digital-archives.github.io/HISTGA1011/activities/archivematica.html</a>

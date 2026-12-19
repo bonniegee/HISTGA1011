@@ -1,5 +1,6 @@
 ## Question
-# Why can’t institutions, organizations, or individuals just _digitize it all_ now? 
+
+# Why can’t institutions, organizations, or individuals just _digitize it all_ now?
 
 <!--presenter notes
 
@@ -14,9 +15,11 @@ Given this quote, and other readings that you were assigned this week, try and a
 ---
 
 ## Definition
+
 # Digitization
+
 \-
-__Digitization__ is the process of converting analog or physical information into a digital format.
+**Digitization** is the process of converting analog or physical information into a digital format.
 
 ---
 
@@ -34,10 +37,11 @@ Over the next few slides, we will be reviewing digitization considerations put f
 
 ---
 
-# Selection Criteria: 3 Questions 
-1. __Should__ they be digitized?
-2. __May__ they be digitized?
-3. __Can__ they be digitized? 
+# Selection Criteria: 3 Questions
+
+1. **Should** they be digitized?
+2. **May** they be digitized?
+3. **Can** they be digitized?
 
 <!--presenter notes
 
@@ -50,7 +54,7 @@ These questions are: 1) Should they be digitized; 2) May they be digitized; 3) C
 
 # Should the materials be digitized?
 
-What are its intellectual, historic, and physical characteristics? Do they align with our collection development policy? 
+What are its intellectual, historic, and physical characteristics? Do they align with our collection development policy?
 
 <!--presenter notes
 
@@ -66,12 +70,12 @@ Centers on copyright, permissions from rights holders, and privacy restrictions 
 
 - Is the purpose purely for preservation?
 - Are the works are in public domain?
-- Permissions obtained from rights holders? 
+- Permissions obtained from rights holders?
 - Legal right to make digital copies accessible?
 
 <!--presenter notes
 
-A huge deciding factor in selecting for digital preservation is whether or not your institution holds the appropriate rights to make digitized items available through a digital library or other public-facing catalog. 
+A huge deciding factor in selecting for digital preservation is whether or not your institution holds the appropriate rights to make digitized items available through a digital library or other public-facing catalog.
 
 You should know, first and foremost, that institutions have the legal right to digitize materials that are under copyright if the purpose is preservation only. Access, in these cases, will likely be restricted to on-premises, which obviously bars users for a variety of reasons. But, if your purpose for preservation is for preservation only, then you can go ahead and digitize.
 
@@ -92,7 +96,7 @@ Additionally, you may have collections that contain a variety of public domain a
 
 # RPG: Should/May/Can - Scenario
 
-__Scenario__: Let's pretend that we are all a part of the Digitization Decision Committee (DDC) at NYU. This Committee consists of staff from across NYU Libraries, and makes digitization prioritization decisions, in order to determine the order which projects get digitized.
+**Scenario**: Let's pretend that we are all a part of the Digitization Decision Committee (DDC) at NYU. This Committee consists of staff from across NYU Libraries, and makes digitization prioritization decisions, in order to determine the order which projects get digitized.
 
 ---
 
@@ -111,9 +115,9 @@ Roll 6: Curator, Photography
 
 # RPG: Should/May/Can - Questions
 
-The Committee has been tasked to come up with a __list of questions__ that can help prioritize the order of digitization projects.
+The Committee has been tasked to come up with a **list of questions** that can help prioritize the order of digitization projects.
 
-As a group, please discuss and come up with a list of __3 prioritization questions__. Along with the question, please categorize as a Should, May or Can question. You will have 10 minutes to discuss.
+As a group, please discuss and come up with a list of **3 prioritization questions**. Along with the question, please categorize as a Should, May or Can question. You will have 10 minutes to discuss.
 
 Using the [Airtable form](https://airtable.com/appEgfFHvSG5Ow129/shrZTU0CdpCK3scQr), please have one kind volunteer enter the group's 3 questions into the form.
 
@@ -121,16 +125,16 @@ Using the [Airtable form](https://airtable.com/appEgfFHvSG5Ow129/shrZTU0CdpCK3sc
 
 With our 3 questions in mind: Let's pretend 2 curators have approached us.
 
-* Curator A has a a collection of [protest posters made by various activists involved in the Occupy Wall Street movement](https://findingaids.library.nyu.edu/tamwag/tam_630/images/), and wishes the posters to be digitized for an online-only exhibition.
-* Curator B has a [collection of photographs created by author Ralph Ellison](https://www.nyu.edu/life/campus-resources/kimmel-center/kimmel-galleries/exhibitions.html), perhaps best known for writing Invisible Man in 1952.
+- Curator A has a a collection of [protest posters made by various activists involved in the Occupy Wall Street movement](https://findingaids.library.nyu.edu/tamwag/tam_630/images/), and wishes the posters to be digitized for an online-only exhibition.
+- Curator B has a [collection of photographs created by author Ralph Ellison](https://www.nyu.edu/life/campus-resources/kimmel-center/kimmel-galleries/exhibitions.html), perhaps best known for writing Invisible Man in 1952.
 
 ---
 
-Looking at the [Airtable Gallery Grid](https://airtable.com/appEgfFHvSG5Ow129/shrAwFvsKynv7KbSW/tbl6tPQw3LiTPDVYZ) as a group, we will rate this collection based on the questions contributed. 
+Looking at the [Airtable Gallery Grid](https://airtable.com/appEgfFHvSG5Ow129/shrAwFvsKynv7KbSW/tbl6tPQw3LiTPDVYZ) as a group, we will rate this collection based on the questions contributed.
 
 ---
 
-# Paper Digitization 
+# Paper Digitization
 
 <!--presenter notes
 
@@ -142,23 +146,21 @@ We’ll spend some time looking at examples of equipment setups, and then move o
 
 ---
 
-
-
 ---
 
 Now that we have gone over what a typical digital imaging lab setup looks like, let’s talk about digital image technology. How are digital image files encoded? What are their technical aspects? Knowing this can then help us understand preservation standards for digital images.
 
 # Definition: Workflow
 
- The sequence of industrial, administrative, or other processes through which a piece of work passes from initiation to completion. 
+The sequence of industrial, administrative, or other processes through which a piece of work passes from initiation to completion.
 
- For workflows to be effectively communicated and understood, they should be a.) documented in some way b.) published and/or communicated out to stakeholders or staff working on projects. 
+For workflows to be effectively communicated and understood, they should be a.) documented in some way b.) published and/or communicated out to stakeholders or staff working on projects.
 
 ---
 
 In the simplest terms, a workflow is defined as the sequence of industrial, administrative, or other processes through which a piece of work passes from initiation to completion. This is a term you will hear a lot in the context of digital preservation planning and decision-making. So, why are workflows so important to people who work on or manage digitization?
 
- Why are workflows (and documenting them) important? 
+Why are workflows (and documenting them) important?
 
 Streamlines processes
 
@@ -174,27 +176,27 @@ Opens up avenues for collaboration and resource -sharing; prevents gatekeeping
 
 Workflows are extraordinarily important, both in determining what they are, and documenting them so that they may be shared or improved upon over time.
 
- “A documented workflow streamlines the many processes and tasks involved in a digitization project, facilitating consistency and reliable results, especially when dealing with a large volume of objects to be digitized. Documenting the workflow is also important for tracking material through each stage of the process and identifying errors or problems.” 
+“A documented workflow streamlines the many processes and tasks involved in a digitization project, facilitating consistency and reliable results, especially when dealing with a large volume of objects to be digitized. Documenting the workflow is also important for tracking material through each stage of the process and identifying errors or problems.”
 
- From Wisconsin Historical Society’s Digitization Workflow 
+From Wisconsin Historical Society’s Digitization Workflow
 
- “...\[D\]ocument as much as possible. It is important to record what was done and, even more so, when. As the project unfolded it became clear that time spent on certain tasks could end up taking either more or less time than originally thought. Technical and intellectual challenges affected the workflow and so it became essential to try to track what steps had been done both with respect to access and preservation.” 
+“...\[D\]ocument as much as possible. It is important to record what was done and, even more so, when. As the project unfolded it became clear that time spent on certain tasks could end up taking either more or less time than originally thought. Technical and intellectual challenges affected the workflow and so it became essential to try to track what steps had been done both with respect to access and preservation.”
 
- Yolkowski, John and Jamieson, Krista. “Access and Preservation in Archival Mass Digitization Projects.” Practical Technology for Archives: 2017, Vol. 1, No. 7. 
-
----
-
-Another perspective on why documenting workflows and even specific occurrences throughout a project comes from one of our assigned readings this week. Here, the authors reflect on how documentation allowed them to apply course corrections throughout the process. For example, they were able to use workflows to identify areas of work that were done in the same way over and over again, such as changing TIFFs to compressed JPEGs and collating those into multi-page PDFs. Here, they developed a script that automated this work, so staff did not have to spend time multi-tasking and performing rote work, and also uphold a certain level of quality, too.
-
- “Sharing documentation is also important for the archival field. Being able to find out how other projects dealt with challenges can save time and effort by not repeating work others have completed.” 
-
- Yolkowski, John and Jamieson, Krista. “Access and Preservation in Archival Mass Digitization Projects.” Practical Technology for Archives: 2017, Vol. 1, No. 7. 
+Yolkowski, John and Jamieson, Krista. “Access and Preservation in Archival Mass Digitization Projects.” Practical Technology for Archives: 2017, Vol. 1, No. 7.
 
 ---
 
 Another perspective on why documenting workflows and even specific occurrences throughout a project comes from one of our assigned readings this week. Here, the authors reflect on how documentation allowed them to apply course corrections throughout the process. For example, they were able to use workflows to identify areas of work that were done in the same way over and over again, such as changing TIFFs to compressed JPEGs and collating those into multi-page PDFs. Here, they developed a script that automated this work, so staff did not have to spend time multi-tasking and performing rote work, and also uphold a certain level of quality, too.
 
- The Curator fills out the Airtable Digitization Form, where they select which items from the catalog they would like to have digitized. Their submission is reviewed by the Digitization Committee, who reviews the request based on the institution’s Selection Criteria policy. If the request is approved, it will be placed the project in the Airtable Digitization Queue. This will alert the Registrar, who will schedule a time for the items to be retrieved and shipped to temporary storage stacks. Upon arrival, a conservator assesses the items, and pulls aside those requiring stabilization. After treatment, they mark the items in the Airtable queue, which alerts the photography technician and updates their locations in The Museum System (TMS). Once digitized, the photography technician submits the files to the Digital Archivist, who prepares a bag and submits it to Archivematica, which turns it into an AIP. The AIP is     incorporated     into the finding aid prepared by the Processing Archivist. The Processing Archivist will submit the finding aid for review, and once approved, publishes the finding aid, with links to respective digital objects, onto the digital library. 
+“Sharing documentation is also important for the archival field. Being able to find out how other projects dealt with challenges can save time and effort by not repeating work others have completed.”
+
+Yolkowski, John and Jamieson, Krista. “Access and Preservation in Archival Mass Digitization Projects.” Practical Technology for Archives: 2017, Vol. 1, No. 7.
+
+---
+
+Another perspective on why documenting workflows and even specific occurrences throughout a project comes from one of our assigned readings this week. Here, the authors reflect on how documentation allowed them to apply course corrections throughout the process. For example, they were able to use workflows to identify areas of work that were done in the same way over and over again, such as changing TIFFs to compressed JPEGs and collating those into multi-page PDFs. Here, they developed a script that automated this work, so staff did not have to spend time multi-tasking and performing rote work, and also uphold a certain level of quality, too.
+
+The Curator fills out the Airtable Digitization Form, where they select which items from the catalog they would like to have digitized. Their submission is reviewed by the Digitization Committee, who reviews the request based on the institution’s Selection Criteria policy. If the request is approved, it will be placed the project in the Airtable Digitization Queue. This will alert the Registrar, who will schedule a time for the items to be retrieved and shipped to temporary storage stacks. Upon arrival, a conservator assesses the items, and pulls aside those requiring stabilization. After treatment, they mark the items in the Airtable queue, which alerts the photography technician and updates their locations in The Museum System (TMS). Once digitized, the photography technician submits the files to the Digital Archivist, who prepares a bag and submits it to Archivematica, which turns it into an AIP. The AIP is incorporated into the finding aid prepared by the Processing Archivist. The Processing Archivist will submit the finding aid for review, and once approved, publishes the finding aid, with links to respective digital objects, onto the digital library.
 
 ---
 
@@ -202,58 +204,53 @@ Workflows are typically narrated, telling the story of how something flows throu
 
 Sometimes, they can be long and verbose. Sometimes it’s hard just looking at a wall of text, what is going on.
 
-| Stage | Staff | Action | Result | Systems | Documents |
-| :-: | :-: | :-: | :-: | :-: | :-: |
-| Request | Curator | Fills out form | Inventory | Catalog, Airtable | Digitization Policy |
-| Queue | Committee | Review | Queued | Airtable | Selection Policy |
-| Get | Registrar | Transport | Delivery | Airtable | Transport Policy |
-| Assess | Conservator | Assessment | Treatment | TMS | Digitization Policy |
-| Digitize | Photo Tech | Images made | Bitstream | DAMS | Digitization Guide |
-| Post | Photo Tech | Transfer files | Files QC’ed | QC script | Digitization Guide |
-| Transfer | Digital Archivist | Prepare bag | Ingest | Archivematica | Digipres Guide |
-| Describe | Processing Archivist | AIP created | Finding aid | ContentDM, ASpace | Processing Guide |
-| Publish | Archivist | Rights cleared | Access | ASpace, Digital Library | Access Guide |
+|  Stage   |        Staff         |     Action     |   Result    |         Systems         |      Documents      |
+| :------: | :------------------: | :------------: | :---------: | :---------------------: | :-----------------: |
+| Request  |       Curator        | Fills out form |  Inventory  |    Catalog, Airtable    | Digitization Policy |
+|  Queue   |      Committee       |     Review     |   Queued    |        Airtable         |  Selection Policy   |
+|   Get    |      Registrar       |   Transport    |  Delivery   |        Airtable         |  Transport Policy   |
+|  Assess  |     Conservator      |   Assessment   |  Treatment  |           TMS           | Digitization Policy |
+| Digitize |      Photo Tech      |  Images made   |  Bitstream  |          DAMS           | Digitization Guide  |
+|   Post   |      Photo Tech      | Transfer files | Files QC’ed |        QC script        | Digitization Guide  |
+| Transfer |  Digital Archivist   |  Prepare bag   |   Ingest    |      Archivematica      |   Digipres Guide    |
+| Describe | Processing Archivist |  AIP created   | Finding aid |    ContentDM, ASpace    |  Processing Guide   |
+| Publish  |      Archivist       | Rights cleared |   Access    | ASpace, Digital Library |    Access Guide     |
 
 ---
 
 However, you can take workflow narratives and structure them in ways that are more visually appealing, but also, call out the who, what, when, where, and why of a process. This table takes key words from the narrative in the previous slide, and categorizes them into different buckets like “Stage” (of the workflow), Staff type, etc.
 
- Shipment is today    ? 
+Shipment is today ?
 
- Requires treatment? 
+Requires treatment?
 
- Location Management System 
+Location Management System
 
- Digitization Queue 
+Digitization Queue
 
 ![](img/week_07_slides8.png)
 
-   Request Digitization   
+Request Digitization
 
-   Finding aid approved?   
+Finding aid approved?
 
-   Archival processing   
+Archival processing
 
 ---
 
 Another way to articulate a workflow is to use a model. Some might refer to this as a Business Management Process or “BPM” model. Here, you can see there is some color and shape coding (purple rectangles = a specific process, green diamons = a decision point, yellow cylinders = databases or systems involved, gray ovals = start/end points of the workflow). You can even code the lines connecting one element to another: for example, a data flow is represented here by a dotted line, while other lines are represented by a one or bi-directional arrow.
 
-  _Project Tracking
+_Project Tracking
 
- Typically will utilize a shared working space 
+Typically will utilize a shared working space
 
- Only track necessary information for project planning and workflow 
+Only track necessary information for project planning and workflow
 
- Can use APIs to relay data to/from project tracking systems 
+Can use APIs to relay data to/from project tracking systems
 
- Include fields for useful metrics for reporting, budget and planning 
+Include fields for useful metrics for reporting, budget and planning
 
 ---
-
-
-
-
-
 
 ![](img/week_07_slides9.png)
 
@@ -264,6 +261,7 @@ This is the Digital Archives processing queue, that uses Trello. Trello uses a �
 ---
 
 ## Definition
+
 # File System (1/2)
 
 **File systems** are the methods and rules that a computing system uses to manage, name, store, and retrieve stored data. All computing and storage devices, whether that is a laptop, a smartphone, a flash drive, have a file system in place.
@@ -272,7 +270,7 @@ This is the Digital Archives processing queue, that uses Trello. Trello uses a �
 
 The term “file system” takes its name directly from paper-based management systems, and is the reason why we call computer files “files”.
 
-File systems enable us, the users of computing and storage devices, to store, manage, organize and access files. If you’ve ever renamed, deleted, moved, or copied a file, you have directly interacted with the file system. 
+File systems enable us, the users of computing and storage devices, to store, manage, organize and access files. If you’ve ever renamed, deleted, moved, or copied a file, you have directly interacted with the file system.
 
 Without a file system, a computer would not know how and where to look for data when you, or a piece of software, or anything else wishes to interact with files wants to do something with them. Remember, at its core, a storage device contains a long, seemingly endless string of 1s and 0s. A file system organizes these 1s and 0s in a way so that each sector is given a name and location. In this way, data can be easily called up.
 
@@ -283,6 +281,7 @@ The filesystem also serves another purpose: it “hides” complicated informati
 ---
 
 ## Definition
+
 # File System (2/2)
 
 **File systems** contain an essential layer of technical, administrative, structural and provenance metadata.
@@ -290,6 +289,7 @@ The filesystem also serves another purpose: it “hides” complicated informati
 ---
 
 ## Examples of file system elements
+
 1. File names (thumbnail.gif)
 2. Format identifiers (.pdf, .tif, etc)
 3. File size
@@ -305,6 +305,7 @@ The filesystem also serves another purpose: it “hides” complicated informati
 ---
 
 ## Definition
+
 # Operating System (OS) - 1/2
 
 An **operating system (OS)** is a software program that manages the hardware and software resources of a computer system.
@@ -312,6 +313,7 @@ An **operating system (OS)** is a software program that manages the hardware and
 ---
 
 ## Definition
+
 # Operating System (OS) - 2/2
 
 The operating system serves as a bridge between the user and the hardware, providing an interface for users to interact with the computer and controlling the allocation of system resources such as memory and storage.
@@ -324,14 +326,14 @@ An operating system is a software program that manages the hardware and software
 
 ---
 
-| Name                     | Operating System                                               |
-|--------------------------|---------------------------------------------------------------|
-| FAT12, FAT16             | MS-DOS, floppy disks                                          |
-| FAT32 (VFAT)             | Windows 95, 98                                               |
-| exFAT                   | Windows XP SP2 and later (primary use: USB drives, SD cards)  |
-| NTFS                     | Windows NT, 2000, XP, Server 2003/2008, Vista, 7, 8/8.1, 10  |
+| Name                         | Operating System                                               |
+| ---------------------------- | -------------------------------------------------------------- |
+| FAT12, FAT16                 | MS-DOS, floppy disks                                           |
+| FAT32 (VFAT)                 | Windows 95, 98                                                 |
+| exFAT                        | Windows XP SP2 and later (primary use: USB drives, SD cards)   |
+| NTFS                         | Windows NT, 2000, XP, Server 2003/2008, Vista, 7, 8/8.1, 10    |
 | ReFS (Resilient File System) | Windows 10 Pro (Workstation/Enterprise, default starting 2018) |
-| APFS (Apple File System) | MacOS 10.12 |
+| APFS (Apple File System)     | MacOS 10.12                                                    |
 
 <!--presenter notes
 
@@ -354,7 +356,6 @@ After the imaging attempt with FTK was not totally successful, Emory archivists 
 Again, an external 3.5” floppy disk drive was connected to the Mac with a Tableau Ultrablock USB write blocker. Like FTK Imager, Apple’s Disk Utility can be used to capture bitstream images of digital media. Unlike FTK Imager, however, it generates no metadata during that process and also only outputs DMG (stands for “disk image”) image files, which is an Apple proprietary disk image format. This approach to imaging the thirty-seven floppy disks was only marginally more successful than earlier attempts using FTK Imager on a Windows workstation. Having worked through the entire set of disks using Disk Utility, only two additional images were captured.
 
 -->
-
 
 ---
 
@@ -403,5 +404,5 @@ Your task is to determine <b>which project should be prioritized first</b> and w
 <div class="activity-text">
   Using the <a href="https://airtable.com/appCwXm06oZ7Pae3Q/shrwaqKRGMC5v8sPm" target="_blank">Airtable form</a>, I will go around the room and ask students to contribute a question.
 
-  _Example question:_ What is the current condition of the lacquer discs, and how much time do we have before they become unreadable?
+_Example question:_ What is the current condition of the lacquer discs, and how much time do we have before they become unreadable?
 </div>

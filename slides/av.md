@@ -1,11 +1,9 @@
 ---
-
 marp: true
 size: 16:9
 theme: rose-pine-dawn
 html: true
 paginate: true
-
 ---
 
 # Moving Image and Audio Preservation
@@ -13,6 +11,7 @@ paginate: true
 ---
 
 # Today
+
 - **Settle in/Reminders/Announcements** (15 min)
 - **Discuss Last Week's Activity** (20 min)
 - **Lecture: Moving Image and Audio Preservation** (45 min)
@@ -23,15 +22,16 @@ paginate: true
 ---
 
 # Announcements
+
 - METRO <a href="https://metro.org/grants/continuing-education/?mc_cid=f06ae42383&mc_eid=05e310c106" target="blank">Continuing Education</a> and <a href="https://metro.org/grants/digitization-project-grants/?mc_cid=f06ae42383&mc_eid=05e310c106" target="_blank">Digitization Grants</a>.
 - <a href="https://www.wordsofmouth.org/" target="_blank">Words of Mouth</a> Newsletter (sends weekly jobs, fellowships in cultural heritage/arts)
 - NYU School of Professional Studies: <a href="https://www.sps.nyu.edu/courses/INFO1-CE9990-introduction-to-python-programming.html" target="_blank">Introduction to Python Programming</a>
 - Due date for paper: May 15, 2026
 
-
 ---
 
 # Moving Image and Audio Preservation
+
 Sometimes also known as "time-based media"
 
 ---
@@ -52,7 +52,9 @@ All audiovisual signal/information is ultimately just electricity passed along o
 ---
 
 ## Definition
+
 # Analog signal
+
 —
 
 An **analog signal** is a continuous wave that represents information through varying properties such as _amplitude_, _frequency_, or _phase_.
@@ -85,7 +87,7 @@ Now let's pretend we've taken a rock, and instead, throw it at the ground instea
 
 <img src="img/av-prism.gif" alt="Animated gif of rainbow prism reflecting on a wall.">
 
-<!--presenter notes 
+<!--presenter notes
 
 Similar to sound, light also travels in the form of waves. Different colors have different wave forms. For example, red light waves have long, infrequent waveforms, where violet light is short and frequent. Your eyes pick up on and react to these waves, and translate them into your vision.
 
@@ -110,9 +112,9 @@ On screen is a diagram of a waveform, showing various characteristics like peaks
 
 ![Scanning Electron Microscopy image of the record "je t'aime...moi non plus" with Jane Birkin and Serge Gainsbourg.](img/week_12_vinyl_grooves.jpg)
 
-**Image Title:** SEM vinyl record 
-**Author:** [Tbraunstein](https://commons.wikimedia.org/wiki/User:Tbraunstein) 
-**Source:** [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SEM_vinyl_record.jpg) 
+**Image Title:** SEM vinyl record
+**Author:** [Tbraunstein](https://commons.wikimedia.org/wiki/User:Tbraunstein)
+**Source:** [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SEM_vinyl_record.jpg)
 **License:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 
 <!--presenter notes
@@ -307,7 +309,6 @@ In addition to a separate audio and video track, was a third track, known as the
  </tr>
 </table>
 
-
 <!--
 
 Audio/visual preservation labs or transfer stations as they are sometimes called come in all configurations, shapes and sizes. This drawing I did in 2017 of a transfer rack gives you a general sense of the minimum viable requirements for a transfer station.
@@ -354,6 +355,7 @@ Photo of a transfer station with multiple CRTs
 Image from <a href="https://parkslibrarypreservation.wordpress.com/2019/05/01/how-to-build-a-video-preservation-rack-for-in-house-digitization/" target="_blank">How to Build a Video Preservation Rack for In-House Digitization</a>
 
 -->
+
 ---
 
 <img src="img/week_12_scopes_01.jpg" alt="Photograph of a vectorscope" style="width: 100%; height: auto;">
@@ -381,6 +383,7 @@ Another common type of scope is known as a waveform monitor, which gives us info
 ---
 
 ## Device
+
 # Time-Based Corrector (TBC)
 
 A **time-based corrector (TBC)** is used to correct errors in the timing of analog video signals caused by physical degradation/warping of the tape or playback equipment. TBCs use a stable reference signal to retime the incoming video signal and stabilizes the synchronization signals, ensuring the image is displayed correctly without distortion.
@@ -457,7 +460,7 @@ Azimuth misalignment in a tape occurs when the angle of the tape head does not p
 
 <!--presenter notes
 
-Sticky shed syndrome happens when the binder that “glues” the magnetic coating of a tape to the plastic, which carries the signal, has a chemical reaction to the moisture in the air. This causes the coating to flake off the tape, leaving behind deposits on the mechanics of the playback machine. Sticky shed can be recognized by a telltale high-pitched “squealing” that occurs during playback. 
+Sticky shed syndrome happens when the binder that “glues” the magnetic coating of a tape to the plastic, which carries the signal, has a chemical reaction to the moisture in the air. This causes the coating to flake off the tape, leaving behind deposits on the mechanics of the playback machine. Sticky shed can be recognized by a telltale high-pitched “squealing” that occurs during playback.
 
 Tapes that have sticky shed can be treated by placing them into a special oven. By gently heating the tape at a controlled temperature, it can encourage the substrate to re-glue itself back to the tape. However, tape baking only works enough to get one more good pass, before the binder starts to react again with the moisture in the air.
 
@@ -484,6 +487,7 @@ I highly recommend you check this site out and if you are interested/have the ca
 ---
 
 # Let's unpack this sentence
+
 “A media file is made up of **streams**, wrapped in a **container**, and some of those streams are encoded with a **codec**.”
 
 <!--presenter notes
@@ -551,7 +555,9 @@ See: https://en.wikipedia.org/wiki/Comparisonofvideocontainerformats
 -->
 
 ---
+
 ## Definition
+
 # Codec
 
 A **codec** refers to how a file is **encoded or decoded** which affects file size, image/sound quality, and compatibility.
@@ -571,6 +577,7 @@ The purpose of a codec is to make files more manageable, in terms of the amount 
 ---
 
 ## Definition
+
 # Lossy compression
 
 A method of reducing the size of a digital file by discarding some of the original data. This type of compression works by removing information that is deemed less important or perceptually irrelevant, in order to achieve higher levels of compression.
@@ -586,6 +593,7 @@ Lossy compression could be appropriate for service copies, while lossless compre
 ---
 
 ## Definition
+
 # MPEG-1 Audio Layer 3 (MP3)
 
 **MPEG-1 Audio Layer 3 (MP3)** is a type of _lossy_ codec, and uses perceptual audio coding compression technology.
@@ -625,6 +633,7 @@ The screen capture shows NYPL’s specifications for analog video cassettes. The
 ---
 
 ## Definition
+
 # Lossless compression
 
 **Lossless compression** refers to a method of reducing the size of a digital file without losing any data or sound/image quality.
@@ -646,6 +655,7 @@ Huffman coding: This technique involves assigning shorter codes to more frequent
 ---
 
 ## Definition
+
 # Predictive Encoding
 
 Used by FLAC, **predictive encoding** reduces file size by storing the value of the _difference_ between two consecutive sound values, instead of the full value of the sound itself.
@@ -673,6 +683,7 @@ Used by FLAC, **predictive encoding** reduces file size by storing the value of 
 ---
 
 ## Weekly Activity
+
 # QC Tools
 
 Start: <a href="https://digital-archives.github.io/HISTGA1011/activities/qctools.html" target="_blank">https://digital-archives.github.io/HISTGA1011/activities/qctools.html</a>

@@ -87,6 +87,7 @@ Where have you encountered a digital archive?
 ---
 
 ## Definition
+
 # Digital Archiving
 
 **Digital archiving** can refer to the specific archival processing practice of accessioning, appraising, arranging, and describing **born-digital** archival materials.
@@ -96,6 +97,7 @@ The people who do this work are sometimes referred to as **digital archivists** 
 ---
 
 ## Definition
+
 # Digital Archive
 
 A **digital archive** or **digital repository** can refer to an archive consisting of some or all born-digital _or_ digital surrogates (digital representations of "born-physical" materials). Digital archives are often presented on online platforms called **digital libraries** or **digital collections**.
@@ -103,6 +105,7 @@ A **digital archive** or **digital repository** can refer to an archive consisti
 ---
 
 ## Definition
+
 # Digital Preservation
 
 **Digital preservation**, sometimes also called **digital curation**, refers to the activities involved in selecting, establishing, maintaining, and making accessible the contents of a **digital repository or archive**.
@@ -126,6 +129,7 @@ Lyons, Bertram. "Digital Preservation." In The Digital Archives Handbook: A Guid
 ---
 
 ## Definition
+
 # Data Object
 
 A **data object** is anything that encodes and/or decodes information encoded in binary format.
@@ -137,6 +141,7 @@ Examples: a computer file, a software application, a hard disk, a floppy disk, a
 Let's unpack this definition by thinking a bit about Data Objects we encounter through our life and work. We will return to defining Bitstreams later on.
 
 -->
+
 ---
 
 # Data Object: Relationships & Layers
@@ -149,13 +154,14 @@ Let's unpack this definition by thinking a bit about Data Objects we encounter t
 
 If these relationships are not maintained, the result is obsolescence, inaccessibility, data loss, meaning loss.
 
-<!-- 
+<!--
 
 Data Objects encapsulate various forms of digital content, such as documents, media, or software.
 
 All Data Objects, whether it's a single file, or an entire application, will require specialized software, hardware, emulation, specialized knowledge, or one or all of these things, to faithfully render and understand, ensuring their long-term accessibility and preservation.
 
 -->
+
 ---
 
 # Data Object Example
@@ -214,6 +220,7 @@ This is because binary is as close as you can get to the underlying physicality 
 ---
 
 ## Definition
+
 # Binary
 
 Binary is a counting system that uses two **binary digits** (1 and 0) also known as **"bits"** and place values to represent values.
@@ -231,6 +238,7 @@ Along with bits, binary also uses place values to represent information. Place v
 ---
 
 # **Question**
+
 # Why do you suppose computers best use a binary/base-2 system for encoding, storing and reading information?
 
 ---
@@ -252,6 +260,7 @@ https://commons.wikimedia.org/wiki/File:HP_1813-0091_top_case_removed.jpg#Summar
 ---
 
 # Base-10
+
 ## 0 1 2 3 4 5 6 7 8 9
 
 The number system we know is known as "Base-10" because it uses 10 digits (0-9) and place values to represent numeric values.
@@ -276,21 +285,20 @@ By combining decimals and using place values, we can represent any number.
 
 ---
 
-| Digit | 1 | 2 |
-| :-:   | :-: | :-: |
-| Place Index | 1 | 0 |
-| Weight | 10¹ | 10⁰ |
-
+|    Digit    |  1  |  2  |
+| :---------: | :-: | :-: |
+| Place Index |  1  |  0  |
+|   Weight    | 10¹ | 10⁰ |
 
 Each digit has a **place index starting from 0** and a weight **weight** calculated by raising 10 to the power of the place index. To calculate the value, for each digit multiply the **weight x digit**, then add all sums together.
- 
+
 So:
 `2 × 10⁰` + `1 × 10¹` → `2 + 10 = 12`
 
 ---
 
-| Digit | 6 | 4 | 7 | 8 | 3 | 4 | 1 |
-| :-:   | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Digit  |  6  |  4  |  7  |  8  |  3  |  4  |  1  |
+| :----: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | Weight | 10⁶ | 10⁵ | 10⁴ | 10³ | 10² | 10¹ | 10⁰ |
 
 `6` → millions → 6 × 10⁶ = 6,000,000  
@@ -309,10 +317,10 @@ As in our "12" example, for 6,478,341, each digit’s **place** has a **weight**
 
 ---
 
-| Bit | 0 | 1 | 
-| :-: | :-: | :-: |
-| Place Index | 1 | 0 |
-| Weight | 2¹ | 2⁰ |
+|     Bit     |  0  |  1  |
+| :---------: | :-: | :-: |
+| Place Index |  1  |  0  |
+|   Weight    | 2¹  | 2⁰  |
 
 Like base-10, binary uses **place index**, read from right to left, starting from 0.
 
@@ -321,11 +329,12 @@ Each bit is multiplied by its **weight** (2 to the power of the bit's place inde
 ---
 
 ## Definition
+
 # Byte (1/3)
 
 A byte is a discrete-length group of bits.
 
- Example: 0000 0111 
+Example: 0000 0111
 
 This byte has a discrete length of 8 bits.
 
@@ -342,6 +351,7 @@ Computers are built to handle specific byte lengths. Some handle 8-bit bytes, ot
 ---
 
 ## Definition
+
 # Byte (2/3)
 
 Byte length determines total number of values a byte can represent.
@@ -351,13 +361,14 @@ A 1-bit byte can hold up to two values (1 and 0). A 2-bit byte can hold up to 4 
 ---
 
 ## Definition
+
 # Byte (3/3)
 
 To determine the maximum values a byte can represent, you raise the 2 possible bit values (1 or 0) to the power of the byte length (8), notated as 2^8.
 
 ```
-2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 
-= 
+2 * 2 * 2 * 2 * 2 * 2 * 2 * 2
+=
 256 possible values
 ```
 
@@ -373,27 +384,30 @@ To calculate how many different combinations of 8 1s and 0s, we raise the number
 ---
 
 ## Question
+
 # How many possible values are there in a 16-bit system?
 
 To determine this:
-* Take the number of possible bit values: 2
-* Take the length of byte: 16
-* Raise 2 to the power of the byte length (2^16)
+
+- Take the number of possible bit values: 2
+- Take the length of byte: 16
+- Raise 2 to the power of the byte length (2^16)
 
 ---
 
 # Answer: 65,536 byte values
 
-A 16-bit system can be calculated by raising the number of possible values (2) to the power of the length of the byte (16), or "two to the power of 16" (2^16). That is:  
+A 16-bit system can be calculated by raising the number of possible values (2) to the power of the length of the byte (16), or "two to the power of 16" (2^16). That is:
 
 ```
-2 * 2 * 2 * 2 *  
-2 * 2 * 2 * 2 *  
-2 * 2 * 2 * 2 *  
+2 * 2 * 2 * 2 *
+2 * 2 * 2 * 2 *
+2 * 2 * 2 * 2 *
 2 * 2 * 2 * 2
 =
 65,536
 ```
+
 ---
 
 ![Console screen capture of an 8-bit Nintendo Entertainment System (NES) gaming system from the late 1980s.](img/week_01_mario_01.png)
@@ -407,6 +421,7 @@ A 16-bit system can be calculated by raising the number of possible values (2) t
 Comparing an 8-bit Nintendo Entertainment System to a 16-bit one side-by-side. There are more colors, shades, textures, and tones in the right-hand screen. The more values you can encode, the more colors and other visual details you can represent on-screen.
 
 -->
+
 ---
 
 <div style="transform: scale(0.9); transform-origin: top;">
@@ -463,7 +478,7 @@ The constituent parts of an image are known as pixels, which are tiny squares of
 
 The color of a single pixel can be encoded in what is known as the Red, Green and Blue color model, aka RGB. The RGB color model creates colors by combining various levels of the colors red, green, and blue.
 
-Let’s pretend that the particular system we are using to render Pikachu is an 8-bit system, which means that each of the red, green and blue values can be represented by a combination of up to eight 1s and 0s, which corresponds to the intensity or amount added for each color to create the color we see on the screen. We can express these 8-bit bitstreams by a pixel decimal number ranging from 0 to 255. 
+Let’s pretend that the particular system we are using to render Pikachu is an 8-bit system, which means that each of the red, green and blue values can be represented by a combination of up to eight 1s and 0s, which corresponds to the intensity or amount added for each color to create the color we see on the screen. We can express these 8-bit bitstreams by a pixel decimal number ranging from 0 to 255.
 
 Each of these three values from 0 to 255 can be translated further into what are known as hexadecimal values. Hexadecimal values come in two alphanumeric character pairs, each which represent 4 bits. Since we are using an 8-bit system, each of the red, green and blue values corresponds to a 2-character hex value.
 
@@ -473,8 +488,8 @@ Hex values can then be broken down into bits. In this case, F stands for 1111, s
 
 ---
 
-| Word | OK | |
-| :-: | :-: | :-: |
+| Word | OK  |     |
+| :--: | :-: | :-: |
 
 <!--presenter notes
 
@@ -488,9 +503,9 @@ In the table on the slide, the left-hand column names each of these layers, whil
 
 ---
 
-| Word | OK | |
-| :-: | :-: | :-: |
-| ASCII Characters | O | K |
+|       Word       | OK  |     |
+| :--------------: | :-: | :-: |
+| ASCII Characters |  O  |  K  |
 
 <!--presenter notes
 
@@ -501,6 +516,7 @@ The first layer is what you see—the letters "O" and "K." Notice how I call the
 ---
 
 ## Definition
+
 # The American Standard Code for Information Interchange (ASCII)
 
 The American Standard Code for Information Interchange (ASCII) is a character encoding standard for electronic communication. It encodes 128 specified characters into seven-bit integers.
@@ -509,7 +525,7 @@ The American Standard Code for Information Interchange (ASCII) is a character en
 
 ![Image charting ASCII symbols and their binary and decimal equivilant](img/week_01_ascii_chart.svg)
 
-<!--presenter notes 
+<!--presenter notes
 
 Image source: https://upload.wikimedia.org/wikipedia/commons/1/1b/ASCII-Table-wide.svg
 
@@ -517,11 +533,10 @@ Image source: https://upload.wikimedia.org/wikipedia/commons/1/1b/ASCII-Table-wi
 
 ---
 
-| Word | OK | |
-| :-: | :-: | :-: |
-| ASCII Characters | O | K |
-| Decimals | 79 | 75 |
-
+|       Word       | OK  |     |
+| :--------------: | :-: | :-: |
+| ASCII Characters |  O  |  K  |
+|     Decimals     | 79  | 75  |
 
 <!--presenter notes
 
@@ -533,11 +548,11 @@ The letter "O" corresponds to the decimal number 79, and "K" corresponds to 75.
 
 ---
 
-| Word | OK | |
-| :-: | :-: | :-: |
-| ASCII Characters | O | K |
-| Decimals | 79 | 75 |
-| Hexadecimals | 4F | 4B |
+|       Word       | OK  |     |
+| :--------------: | :-: | :-: |
+| ASCII Characters |  O  |  K  |
+|     Decimals     | 79  | 75  |
+|   Hexadecimals   | 4F  | 4B  |
 
 <!--presenter notes
 
@@ -547,12 +562,12 @@ Then, these decimal values are often converted into a hexadecimal system for eff
 
 ---
 
-| Word | OK | |
-| :-: | :-: | :-: |
-| ASCII Characters | O | K |
-| Decimals | 79 | 75 |
-| Hexadecimals | 4F | 4B |
-| Byte (Binary) | 01001111 | 01001011 |
+|       Word       |    OK    |          |
+| :--------------: | :------: | :------: |
+| ASCII Characters |    O     |    K     |
+|     Decimals     |    79    |    75    |
+|   Hexadecimals   |    4F    |    4B    |
+|  Byte (Binary)   | 01001111 | 01001011 |
 
 <!--presenter notes
 
@@ -564,12 +579,12 @@ At its core, computers understand and process everything in bits and bytes. In t
 
 ---
 
-| Word | OK | |
-| :-: | :-: | :-: |
-| Characters | O | K |
-| Decimals | 79 | 75 |
-| Hexadecimals | 4F | 4B |
-| Byte (Binary) | 01001111 | 01001011 |
+|            Word             |       OK        |                 |
+| :-------------------------: | :-------------: | :-------------: |
+|         Characters          |        O        |        K        |
+|          Decimals           |       79        |       75        |
+|        Hexadecimals         |       4F        |       4B        |
+|        Byte (Binary)        |    01001111     |    01001011     |
 | Hardware (Voltage High/Low) | □ ■ □ □ ■ ■ ■ ■ | □ ■ □ □ ■ □ ■ ■ |
 
 <!--presenter notes
@@ -586,15 +601,14 @@ So, whether you're reading a word, watching a video, or listening to music, it's
 
 # Binary -> Decimal
 
-| Binary value | Decimal value | | Binary value | Decimal value |
-| :-: | :-: | :-: | :-: | :-: |
-| 0000 0000 | 0 | | 0000 0110 | 6 |
-| 0000 0001 | 1 | | 0000 0111 | 7 |
-| 0000 0010 | 2 | | 0000 1000 | 8 |
-| 0000 0011 | 3 | | 0000 1001 | 9 |
-| 0000 0100 | 4 | |  |
-| 0000 0101 | 5 | |  |
-
+| Binary value | Decimal value |     | Binary value | Decimal value |
+| :----------: | :-----------: | :-: | :----------: | :-----------: |
+|  0000 0000   |       0       |     |  0000 0110   |       6       |
+|  0000 0001   |       1       |     |  0000 0111   |       7       |
+|  0000 0010   |       2       |     |  0000 1000   |       8       |
+|  0000 0011   |       3       |     |  0000 1001   |       9       |
+|  0000 0100   |       4       |     |              |
+|  0000 0101   |       5       |     |              |
 
 <!--presenter notes
 
@@ -606,22 +620,21 @@ You may have noticed that, there seems to be a pattern in the placement of 1s an
 
 ---
 
-| Bit | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 1 |
+| Bit |  0  |  0  |  0  |  0  |  0  |  1  |  1  |  1  |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 
+This byte represents the decimal number 7.
 
- This byte represents the decimal number 7.
-
-*Let's step through how we get from 0000 0111 to 7.*
+_Let's step through how we get from 0000 0111 to 7._
 
 ---
 
-| Bit | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 1 |
+| Bit |  0  |  0  |  0  |  0  |  0  |  1  |  1  |  1  |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 
- First question to ask: How many *ones* (1s) are there?
+First question to ask: How many _ones_ (1s) are there?
 
-<!--presenter notes 
+<!--presenter notes
 
 Each bit has its own place or position, which is mapped out on the slide. In an 8-bit system, we have 8 possible place values, starting from place 0, up to place 7. Places are read from right to left.
 
@@ -629,46 +642,45 @@ Each bit has its own place or position, which is mapped out on the slide. In an 
 
 ---
 
-| Bit | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 1 |
+| Bit |  0  |  0  |  0  |  0  |  0  |  1  |  1  |  1  |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 
- Answer: There are three 1s.
+Answer: There are three 1s.
 
 ---
 
-| Bit | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 1 |
-| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| Place | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+|  Bit  |  0  |  0  |  0  |  0  |  0  |  1  |  1  |  1  |
+| :---: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Place |  7  |  6  |  5  |  4  |  3  |  2  |  1  |  0  |
 
- Second question to ask: For each 1 we've found, *what are their place values*?
-
----
-
-| Bit | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 1 |
-| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| Place | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
-
- Answer: Their place values are 0, 1 and 2.
+Second question to ask: For each 1 we've found, _what are their place values_?
 
 ---
 
-| Bit | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 1 |
-| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| Place | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+|  Bit  |  0  |  0  |  0  |  0  |  0  |  1  |  1  |  1  |
+| :---: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Place |  7  |  6  |  5  |  4  |  3  |  2  |  1  |  0  |
+
+Answer: Their place values are 0, 1 and 2.
+
+---
+
+|  Bit   |  0  |  0  |  0  |  0  |  0  |  1  |  1  |  1  |
+| :----: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Place  |  7  |  6  |  5  |  4  |  3  |  2  |  1  |  0  |
 | Weight | 2^7 | 2^6 | 2^5 | 2^4 | 2^3 | 2^2 | 2^1 | 2^0 |
 
- Third question to ask: For each 1 we've found, what is their *weight*? (Weight = 2, raised to the power of the place value)
+Third question to ask: For each 1 we've found, what is their _weight_? (Weight = 2, raised to the power of the place value)
 
 ---
 
-| Bit | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 1 |
-| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| Place | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
-| Weight | 2^7 | 2^6 | 2^5 | 2^4 | 2^3 | 2^2 | 2^1 | 2^0 |
-| Weight (calculated) | NA | NA | NA | NA | NA | 4 | 2 | 1 |
+|         Bit         |  0  |  0  |  0  |  0  |  0  |  1  |  1  |  1  |
+| :-----------------: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+|        Place        |  7  |  6  |  5  |  4  |  3  |  2  |  1  |  0  |
+|       Weight        | 2^7 | 2^6 | 2^5 | 2^4 | 2^3 | 2^2 | 2^1 | 2^0 |
+| Weight (calculated) | NA  | NA  | NA  | NA  | NA  |  4  |  2  |  1  |
 
-
- Answer: Each 1's weight is 4, 2 and 1.
+Answer: Each 1's weight is 4, 2 and 1.
 
 <!-- presenter notes
 
@@ -680,11 +692,11 @@ A good example comes from the base-10 decimal system we are most familiar with.
 
 ---
 
-| Bit | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 1 |
-| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| Place | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
-| Weight | 2^7 | 2^6 | 2^5 | 2^4 | 2^3 | 2^2 | 2^1 | 2^0 |
-| Weight (calculated) | NA | NA | NA | NA | NA | 4 | 2 | 1 |
+|         Bit         |  0  |  0  |  0  |  0  |  0  |  1  |  1  |  1  |
+| :-----------------: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+|        Place        |  7  |  6  |  5  |  4  |  3  |  2  |  1  |  0  |
+|       Weight        | 2^7 | 2^6 | 2^5 | 2^4 | 2^3 | 2^2 | 2^1 | 2^0 |
+| Weight (calculated) | NA  | NA  | NA  | NA  | NA  |  4  |  2  |  1  |
 
 What is the sum of all weight values added together?
 4 + 2 + 1 = 7
@@ -700,7 +712,6 @@ Byte value 00000111 = Decimal number 7
 
 -->
 
-
 ---
 
 # Break
@@ -710,6 +721,7 @@ Byte value 00000111 = Decimal number 7
 ---
 
 ## Weekly Activity
+
 # Data Object
 
 Start: <a href="https://digital-archives.github.io/HISTGA1011/activities/data_object.html" target="_blank">https://digital-archives.github.io/HISTGA1011/activities/data_object.html</a>

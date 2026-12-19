@@ -24,14 +24,16 @@ has_children: false
 ## Step 1: Pre-Imaging Review {#step-1}
 
 **Prepare and share documents:** 
+
 - One group member should open the shared <a href="https://drive.google.com/drive/folders/1e2OQoWaPbySWqyH2w8qbA95oBJB4BCKE?usp=drive_link" target="_blank">Imaging and Conservation Activity - Templates</a> folder and make local copies of the following:
   1. <a href="https://docs.google.com/document/d/1ipJfplMvKjXaupTq8RHEfGvyS1h2pzOlvrU2jtRfZ7w/edit?usp=drive_link" target="_blank">Template - Imaging Review - Report</a>
   2. <a href="https://docs.google.com/spreadsheets/d/1dEc1DEEJxvIa5UAxx6bgXsr3JC02RTxMh8xhcjg-Qes/edit?usp=sharing" target="_blank">Template - Imaging Review - Inventory</a>
 - Share editing permissions with all group members.
 
-*📌 Important: The Inventory spreadsheet has two tabs, one for each group's collection. To avoid confusion, delete the  tab that does not belong to your group.*
+_📌 Important: The Inventory spreadsheet has two tabs, one for each group's collection. To avoid confusion, delete the tab that does not belong to your group._
 
 **Discuss key aspects with your group (5-10 minutes):**
+
 - **Material types**: What types of materials are in the collection? What collection is represented?
 - **Digitization equipment**: What devices might be needed to capture each material type?
 - **Condition**: Use the spreadsheet to flag any materials that require conservation assessment.
@@ -43,12 +45,15 @@ has_children: false
 - **Outstanding questions**: What clarifications do you need from me?
 
 ## Step 2: Consultation {#step-2}
+
 Once your group has completed the review, let me know, and I will consult you on your digitization approach, and answer any other project-related questions.
 
 ## Step 3: Complete Report and Inventory {#step-3}
 
 ### Inventory Spreadsheet Guidance {#inventory}
+
 #### **Pre-populated fields (do not edit)**
+
 - **Series:** Name of the finding aid series.
 - **Box number & folder number:** Since this is a folder-level list, for each folder, the box numbers may repeat themselves (e.g., the same box can contain multiple folders).
 - **Description**: Descriptive metadata.
@@ -57,9 +62,10 @@ Once your group has completed the review, let me know, and I will consult you on
 - **Condition:** Any noted conservation issues.
 
 #### **Fields to be completed by group (highlighted in yellow)**
+
 - **HLIS Service Category:** Identify the appropriate <a href="https://wiki.harvard.edu/confluence/display/DigitalImaging/Imaging+Services+Project+Services+Categories" target="_blank">Harvard Library Imaging Services Category (HLIS)</a> for each folder (e.g., B01).
 - **Folder Name:** Enter the folder’s name based on the folder-naming schema described in the Group Report.
-- **DLF Capture Device**: Using the [Harvard Category to DLF Mapping Table](#hlis-dlf-map) below, identify and list the _DLF Cost Calculator Capture Device_ that corresponds to the folder’s HLIS Service Category. 
+- **DLF Capture Device**: Using the [Harvard Category to DLF Mapping Table](#hlis-dlf-map) below, identify and list the _DLF Cost Calculator Capture Device_ that corresponds to the folder’s HLIS Service Category.
 - **Capture Count:** Estimate the number of captures (e.g., scans, photographs) taken per folder. _Take into consideration the group's capture decisions, such as whether you will be digitizing blank pages, etc._
 - **Imaging Time (Minutes):** Use the <a href="https://dashboard.diglib.org/">DLF Digitization Cost Calculator</a> to estimate the imaging time. Rather than filling out a Cost Calculator form for each folder (which would be extremely time-consuming), my suggestion is to first, identify all folders that use the same DLF Capture Device, complete a Cost Calculator form per Device, and distribute the estimated time proportionally among the folders (feel free to use your own approach!). **Guidance on filling out the DLF Digitization Cost Calculator form:**
   - **Number of scans**: Enter the Capture Count subtotal for each HLIS Category/Device. If a folder contains materials from multiple categories, calculate each separately and add them up them later.
@@ -104,38 +110,39 @@ Once your group has completed the review, let me know, and I will consult you on
 
 ### **Harvard Category to DLF Mapping Table** {#hlis-dlf-map}
 
-| **Harvard Digitization Category** | **DLF Cost Calculator Capture Device** |
-|-----------------------------------|--------------------------------|
-| **Bound Materials**               |                                |
-| B01 - Standard Photography (Book Scanners) | V-Cradle Scanner / Overhead Scanner |
-| B02 - Studio Photography (Special Handling) | Manual DSLR Camera |
-| B03 - Studio Photography (Batch Processing) | Overhead Scanner |
-| B04 - Large Bound, Studio Photography | Manual DSLR Camera |
-| B05 - Standard Photography (Discontinued) | V-Cradle Scanner / Overhead Scanner |
-| **Loose Materials**               |                                |
-| L01 - Loose Documents (Copy Stand Capture) | Manual DSLR Camera |
-| L02 - Sheet-fed Scanners (Bitonal or Color) | Sheet Feeding Scanner |
-| L03 - Studio, Item-Level Processing | Manual DSLR Camera |
-| L05 - Oversized Loose Materials, Studio | Manual DSLR Camera |
-| L06 - Sheet-fed Scanners, PDF Creation | Sheet Feeding Scanner |
-| **Visual Materials**              |                                |
-| R01 - Reflective Imagery, up to 19"x26" | Flatbed Scanner / Manual DSLR Camera |
-| R02 - Reflective Imagery, larger than 19"x26" | Manual DSLR Camera |
-| R03 - Cased Images (Daguerreotypes, etc.) | Manual DSLR Camera |
-| R04 - 3D Objects, Tabletop Photography | Manual DSLR Camera |
-| **Film & Transparency**           |                                |
-| T01 - Black & White Negative Film | Film or Transparency Scanner |
-| T02 - 35mm Color Slides | Film or Transparency Scanner |
-| T03 - Color Negative Film | Film or Transparency Scanner |
-| T04 - Medium/Large Format Transparency Film | Film or Transparency Scanner |
-| T05 - Glass Plate Negatives | Film or Transparency Scanner |
-| T06 - Lantern Slides | Film or Transparency Scanner |
-| **Computational Imaging**         |                                |
-| CI01 - Photogrammetry, 3D Rendering | Manual DSLR Camera + Computer Processing |
+| **Harvard Digitization Category**             | **DLF Cost Calculator Capture Device**   |
+| --------------------------------------------- | ---------------------------------------- |
+| **Bound Materials**                           |                                          |
+| B01 - Standard Photography (Book Scanners)    | V-Cradle Scanner / Overhead Scanner      |
+| B02 - Studio Photography (Special Handling)   | Manual DSLR Camera                       |
+| B03 - Studio Photography (Batch Processing)   | Overhead Scanner                         |
+| B04 - Large Bound, Studio Photography         | Manual DSLR Camera                       |
+| B05 - Standard Photography (Discontinued)     | V-Cradle Scanner / Overhead Scanner      |
+| **Loose Materials**                           |                                          |
+| L01 - Loose Documents (Copy Stand Capture)    | Manual DSLR Camera                       |
+| L02 - Sheet-fed Scanners (Bitonal or Color)   | Sheet Feeding Scanner                    |
+| L03 - Studio, Item-Level Processing           | Manual DSLR Camera                       |
+| L05 - Oversized Loose Materials, Studio       | Manual DSLR Camera                       |
+| L06 - Sheet-fed Scanners, PDF Creation        | Sheet Feeding Scanner                    |
+| **Visual Materials**                          |                                          |
+| R01 - Reflective Imagery, up to 19"x26"       | Flatbed Scanner / Manual DSLR Camera     |
+| R02 - Reflective Imagery, larger than 19"x26" | Manual DSLR Camera                       |
+| R03 - Cased Images (Daguerreotypes, etc.)     | Manual DSLR Camera                       |
+| R04 - 3D Objects, Tabletop Photography        | Manual DSLR Camera                       |
+| **Film & Transparency**                       |                                          |
+| T01 - Black & White Negative Film             | Film or Transparency Scanner             |
+| T02 - 35mm Color Slides                       | Film or Transparency Scanner             |
+| T03 - Color Negative Film                     | Film or Transparency Scanner             |
+| T04 - Medium/Large Format Transparency Film   | Film or Transparency Scanner             |
+| T05 - Glass Plate Negatives                   | Film or Transparency Scanner             |
+| T06 - Lantern Slides                          | Film or Transparency Scanner             |
+| **Computational Imaging**                     |                                          |
+| CI01 - Photogrammetry, 3D Rendering           | Manual DSLR Camera + Computer Processing |
 
 _\* This equivalency chart is for the purposes of this assignment only. If you are unsure what DLF Device to go with, you may default to “Manual DSLR”._
 
 ## Step 4: Submit Your Inventory, Group Report and Individual Reflection to Brightspace {#step-4}
+
 Each group member must submit a copy of both the export of the Inventory and Report to Brightspace.
 
 Individual Workflow Reflection

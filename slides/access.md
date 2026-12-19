@@ -4,7 +4,6 @@ size: 16:9
 theme: rose-pine-dawn
 html: true
 paginate: true
-
 ---
 
 # Access and Discovery
@@ -12,6 +11,7 @@ paginate: true
 ---
 
 # Today
+
 - **Settle in/Reminders/Announcements** (15 min)
 - **Lecture: Access and Discovery** (45 min)
 - **Break** (10 min)
@@ -54,6 +54,7 @@ A code4lib article provides additional details: https://journal.code4lib.org/art
 ---
 
 # Bayou City Digital Asset Management System (BCDAMS)
+
 <br>
 
 <div class="row">
@@ -128,12 +129,14 @@ As you can see, Carpenters allows preservation administrators to organize digiti
 ---
 
 ### **Phase 2: File Management and Association**
+
 1. **Digitization Unit Tech** creates a **preservation file** along with **derivative files** such as **mezzanine and access copies** for each archival object, storing them on the local file system.
 2. **Digitization Unit Tech** opens **Carpenters**, navigates to the “Files” tab, and associates each file created with its corresponding archival object's **ArchivesSpace URI**.
 
 ---
 
 ## Definition
+
 # Preservation File
 
 A **preservation file** is a high-quality, minimally processed digital file created to serve as the authoritative source for long-term preservation. It is typically produced during digitization and retains the maximum amount of detail, accuracy, and integrity from the original material.
@@ -141,6 +144,7 @@ A **preservation file** is a high-quality, minimally processed digital file crea
 ---
 
 ## Definition
+
 # Mezzanine File
 
 A **mezzanine file** is an intermediate-quality digital file derived from a preservation file. It is used for specific workflows, such as editing, while still maintaining a high level of fidelity. Mezzanine files strike a balance between the size and usability of the file and the quality of the original preservation file.
@@ -148,6 +152,7 @@ A **mezzanine file** is an intermediate-quality digital file derived from a pres
 ---
 
 ## Definition
+
 # Access File
 
 An **access file** (sometimes also "service file") is a derivative digital file used for providing convenient, user-friendly access to the content. Access copies are optimized for distribution, sharing, and everyday use, often with reduced file size and quality compared to the original preservation file.
@@ -155,6 +160,7 @@ An **access file** (sometimes also "service file") is a derivative digital file 
 ---
 
 ## Definition
+
 # Uniform Resource Identifier (URI)
 
 A **Uniform Resource Identifier (URI)** is a sequence of characters that represents a unique record.
@@ -162,7 +168,7 @@ A **Uniform Resource Identifier (URI)** is a sequence of characters that represe
 Ex:
 <a href="https://archives.yale.edu/repositories/11/resources/13623"
  target="_blank">https://archives.yale.edu/repositories/11/resources/13623</a>
- <b>repositories/11/resources/13623</b> is the URI
+<b>repositories/11/resources/13623</b> is the URI
 
 ---
 
@@ -179,7 +185,7 @@ In this screenshot, we are looking at the Carpenters interface “Files” tab, 
 ### **Phase 3: Create SIP**
 
 1. **Carpenters** automatically moves **preservation files** from the local file system to a set of nested directories, organized into an Archivematica-compatible **Submission Information Package (SIP)**.
-3. The SIP structure replicates the **intellectual arrangement** of the original collection.
+2. The SIP structure replicates the **intellectual arrangement** of the original collection.
 
 ---
 
@@ -194,7 +200,8 @@ In this screenshot, we are looking at the Carpenters interface “Files” tab, 
 
 ---
 
-### Definition  
+### Definition
+
 ## Persistent Identifier (PID) - 1/2
 
 **Persistent identifiers (PIDs)** are a type of Uniform Resource Identifier (URI) designed to provide a stable, long-term reference to a resource, ensuring it remains identifiable even if its location or system infrastructure changes.
@@ -205,26 +212,28 @@ PIDs use **resolution systems** that translate the PID to actionable locations o
 
 ## **Archival Resource Key (ARK) Syntax**
 
-`ark:/[Name Assigning Authority Number]/[Qualifier]` 
+`ark:/[Name Assigning Authority Number]/[Qualifier]`
 
 Example: <a href="https://id.lib.uh.edu/ark:/84475/do2730bw52x" target="_blank">https://id.lib.uh.edu/ark:/84475/do2730bw52x</a><br><br>
 
-#### **Resolution**  
+#### **Resolution**
+
 University of Houston's **local resolver** (`id.lib.uh.edu`) redirects to a digital collection resource URL.  
 <a href="https://digitalcollections.lib.uh.edu/concern/texts/0v838095w" target="_blank">https://digitalcollections.lib.uh.edu/concern/texts/0v838095w</a>
 
 ---
 
-## **Handle Syntax**  
+## **Handle Syntax**
 
-`hdl.handle.net/[Namespace]/[PID-Suffix]`  
+`hdl.handle.net/[Namespace]/[PID-Suffix]`
 
 Example: <a href="https://hdl.handle.net/10079/fa/beinecke.bookstore" target="_blank">https://hdl.handle.net/10079/fa/beinecke.bookstore</a><br><br>
 
 #### **Resolution**
-Handles are resolved through `hdl.handle.net`, directing users to the Yale finding aid resource.  
 
-<a href="https://archives.yale.edu/repositories/11/resources/13623" target="_blank">https://archives.yale.edu/repositories/11/resources/13623</a>  
+Handles are resolved through `hdl.handle.net`, directing users to the Yale finding aid resource.
+
+<a href="https://archives.yale.edu/repositories/11/resources/13623" target="_blank">https://archives.yale.edu/repositories/11/resources/13623</a>
 
 <!--presenter notes
 
@@ -234,10 +243,10 @@ Yale uses Handle, another kind of persistent identifier. It's pretty similar to 
 
 ---
 
-
 ### **Phase 5: Metadata Management**
 
 **Metadata Unit Staff**:
+
 - Loads the **Carpenters-generated Dissemination Information Package (DIP)** into the **Brays** descriptive metadata editor.
 - Input descriptive metadata for all objects. **Brays**:
   - Suggests controlled vocabulary terms from **Cedar**.
@@ -252,7 +261,7 @@ Yale uses Handle, another kind of persistent identifier. It's pretty similar to 
 
 This is the Brays metadata creation staff interface. On the left-hand side, you see a list of all the digital preservation objects, in order. You can click into any one of them, and open up a descriptive metadata record. This record is connected to the CEDAR linked data vocab, which provides controlled lists, metadata validation and type-ahead suggestions.
 
-The access portion of the workflow begins when Metadata Unit personnel loads the Carpenters DIP in the Brays descriptive metadata editor and creates descriptive metadata for all objects. 
+The access portion of the workflow begins when Metadata Unit personnel loads the Carpenters DIP in the Brays descriptive metadata editor and creates descriptive metadata for all objects.
 
 Brays suggests controlled vocabulary terms from the Cedar linked data vocabulary manager and validates the record against their descriptive metadata specification.
 Brays dynamically reads and writes to a metadata CSV file included in the DIP.
@@ -279,9 +288,10 @@ You can also use BRAYS to view a copy of the preservation file in full screen mo
 
 **HALLS** displays search results that convey the **intellectual arrangement** of archival objects, including series, sub-series, and file-level titles and descriptions, and the physical instance information, such as box and folder details.
 
- **HALLS** presents digital objects in two ways:
-   - Integrated within the structure of the finding aid.
-   - As a standalone record for direct access.
+**HALLS** presents digital objects in two ways:
+
+- Integrated within the structure of the finding aid.
+- As a standalone record for direct access.
 
 ---
 
@@ -297,6 +307,7 @@ You can also use BRAYS to view a copy of the preservation file in full screen mo
 ---
 
 ## Tool
+
 # International Image Interoperability Framework (IIIF) - 1/2
 
 **IIIF** is a set of open standards for delivering high-quality, attributed digital objects online at scale. It’s also an international community developing and implementing the IIIF APIs. IIIF is backed by a consortium of leading cultural institutions.
@@ -304,6 +315,7 @@ You can also use BRAYS to view a copy of the preservation file in full screen mo
 ---
 
 ## Tool
+
 # International Image Interoperability Framework (IIIF) - 2/2
 
 IIIF is best known for its ability for institutions hosting digitized content to be interoperable with each other.
@@ -342,6 +354,7 @@ Read more here: https://blog.digitizedmedievalmanuscripts.org/iiif-international
 ---
 
 # Try out IIIF - 3/3
+
 - Take the same steps again in the previous slide for a different photograph in the Galveston 1915 Hurricane Photographs.
 - Click on the listed image to open within the Mirador viewer.
 - Notice how for both images, the title, and other details have been auto-imported.
@@ -372,32 +385,42 @@ Take a few minutes to locate another Digital Object record in the UH catalog, an
 
 These takeaways were derived from Joyce Celeste Chapman’s article “Observing Users: An Empirical Analysis of User Interaction with Online Finding Aids” in the Journal of Archival Organization (JAO), 8:4–30, 2010 (<a href="https://www.tandfonline.com/doi/abs/10.1080/15332748.2010.484361" target="_blank">DOI: 10.1080/15332748.2010.484361</a>)
 
-
 ---
 
 ## **Unique navigation**
+
 Archival description requires sophisticated navigation options.
 <br>
+
 ## **Easy to get lost**
+
 Users new to finding aids report feeling lost within hierarchy.
 <br>
 
 ## **Online availability difficult to determine**
+
 Users assume all components listed are digitized.
 
 ---
 
 ## **Guidance needed**
+
 Users would appreciate more training beyond a “Help” page.
 <br>
+
 ## **Too much jargon**
+
 Certain words are too domain-specific.
 <br>
+
 ## **Need quick results**
+
 Users seek an experience akin to a modern search engine.
 
 ---
+
 ## **Less texts, more lists**
+
 Large blocks of text are distracting
 
 <!--presenter notes
@@ -462,11 +485,12 @@ These takeaways were derived from Joyce Celeste Chapman’s article “Observing
 ---
 
 ## Definition
+
 # Accessibility
 
 In the context of digital archives, **accessibility** commonly refers to the general discoverability and ease of use of online special collection, enabling equal or equivalent access to archival facilities and services for people with disabilities, and minimizing or eliminating barriers. Accessibility should be integral to institutional cultures, workflows, and services.
 
-<!--presenter notes 
+<!--presenter notes
 
 Accessibility is essential to building access platforms
 
@@ -500,6 +524,7 @@ Most institutions’ accessibility expectations will be informed by federal law,
 ---
 
 ## Definition
+
 # Semantic Web
 
 The **semantic web** is a concept that sees data on the internet as dynamic, meaningful and machine-readable. Unlike the standard web, which primarily focuses on linking documents through hyperlinks, the semantic web uses structured data, standardized ontologies, and metadata to create connections between individual pieces of information.
@@ -539,6 +564,7 @@ Standard URLs just tell the computer: "this text is associated with this link."
 ---
 
 ## Resource
+
 # WikiData
 
 **Wikidata** is a free, collaborative, and structured knowledge base that acts as a central repository for data used by Wikimedia projects, including Wikipedia, as well as external applications and services. It was launched by the Wikimedia Foundation in 2012 with the goal of providing a machine-readable, linked open data platform that anyone can edit.
@@ -562,6 +588,7 @@ Standard URLs just tell the computer: "this text is associated with this link."
 ---
 
 ## Tool
+
 # SPARQL (SPARQL Protocol and RDF Query Language)
 
 A structured query language that can be used to query linked data databases (like WikiData).
@@ -585,6 +612,7 @@ SELECT ?musician ?musicianLabel WHERE {
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 }
 ```
+
 _Hover over the WikiData parts (e.g. `wdt:P106`) and read the mouseover descriptions._
 
 ---
@@ -602,6 +630,7 @@ With your musician's WikiData record open, use the available data to write the q
 ---
 
 ## Definition
+
 # Ontology
 
 An **ontology** is a structured framework that defines the relationships between concepts, terms, and data within a specific domain. It serves as a formal representation of knowledge by outlining categories, properties, and the connections between entities, enabling both humans and machines to understand and process complex information.
@@ -609,6 +638,7 @@ An **ontology** is a structured framework that defines the relationships between
 ---
 
 ## Definition
+
 # Linked Open Data
 
 Sometimes referred to simply as "linked data", linked open data (LOD) is a framework that enables organizations and individuals to share information in a machine-readable format. By using standardized protocols, LOD allows for the seamless connection of related data across multiple websites, creating a vast, interconnected web of datasets.
@@ -626,6 +656,7 @@ This definition is gleaned from Digital Preservation Framework Linked Open Data 
 ---
 
 ## Case Study
+
 # PRiSMHA (Providing Rich Semantic Metadata for Historical Archives)
 
 The **PRiSHHA** Project (2017-2020) was a digital curation/humanities project that explored how an ontology-driven platform could facilitate deeper research and access of digitized materials.
@@ -681,7 +712,7 @@ For this reason, we are in front of the factories: our participation in the pick
 
 ---
 
-# Even with a (very) good OCR tool, if the system is based on a keyword search mechanism, the results of for “sciopero” (strike) - the obvious keyword - would yield 0 results. However,  the leaflets do mention “picchetti” (picketings).
+# Even with a (very) good OCR tool, if the system is based on a keyword search mechanism, the results of for “sciopero” (strike) - the obvious keyword - would yield 0 results. However, the leaflets do mention “picchetti” (picketings).
 
 ---
 
@@ -704,14 +735,14 @@ See WikiData entry for <a href="https://www.wikidata.org/wiki/Q273120" target="_
 ```
 SELECT ?event ?eventLabel ?date ?locationLabel WHERE {
   ?event wdt:P31 wd:Q273120 .
-  
+
   OPTIONAL { ?event wdt:P585 ?date. }
   OPTIONAL { ?event wdt:P580 ?date. }
-  
+
   OPTIONAL { ?event wdt:P276 ?location. }
-  
+
   FILTER(?date >= "2025-03-04T00:00:00Z"^^xsd:dateTime)
-  
+
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 }
 ORDER BY DESC(?date)
@@ -720,6 +751,7 @@ ORDER BY DESC(?date)
 ---
 
 ## Resource
+
 # LUX (Yale)
 
 <a href="https://lux.collections.yale.edu/" target="_blank">LUX</a> provides a unified gateway to the holdings of Yale’s museums, archives, and libraries. This transformative service enables users to identify, access, and engage with items of interest within Yale’s physical and digital collections. It also uncovers relationships among items, inviting users to explore additional materials across collections.
@@ -727,11 +759,13 @@ ORDER BY DESC(?date)
 ---
 
 # NYPL Wikidata Projects
+
 <a href="https://www.wikidata.org/wiki/Wikidata:WikiProject_New_York_Public_Library/Projects" target="_blank">https://www.wikidata.org/wiki/Wikidata:WikiProject_New_York_Public_Library/Projects</a>
 
 ---
 
 ## Weekly Activity
+
 # The User's Experience
 
 Start: <a href="https://digital-archives.github.io/HISTGA1011/activities/user_experience.html" target="_blank">https://digital-archives.github.io/HISTGA1011/activities/user_experience.html</a>

@@ -171,7 +171,7 @@ style: |
     font-weight: bold;
     margin-bottom: 30px;
   }
-  
+
   .takeaway {
     display: flex;
     align-items: flex-start;
@@ -253,15 +253,16 @@ style: |
   .activity-list li strong {
     color:rgb(235, 133, 133); /* Highlighted lavender */
   }
-
 ---
 
-## Week 13 
+## Week 13
+
 # Archiving Web-Based Electronic Records
 
 ---
 
 # Today
+
 - **Settle in/Reminders/Announcements** (15 min)
 - **Discuss Last Week's Activity** (20 min)
 - **Lecture: Automation and Scripting** (45 min)
@@ -273,8 +274,9 @@ style: |
 
 # Announcements
 
-* Final paper due: May 8 (Thursday)
-* Next week is Guest Speaker Day (Karly Wildenhaus and Nicole Greenhouse). Please come prepared with questions!
+- Final paper due: May 8 (Thursday)
+- Next week is Guest Speaker Day (Karly Wildenhaus and Nicole Greenhouse). Please come prepared with questions!
+
 ---
 
 # Archiving Web-Based Electronic Records
@@ -285,7 +287,7 @@ style: |
 
 <!--presenter notes
 
-Image source: 
+Image source:
 CC BY-SA 4.0
 File:Arpanet in the 1970s.png
 Created: 4 January 2022
@@ -374,6 +376,7 @@ White house emails were transmitted using the IBM "PROFS" system. PROFS stands f
 ---
 
 ## Timeline
+
 - **January 19, 1989**: At the end of Raegan presidency, Executive Director of the National Security Archive Scott Armstrong filed an Freedom of Information Act (FOIA) request to ensure White House was subject to archival review before disposition.
 - DC Judge filed a temporary restraining to prevent record destruction.
 - **September 1989**: Government attempted to dismiss the case. Motion denied by Judge Charles R. Richey, which the government appealed.
@@ -398,6 +401,7 @@ Why? Because email has metadata, attachments, headers, and other contextual info
 ---
 
 # Email Archiving Challenges
+
 - **Scale:** Ubiquitous, voluminous
 - **Legal and ethical concerns**
 - **Technically complicated**: Different email clients, email formats; but also, the structure of an email can entail entire threads to multiple recipients; emails can have attachments of a variety of file formats
@@ -413,6 +417,7 @@ Why? Because email has metadata, attachments, headers, and other contextual info
 ---
 
 ## System
+
 # ePADD - 1/3
 
 **ePadd** is an email archiving application developed by Stanford University.
@@ -422,6 +427,7 @@ Its features include bulk screening/redaction tool for personally-identifying/se
 ---
 
 ## System
+
 # ePADD - 2/3
 
 ePADD incorporates natural language processing and named entity recognition, meaning it can automatically extract persons, corporations, locations, government entities, political parties, universities, diseases, social security and credit card numbers, and other topics/information possibly associated with sensitive information.
@@ -429,9 +435,11 @@ ePADD incorporates natural language processing and named entity recognition, mea
 ---
 
 ## System
+
 # ePADD - 3/3
 
 Processing in ePADD occurs in four steps or **modules**:
+
 1. Appraisal
 2. Processing
 3. Discovery
@@ -469,10 +477,9 @@ _Browse an email archive._
 <li>Select a collection (e.g. Robert Creeley); read the description and when you are ready, select "Enter ->"
 </li>
 <li>Click on the "Entities" facet, and then select any of the Entities that appear in the list.</li>
-<li>Scroll through an email or two. What do you notice? 
+<li>Scroll through an email or two. What do you notice?
 
 ---
-
 
 <div class="shapes">
   <div class="triangle"></div>
@@ -509,6 +516,7 @@ This quote captures both the importance of web archiving in terms of preserving 
 ---
 
 ## Definition
+
 # Web archiving
 
 “The process of collecting portions of the World Wide Web, preserving the collections in an archival format, and then serving the archives for access and use.”
@@ -524,11 +532,12 @@ Web archiving is the process of collecting and preserving web content for future
 ---
 
 # Challenges
-* Web content is constantly changing
-* Websites are complex and layered
-* Balancing “big data”, access, and privacy
-* Requires certain technical knowledge
-* Requires staffing/resources
+
+- Web content is constantly changing
+- Websites are complex and layered
+- Balancing “big data”, access, and privacy
+- Requires certain technical knowledge
+- Requires staffing/resources
 
 <!--presenter notes
 
@@ -550,6 +559,7 @@ Understanding how to archive and preserve web materials means understanding how 
 ---
 
 ## Definition
+
 # Hypertext Document
 
 A **hypertext document** is a type of electronic document that contains hyperlinks to other documents or resources. A type of hypertext document we are all familiar with is a website.
@@ -574,6 +584,7 @@ A hypertext document is a type of electronic document that contains links to oth
 ---
 
 ## Definition
+
 # Hyperlink
 
 A **hyperlink** or just **link** is an _interactive component_ (i.e. text, graphic) of a website that, when clicked, brings the user to another part of the web.
@@ -581,6 +592,7 @@ A **hyperlink** or just **link** is an _interactive component_ (i.e. text, graph
 ---
 
 ## Definition
+
 # Hypertext Markup Language (HTML)
 
 **Hypertext Markup Language (HTML)** is used for creating websites and other types of documents that can be displayed in a web browser.
@@ -599,11 +611,12 @@ What user sees:
 Here is <a href=”aplace.go”>a link</a>.
 
 What HTML looks like:
-Here is ```<a href="aplace.go">```a link```</a>```.
+Here is `<a href="aplace.go">`a link`</a>`.
 
 ---
 
 ## Definition
+
 # Hypertext Transfer Protocol (HTTP)
 
 **Hypertext Transfer Protocol (HTTP)** is the underlying protocol used on the web to exchange data between web servers and web browsers.
@@ -735,6 +748,7 @@ If the DNS finds a match, it responds to your browser with the IP address of the
 ---
 
 ## Definition
+
 # Internet Protocol (IP) Address
 
 An **internet protocol (IP) address** is a numerical label assigned to each device that participates in the web.
@@ -793,6 +807,7 @@ Once the browser has received the IP address from the DNS server, it uses this a
 ---
 
 ## Definition
+
 # Transmission Control Protocol (TCP)/Internet Protocol (IP) TCP/IP
 
 TCP/IP stands for **Transmission Control Protocol (TCP)/Internet Protocol (IP)**, and is a family of communication protocols used to connect computer systems in a network.
@@ -886,7 +901,6 @@ This next activity will show us some of the actions our browsers take when we ac
 
 ---
 
-
 # Web Archiving
 
 ---
@@ -897,7 +911,8 @@ Next we will cover the tools and techniques employed by people working in web ar
 
 -->
 
-## Definition 
+## Definition
+
 # Web crawler
 
 A **web crawler** (also sometimes referred to as a “spider” or even just “search engine bot”) is any tool that systematically collects hypertext documents using/leveraging HTTP.
@@ -909,8 +924,6 @@ A web crawler is a program or software that systematically scans and indexes web
 -->
 
 ---
-
-
 
 <img src="img/week_13_spider.svg" alt="SVG diagram of how a VHS playback deck is connected to transfer station devices to create a digital file." style="width: 50%; height: auto;">
 
@@ -932,6 +945,7 @@ The crawler will repeat these steps over and over until it has scanned all seed 
 ---
 
 ## Definition
+
 # Web ARChive (WARC) File Format
 
 A digital archival format used to store and preserve web content, such as HTML pages, images, videos, and other digital assets, for long-term access and retrieval. Web \+ Archive = WARC
@@ -987,13 +1001,13 @@ _Look at how a WARC file works._
 ---
 
 ## Tool
+
 # Archive-It
 
-
-* Created in 2006
-* Subscription-based service
-* Backed by Internet Archive (it looks like, but is not the same as the <a href="https://web.archive.org/" target="_blank">Wayback Machine</a>.)
-* Widely used
+- Created in 2006
+- Subscription-based service
+- Backed by Internet Archive (it looks like, but is not the same as the <a href="https://web.archive.org/" target="_blank">Wayback Machine</a>.)
+- Widely used
 
 <!--presenter notes
 
@@ -1038,8 +1052,9 @@ _Look at a web archive made with Archive-It._
 
 ---
 
-# Question  
-Compare the two Wayback Machine captures you just explored. Consider the **contextual information** available:  
+# Question
+
+Compare the two Wayback Machine captures you just explored. Consider the **contextual information** available:
 
 - Can you determine **why**, **how**, or **how often** these captures were made?
 - What clues (or lack thereof) help you understand the capture process?
@@ -1048,12 +1063,13 @@ Compare the two Wayback Machine captures you just explored. Consider the **conte
 ---
 
 ## Tool
+
 # Webrecorder
 
-* Open source: originally developed by <a href="https://rhizome.org/" target="_blank">Rhizome</a> to capture digital art
-* User-driven capture within the comfort of a browser: Result is a WARC file
-* Also provides mechanism to "replay" a capture
-* Two main tools are <a href="https://ArchiveWeb.page/" target="_blank">https://archiveweb.page/</a> (to capture) and <a href="https://ReplayWeb.page/" target="_blank">https://replayweb.page/</a> (to replay)
+- Open source: originally developed by <a href="https://rhizome.org/" target="_blank">Rhizome</a> to capture digital art
+- User-driven capture within the comfort of a browser: Result is a WARC file
+- Also provides mechanism to "replay" a capture
+- Two main tools are <a href="https://ArchiveWeb.page/" target="_blank">https://archiveweb.page/</a> (to capture) and <a href="https://ReplayWeb.page/" target="_blank">https://replayweb.page/</a> (to replay)
 
 <!--presenter notes
 
@@ -1094,6 +1110,7 @@ _Watch me demo WebRecorder or try yourself._
 ---
 
 ## Weekly Activity
+
 # Podcast Archaeology
 
 Start: <a href="https://digital-archives.github.io/HISTGA1011/activities/podcast.html" target="_blank">https://digital-archives.github.io/HISTGA1011/activities/podcast.html</a>

@@ -13,10 +13,12 @@ has_children: false
 A **sandbox** environment allows users to experiment with an application without affecting live data. In this exercise, you’ll use Archivematica’s sandbox to explore how digital archivists process and ingest Information Packages using a digital preservation system.
 
 ### **What is Archivematica?**
+
 Archivematica is an open-source digital preservation system that automates tasks through **"microservices"** (see week 4 slides for a definition of a microservice) to streamline Submission Information Package (SIP) transfers, ingest, and the creation of Archival Information Packages (AIPs) and Dissemination Information Packages (DIPs).
 
 ### **Important Notes:**
-- **The sandbox clears data daily around midnight**, so any session data, logs, or work in progress will be lost by the next calendar day. Please keep this in mind and try, if possible, to do this assignment in one session (preferably before the clock strikes midnight!) 
+
+- **The sandbox clears data daily around midnight**, so any session data, logs, or work in progress will be lost by the next calendar day. Please keep this in mind and try, if possible, to do this assignment in one session (preferably before the clock strikes midnight!)
 - **If a job fails, don’t worry**: note it and move on. Failed jobs won’t halt the entire process (this is the beauty of a microservice!)
 - **You must run through the Tasks at least twice**. Please set aside **1-2 hours max** for this activity.
 
@@ -25,7 +27,8 @@ Archivematica is an open-source digital preservation system that automates tasks
 ## **Steps to Take**
 
 ### **Open the Sandbox**
-1. Open the **[Archivematica Website](https://www.archivematica.org/en/)** in a new browser tab.  
+
+1. Open the **[Archivematica Website](https://www.archivematica.org/en/)** in a new browser tab.
 2. Click the **Demo** menu item.
 3. In the **"Try our sandbox"** menu, click the **Launch** button.
 4. Log in using these credentials:
@@ -34,6 +37,7 @@ Archivematica is an open-source digital preservation system that automates tasks
    - If you see a **data breach or change your password warning from your browser**, click OK – this is expected for a publicly-exposed generic username/password.
 
 ### **Open the Archivematica Documentation**
+
 1. In another browser tab, open the **[Archivematica Website](https://www.archivematica.org/en/)** again.
 2. Click on the **Documentation** menu item and select the version labeled **"stable-current."**
 3. Read through the entire **Getting Started** section to familiarize yourself with Archivematica’s user interface and workflow. There will be links out to other documents: you can optionally drill down into these pages, but no need to click and read each and every one of them (but it's a good idea to peak at things you are curious to learn more about.)
@@ -56,7 +60,8 @@ _Please note:_ The sandbox is a shared environment. This means that if you make 
 
 ## **Submit to Brightspace**
 
-After completing the tasks, submit a one-paragraph reflection addressing:  
+After completing the tasks, submit a one-paragraph reflection addressing:
+
 - **Were any Archivematica steps confusing?** If so, explain why.
 - **Did any jobs fail?** If yes, which ones, and any guess why?
 - **What additional setting/step did you adjust?**
@@ -64,9 +69,10 @@ After completing the tasks, submit a one-paragraph reflection addressing:
 
 ---
 
-## **Come prepared to discuss your adjustment**  
+## **Come prepared to discuss your adjustment**
 
-In class, we will go around the room, and each student will have **3-5 minutes** to discuss:  
+In class, we will go around the room, and each student will have **3-5 minutes** to discuss:
+
 - The **adjustment** they made in **Task #5**
 - The **results** they observed when running through Tasks 1-4 again.
 

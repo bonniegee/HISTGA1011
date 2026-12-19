@@ -9,17 +9,18 @@ has_children: false
 # Reproduction Requests Activity
 
 ## Introduction
+
 Requests for digital images of archival material are increasingly common in archives. Many repositories now allow patrons to take photos during the course of their research for personal use. Scholars, documentarians, museums, educational programs and others frequently request high quality digital reproductions and for permission to use the material in a way that goes beyond personal use. It is important and very helpful to archivists to have established policies in place they can point patrons to for reproductions.
 
-****
+---
 
 For this activity, pretend you are the archivist who has received a request for digital files or permission to use archival material beyond personal use. You need to evaluate the request and make a determination of how to proceed. Each student will be assigned 1 reproduction request to evaluate along with supporting documentation that may offer helpful information. In the class next week we will take 10 minutes at the beginning of lecture to review your requests, so please come to class ready to _very succinctly_ explain your request and how you would proceed based on your findings.
 
-****
+---
 
 The requests are located in the shared google drive folder labeled [Reproduction Requests](https://drive.google.com/drive/folders/1cCI-ReqwtJX5FgESTdnOmVCyAOREW1Nf). Each folder contains a word doc with the original request email and useful files you would have access to as the archivist like associated finding aids and gift agreements. 
 
-****
+---
 
 1. Belpre
 
@@ -33,7 +34,7 @@ The requests are located in the shared google drive folder labeled [Reproduction
 
 6. RZ Rivera
 
-****
+---
 
 For reference:
 
@@ -41,7 +42,7 @@ For reference:
 
 - Centro’s reproduction services page information (note: I didn’t include any reproduction forms as mentioned on this page, since the emails do a better job of laying out the requests and we’ve moved to an integrated form that these requests predate): <https://centropr.hunter.cuny.edu/library/reproduction-services> 
 
-****
+---
 
 To guide your analysis, in Brightspace submit the answers to the following questions:
 
