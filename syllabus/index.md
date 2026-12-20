@@ -21,6 +21,8 @@ Instructor: Bonnie Gordon (she/her)<br>
 
 <p>Through the course, students will develop the ability to design foundational workflows for digitizing and handling both analog and born-digital materials and effectively managing digital objects. Additionally, the course emphasizes the significance of specialized preservation tools and techniques, including understanding essential technical skills.</p>
 
+This course is adapted from the version created and taught by Mary Kidd from 2023 to 2026. The syllabus, slides, activities, and [course website](https://github.com/digital-archives/HISTGA1011) are based on her materials, and I'm grateful to her for sharing them.
+
 _This course fulfills the “Digital Credit“ requirement._
 
 <a name="learning-objectives"></a>
