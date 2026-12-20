@@ -8,12 +8,12 @@ has_children: false
 
 # Week 8: Digitization
 
-<a href="https://digital-archives.github.io/HISTGA1011/slides/digitization.html" target="_blank">Slides</a>
+<a href="../slides/digitization.html" target="_blank">Slides</a>
 
 {: .label .label-yellow }
 Due
 
-In class we will start the weekly activity, <a href="https://digital-archives.github.io/HISTGA1011/activities/imaging.html" target="_blank">Imaging and Conservation Group Activity</a>.
+In class we will start the weekly activity, <a href="../activities/imaging.html" target="_blank">Imaging and Conservation Group Activity</a>.
 
 {: .label .label-green }
 Read

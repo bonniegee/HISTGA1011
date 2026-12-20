@@ -348,7 +348,7 @@ Here are three examples of filenaming conventions that generally abide to what w
 
 # Imaging and Conservation Review
 
-Start: <a href="https://digital-archives.github.io/HISTGA1011/activities/imaging.html" target="_blank">https://digital-archives.github.io/HISTGA1011/activities/imaging.html</a>
+Start: <a href="../activities/imaging.html" target="_blank">../activities/imaging.html</a>
 
 ---
 

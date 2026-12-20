@@ -6,7 +6,7 @@
 
 ## Due
 
-In class we will start the Week 1 activity, <a href="https://digital-archives.github.io/HISTGA1011/activities/data_object.html" target="_blank">Data Object</a>. Submit your completed activity summary in Brightspace by Sunday night.
+In class we will start the Week 1 activity, <a href="../activities/data_object.html" target="_blank">Data Object</a>. Submit your completed activity summary in Brightspace by Sunday night.
 
 ## Read
 
@@ -16,7 +16,7 @@ Nothing to read this week!
 
 ## Due
 
-In class we will start the Week 2 activity, <a href="https://digital-archives.github.io/HISTGA1011/activities/fixity_bagger.html" target="_blank">Breaking BagIt</a>. Submit your completed activity summary in Brightspace by Sunday night.
+In class we will start the Week 2 activity, <a href="../activities/fixity_bagger.html" target="_blank">Breaking BagIt</a>. Submit your completed activity summary in Brightspace by Sunday night.
 
 ## Read
 
@@ -26,7 +26,7 @@ In class we will start the Week 2 activity, <a href="https://digital-archives.gi
 
 ## Due
 
-In class we will start the Week 3 activity, <a href="https://digital-archives.github.io/HISTGA1011/activities/corrupting_a_bitstream.html" target="_blank">Corrupting a Bitstream</a>. Submit your completed activity summary in Brightspace by Sunday night.
+In class we will start the Week 3 activity, <a href="../activities/corrupting_a_bitstream.html" target="_blank">Corrupting a Bitstream</a>. Submit your completed activity summary in Brightspace by Sunday night.
 
 ## Read
 
@@ -40,7 +40,7 @@ In class we will start the Week 3 activity, <a href="https://digital-archives.gi
 
 ## Due
 
-In class we will start the Week 4 activity, <a href="https://digital-archives.github.io/HISTGA1011/activities/tech_stack.html" target="_blank">Tech Stack</a>. Submit your completed activity summary in Brightspace by Sunday night.
+In class we will start the Week 4 activity, <a href="../activities/tech_stack.html" target="_blank">Tech Stack</a>. Submit your completed activity summary in Brightspace by Sunday night.
 
 ## Read
 
@@ -54,7 +54,7 @@ In class we will start the Week 4 activity, <a href="https://digital-archives.gi
 
 ## Due
 
-In class we will start the Week 5 activity, <a href="https://digital-archives.github.io/HISTGA1011/activities/archivematica.html" target="_blank">Archivematica Sandbox</a>. Submit your completed activity summary in Brightspace by Sunday night.
+In class we will start the Week 5 activity, <a href="../activities/archivematica.html" target="_blank">Archivematica Sandbox</a>. Submit your completed activity summary in Brightspace by Sunday night.
 
 ## Read
 
@@ -66,7 +66,7 @@ In class we will start the Week 5 activity, <a href="https://digital-archives.gi
 
 ## Due
 
-- In class we will start the Week 6 activity, <a href="https://digital-archives.github.io/HISTGA1011/activities/metadata.html" target="_blank">Digital Preservation Metadata</a>. Submit your completed activity summary in Brightspace by Sunday night.
+- In class we will start the Week 6 activity, <a href="../activities/metadata.html" target="_blank">Digital Preservation Metadata</a>. Submit your completed activity summary in Brightspace by Sunday night.
 
 ## Read
 
@@ -80,7 +80,7 @@ In class we will start the Week 5 activity, <a href="https://digital-archives.gi
 
 ## Due
 
-In class we will start the Week 7 activity, <a href="https://digital-archives.github.io/HISTGA1011/activities/imaging.html" target="_blank">Imaging and Conservation Group Activity</a>. Submit your completed activity summary in Brightspace by Sunday night.
+In class we will start the Week 7 activity, <a href="../activities/imaging.html" target="_blank">Imaging and Conservation Group Activity</a>. Submit your completed activity summary in Brightspace by Sunday night.
 
 ## Read
 
@@ -100,7 +100,7 @@ In class we will start the Week 7 activity, <a href="https://digital-archives.gi
 
 ## Due
 
-- In class we will start the Week 8 activity, <a href="https://digital-archives.github.io/HISTGA1011/activities/user_experience.html" target="_blank">The User's Experience</a>. Submit your completed activity summary in Brightspace by Sunday night.
+- In class we will start the Week 8 activity, <a href="../activities/user_experience.html" target="_blank">The User's Experience</a>. Submit your completed activity summary in Brightspace by Sunday night.
 
 ## Read
 
@@ -118,7 +118,7 @@ In class we will start the Week 7 activity, <a href="https://digital-archives.gi
 
 ## Due
 
-In class we will start the Week 9 activity, <a href="https://digital-archives.github.io/HISTGA1011/activities/scripting_reflection.html">Scripting Reflection</a>. Submit your completed activity summary in Brightspace by Sunday night.
+In class we will start the Week 9 activity, <a href="../activities/scripting_reflection.html">Scripting Reflection</a>. Submit your completed activity summary in Brightspace by Sunday night.
 
 ## Read
 
@@ -136,7 +136,7 @@ In class we will start the Week 9 activity, <a href="https://digital-archives.gi
 
 ## Due
 
-In class we will start the Week 11 activity, <a href="https://digital-archives.github.io/HISTGA1011/activities/qctools.html" target="_blank">QCTools</a>. Submit your completed activity summary in Brightspace by Sunday night.
+In class we will start the Week 11 activity, <a href="../activities/qctools.html" target="_blank">QCTools</a>. Submit your completed activity summary in Brightspace by Sunday night.
 
 ## Read
 
@@ -152,7 +152,7 @@ In class we will start the Week 11 activity, <a href="https://digital-archives.g
 
 ## Due
 
-In class we will start the Week 12 activity, <a href="https://digital-archives.github.io/HISTGA1011/activities/podcast.html" target="_blank">Podcast Archaeology</a>. Submit your completed activity summary in Brightspace by Sunday night.
+In class we will start the Week 12 activity, <a href="../activities/podcast.html" target="_blank">Podcast Archaeology</a>. Submit your completed activity summary in Brightspace by Sunday night.
 
 ## Read
 

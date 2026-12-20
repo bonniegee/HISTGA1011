@@ -860,7 +860,7 @@ _Watch me demo WebRecorder or try yourself._
 
 # Podcast Archaeology
 
-Start: <a href="https://digital-archives.github.io/HISTGA1011/activities/podcast.html" target="_blank">https://digital-archives.github.io/HISTGA1011/activities/podcast.html</a>
+Start: <a href="../activities/podcast.html" target="_blank">../activities/podcast.html</a>
 
 ---
 

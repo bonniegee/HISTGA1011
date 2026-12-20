@@ -1006,7 +1006,7 @@ Next, we declare the event type (“format identification”), declare when the 
 
 # Digital Preservation Metadata
 
-Start: <a href="https://digital-archives.github.io/HISTGA1011/activities/metadata.html" target="_blank">https://digital-archives.github.io/HISTGA1011/activities/metadata.html</a>
+Start: <a href="../activities/metadata.html" target="_blank">../activities/metadata.html</a>
 
 ---
 

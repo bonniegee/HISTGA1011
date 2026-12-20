@@ -58,4 +58,4 @@ This will be part of your participation grade.
 ## Submission Details
 
 - Your slide deck must be submitted via the Assignments section in Brightspace.
-- See the [class schedule](https://digital-archives.github.io/HISTGA1011/schedule/) for the exact presentation date.
+- See the [class schedule](../schedule/) for the exact presentation date.

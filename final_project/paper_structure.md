@@ -147,7 +147,7 @@ Your Mockup should serve as a visual guide to how users will search for, discove
 - **Filtering/sorting Results:** What do your search results look like? How will users narrow down results to find your collection materials? Show any dropdown menus, checkboxes, sidebars/facets, or filters.
 - **Individual Page:** Provide an example of a page that displays the digitized material in detail. What features does the viewer give you, and how can the user interact with the materials?
 
-This Mockup will be central to your <a href="https://digital-archives.github.io/HISTGA1011/final_project/presentation" target="_blank">Presentation</a>, where you will discuss features and functionalities of your access portal
+This Mockup will be central to your <a href="../final_project/presentation" target="_blank">Presentation</a>, where you will discuss features and functionalities of your access portal
 
 ---
 

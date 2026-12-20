@@ -793,7 +793,7 @@ _**Mini Activity**: Browse finding aids containing born-digital materials._
 
 # Weekly Activity: Corrupting a Bitstream
 
-<a href="https://digital-archives.github.io/HISTGA1011/activities/corrupting_a_bitstream" target="_blank">https://digital-archives.github.io/HISTGA1011/activities/corrupting_a_bitstream</a>
+<a href="../activities/corrupting_a_bitstream" target="_blank">../activities/corrupting_a_bitstream</a>
 
 ---
 

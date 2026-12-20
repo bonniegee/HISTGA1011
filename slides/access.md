@@ -533,13 +533,13 @@ The **semantic web** is a concept that sees data on the internet as dynamic, mea
 
 # Standard Web
 
-Hi! I am a website, and I contain **<a href="https://digital-archives.github.io/HISTGA1011/grading/" target="_blank">links to other parts of the website</a>**, or other **<a href="brightspace.nyu.edu/d2l/home/553114" target="_blank">websites</a>**.
+Hi! I am a website, and I contain **<a href="../grading/" target="_blank">links to other parts of the website</a>**, or other **<a href="brightspace.nyu.edu/d2l/home/553114" target="_blank">websites</a>**.
 
 ---
 
 # Standard Web - Under the Hood - 1/2
 
-Hi! I am a website, and I contain `<a href="https://digital-archives.github.io/HISTGA1011/grading/" target="_blank">links to other parts of the website</a>`, or other `<a href="brightspace.nyu.edu/d2l/home/553114" target="_blank">websites</a>`.
+Hi! I am a website, and I contain `<a href="../grading/" target="_blank">links to other parts of the website</a>`, or other `<a href="brightspace.nyu.edu/d2l/home/553114" target="_blank">websites</a>`.
 
 <!--presenter notes
 
@@ -768,7 +768,7 @@ ORDER BY DESC(?date)
 
 # The User's Experience
 
-Start: <a href="https://digital-archives.github.io/HISTGA1011/activities/user_experience.html" target="_blank">https://digital-archives.github.io/HISTGA1011/activities/user_experience.html</a>
+Start: <a href="../activities/user_experience.html" target="_blank">../activities/user_experience.html</a>
 
 ---
 

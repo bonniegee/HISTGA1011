@@ -8,12 +8,12 @@ has_children: false
 
 # Week 10: Automation and Scripting
 
-<a href="https://digital-archives.github.io/HISTGA1011/slides/automation.html" target="_blank">Slides</a>
+<a href="../slides/automation.html" target="_blank">Slides</a>
 
 {: .label .label-yellow }
 Due
 
-In class we will start the weekly activity, <a href="https://digital-archives.github.io/HISTGA1011/activities/scripting_reflection.html">Scripting Reflection</a>. Submit your completed activity summary in Brightspace by Sunday night.
+In class we will start the weekly activity, <a href="../activities/scripting_reflection.html">Scripting Reflection</a>. Submit your completed activity summary in Brightspace by Sunday night.
 
 {: .label .label-green }
 Read

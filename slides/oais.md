@@ -834,7 +834,7 @@ __The Requirements for Bodies Providing Audit Certification of Candidate Trustwo
 
 # Weekly Activity: Breaking BagIt
 
-<a href="https://digital-archives.github.io/HISTGA1011/activities/fixity_bagger.html" target="_blank">https://digital-archives.github.io/HISTGA1011/activities/fixity_bagger.html</a>
+<a href="../activities/fixity_bagger.html" target="_blank">../activities/fixity_bagger.html</a>
 
 ---
 

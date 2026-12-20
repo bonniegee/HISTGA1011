@@ -894,7 +894,7 @@ https://www.crummy.com/software/BeautifulSoup/
 
 # Scripting Reflection
 
-Start: <a href="https://digital-archives.github.io/HISTGA1011/activities/scripting_reflection.html" target="_blank">https://digital-archives.github.io/HISTGA1011/activities/scripting_reflection.html</a>
+Start: <a href="../activities/scripting_reflection.html" target="_blank">../activities/scripting_reflection.html</a>
 
 ---
 

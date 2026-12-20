@@ -686,7 +686,7 @@ Used by FLAC, **predictive encoding** reduces file size by storing the value of 
 
 # QC Tools
 
-Start: <a href="https://digital-archives.github.io/HISTGA1011/activities/qctools.html" target="_blank">https://digital-archives.github.io/HISTGA1011/activities/qctools.html</a>
+Start: <a href="../activities/qctools.html" target="_blank">../activities/qctools.html</a>
 
 ---
 

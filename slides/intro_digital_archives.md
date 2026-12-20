@@ -52,7 +52,7 @@ My email: [bonnie.gordon@nyu.edu](mailto:bonnie.gordon@nyu.edu)
 
 # Syllabus Review
 
-[https://digital-archives.github.io/HISTGA1011/](https://digital-archives.github.io/HISTGA1011/)
+[https://bonniegee.github.io/HISTGA1011/](https://bonniegee.github.io/HISTGA1011/)
 
 <!-- presenter notes
 

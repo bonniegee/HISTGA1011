@@ -10,9 +10,9 @@ has_children: false
 
 ## Overview
 
-Your abstract serves as an early-stage check-in for your Final Project <a href="https://digital-archives.github.io/HISTGA1011/final_project/paper_structure" target="_blank">paper</a> and <a href="https://digital-archives.github.io/HISTGA1011/final_project/presentation" target="_blank">presentation</a>. It is an opportunity to begin defining the critical components of your final project, identify any potential constraints, and to ensure you have selected suitable collection materials to work with.
+Your abstract serves as an early-stage check-in for your Final Project <a href="../final_project/paper_structure" target="_blank">paper</a> and <a href="../final_project/presentation" target="_blank">presentation</a>. It is an opportunity to begin defining the critical components of your final project, identify any potential constraints, and to ensure you have selected suitable collection materials to work with.
 
-Before writing your abstract, you must choose a collection from an existing institution, and within it, either all or a sub-group of materials, that will serve as the foundation for your project. Please see the <a href="https://digital-archives.github.io/HISTGA1011/final_project/" target="_blank">Selection Criteria</a> section in the Final Project overview for more details.
+Before writing your abstract, you must choose a collection from an existing institution, and within it, either all or a sub-group of materials, that will serve as the foundation for your project. Please see the <a href="../final_project/" target="_blank">Selection Criteria</a> section in the Final Project overview for more details.
 
 While not required, you are _highly encouraged_ to schedule an on-site or virtual visit with an archivist or other staff at your chosen institution/repository, provided it is feasible for yours and the staff's schedule. These kinds of conversations should happen early on in the process. This kind of conversation can help inform both your abstract and your final project approach, and also help you to clarify gaps in your understanding of the institution's existing processes, workflows, policies, and setup.
 
@@ -83,4 +83,4 @@ You are welcome to write a traditional abstract or simply copy and paste the che
 
 ## Submission Details
 
-Your abstract will be **due mid-way through the semester** (see the [class schedule](https://digital-archives.github.io/HISTGA1011/schedule/) for the exact due date). This submission will serve as a check-in to ensure that your project plan is on track.
+Your abstract will be **due mid-way through the semester** (see the [class schedule](../schedule/) for the exact due date). This submission will serve as a check-in to ensure that your project plan is on track.

@@ -27,7 +27,7 @@ paginate: true
 
 # Final Project
 
-https://digital-archives.github.io/HISTGA1011/final_project/
+../final_project/
 
 ---
 
@@ -708,7 +708,7 @@ In the future, it sounds like they are considering cloud storage services. In pa
 
 # Archivematica Sandbox
 
-Start: <a href="https://digital-archives.github.io/HISTGA1011/activities/archivematica.html" target="_blank">https://digital-archives.github.io/HISTGA1011/activities/archivematica.html</a>
+Start: <a href="../activities/archivematica.html" target="_blank">../activities/archivematica.html</a>
 
 ---
 
