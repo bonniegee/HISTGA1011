@@ -20,16 +20,9 @@ paginate: true
 
 ---
 
-# Announcements
-
-- April 15: Site visit to Museum of Modern Art (MoMA) with archivist Ana Marie.
-- <a href="https://2026.code4lib.org/" target="_blank">code4lib conference</a> (both online and virtual) in Philadelphia
-
----
-
 # Lightning Talks: Data Object
 
-Spend 5 minutes each talking your your data object while we look at your entry in the <a href="https://airtable.com/app7qqjN2nnglfPfD/shrG93LaV2ZbOWPKE" target="_blank">Data Object Gallery</a>.
+Spend 3-5 minutes each talking your your data object while we look at your entry in the <a href="https://airtable.com/appo79vBEVuW9KYF6/shrrmzrqd2gtyCfjy" target="_blank">Data Object Gallery</a>.
 
 ---
 
@@ -72,7 +65,7 @@ Diagram from: https://muse.jhu.edu/article/223247
 
 This diagram provides a timeline for some of the earliest developed digital preservation standards.
 
-Notice that there are two "tracks": One for the OAIS, and another for TRAC for “Trustworthy Repositories Audit & Certification”. Though we will not be focusing specifically on TRAC today, you can see that TRAC and OAIS influenced one another over the course of time. If you are ever curious about TRAC, I set aside a resource in the Course Reserves that details the audit process, checklist, and examples of institutions seeking TRAC certification.
+Notice that there are two "tracks": One for the OAIS, and another for TRAC for “Trustworthy Repositories Audit & Certification”. Though we will not be focusing specifically on TRAC today, you can see that TRAC and OAIS influenced one another over the course of time.
 
 -->
 
@@ -834,7 +827,7 @@ __The Requirements for Bodies Providing Audit Certification of Candidate Trustwo
 
 # Weekly Activity: Breaking BagIt
 
-<a href="../activities/fixity_bagger.html" target="_blank">../activities/fixity_bagger.html</a>
+<a href="../activities/fixity_bagger.html" target="_blank">https://bonniegee.github.io/HISTGA1011/activities/fixity_bagger</a>
 
 ---
 
