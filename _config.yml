@@ -16,8 +16,8 @@
 title: Digital Archives - HIST-GA-1011
 description: Syllabus and course materials for Digital Archives - HIST-GA-1011
 baseurl: "/HISTGA1011" # the subpath of your site, e.g. /blog
-url: "https://digital-archives.github.io" # the base hostname & protocol for your site, e.g. http://example.com
-repository: digital-archives/HISTGA1011
+url: "https://bonniegee.github.io" # the base hostname & protocol for your site, e.g. http://example.com
+repository: bonniegee/HISTGA1011
 
 permalink: /:collections/:path.html
 
@@ -55,7 +55,7 @@ exclude:
   - fixtures/ # Theme test code
 
   # Custom exclusions for this project
-  - temp-jtd/   # Temporary files
+  - temp-jtd/ # Temporary files
   - slides/*.md # Ignore Marp Markdown slides but keep HTML files
 
 # Set a path/url to a logo that will be displayed instead of the title
@@ -154,7 +154,7 @@ last_edit_time_format: "%b %e %Y at %I:%M %p" # uses ruby's time format: https:/
 # Footer "Edit this page on GitHub" link text
 gh_edit_link: true # show or hide edit this page link
 gh_edit_link_text: "Edit this page on GitHub"
-gh_edit_repository: "https://github.com/digital-archives/HISTGA1011/" # the github URL for your repo
+gh_edit_repository: "https://github.com/bonniegee/HISTGA1011/" # the github URL for your repo
 gh_edit_branch: "main" # the branch that your docs is served from
 # gh_edit_source: docs # the source that your files originate from
 gh_edit_view_mode: "tree" # "tree" or "edit" if you want the user to jump into the editor immediately
