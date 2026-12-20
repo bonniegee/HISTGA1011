@@ -21,14 +21,6 @@ paginate: true
 
 ---
 
-# Announcements
-
-- March 4/Week 7 class will be held virtually
-- Archiving the Black Web - Web Archiving School/Fellowships <a href="https://www.archivingtheblackweb.org/apply/" target="_blank">https://www.archivingtheblackweb.org/apply/</a>
-- <a href="https://memoryrising.us21.list-manage.com/subscribe?u=33964c505212f62c031cc170e&id=866da7c133" target="_blank">Memory Rising</a> Newsletter, No Time For Fear (podcast on the New Deal) by Eira Tansey</a>
-
----
-
 # Activity Discussion: Breaking BagIt
 
 Top-level folder
@@ -793,7 +785,7 @@ _**Mini Activity**: Browse finding aids containing born-digital materials._
 
 # Weekly Activity: Corrupting a Bitstream
 
-<a href="../activities/corrupting_a_bitstream" target="_blank">../activities/corrupting_a_bitstream</a>
+<a href="../activities/corrupting_a_bitstream" target="_blank">https://bonniegee.github.io/HISTGA1011/activities/corrupting_a_bitstream</a>
 
 ---
 
