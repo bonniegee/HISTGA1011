@@ -1,3 +1,4 @@
 backup/
 slides/img/
 _site/
+slides/*.html
